@@ -1,0 +1,62 @@
+{
+ "covidence_id": "70",
+ "folder": "0070_Mustaffa_2025",
+ "record_type": "paper",
+ "study_label": "Mustaffa 2025",
+ "title": "Cost-Effectiveness Analysis of Idursulfase for the Long-Term Treatment of Hunter Syndrome Using a Partitioned-Survival Model Approach in R.",
+ "authors": "Mustaffa, Khairu Hazwan; Shafie, Asrul Akmal; Ngu, Lock-Hock; Mohd-Rawi, Rowani",
+ "year": "2025",
+ "journal": "Value in Health Regional Issues",
+ "doi": "10.1016/j.vhri.2025.101089",
+ "pmid": "39978289",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "https://libkey.io/libraries/269/articles/652209755/full-text-file | https://www.valuehealthregionalissues.com/article/S2212-1099(25)00014-7/fulltext",
+ "covidence_files": "",
+ "n_code_links": 2,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "70",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://doi.org/10.1016/j.vhri.2025.101089",
+   "evidence": "fulltext: \"model component is provided in the Supplemental Materials\"",
+   "status": "downloaded",
+   "comment": "Word supplement (mmc2) has only a simstudy snippet (Appendix 1.3), not the model; see queries.csv",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "70",
+   "role": "additional",
+   "host": "none",
+   "url": "",
+   "evidence": "agent:",
+   "status": "not_found",
+   "comment": "Full text not accessible: scripts/fetch_paper.py (DOI 10.1016/j.vhri.2025.101089) returned exit 2 (no OA PDF) although the record reports oa_status gold; the journal page https://www.valuehealthregionalissues.com/article/S2212-1099(25)00014-7/fulltext returns HTTP 403 to scripted requests. The paper",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "70",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1016/j.vhri.2025.101089",
+   "citation": "Mustaffa 2025",
+   "evidence": "record",
+   "status": "have_pdf",
+   "dir": "studies/0070_Mustaffa_2025/papers/01_Mustaffa_2025",
+   "file": "studies/0070_Mustaffa_2025/papers/01_Mustaffa_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

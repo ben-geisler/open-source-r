@@ -1,0 +1,52 @@
+{
+ "covidence_id": "1667",
+ "folder": "1667_Hawkins_2005",
+ "record_type": "paper",
+ "study_label": "Hawkins 2005",
+ "title": "Cost-effectiveness analysis of treatments for chronic disease: Using R to incorporate time dependency of treatment response",
+ "authors": "Hawkins, N; Sculpher, M; Epstein, D",
+ "year": "2005",
+ "journal": "MEDICAL DECISION MAKING",
+ "doi": "10.1177/0272989X05280562",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "Hawkins-2005-Cost-effectiveness analysis of tr.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Excluded by mistake: Should be included",
+ "code_links": [
+  {
+   "covidence_id": "1667",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://doi.org/10.1177/0272989X05280562",
+   "evidence": "agent:The R script for the model is included in an appendix.",
+   "status": "downloaded",
+   "comment": "The R code is an appendix printed inside the article PDF (Appendix: 'R Code Used in the Epilepsy Case Study', Med Decis Making 2005, pp. 516-517). No separate code file exists. The PDF is the only source, so the appendix was extracted with pdftotext -layout (text from the APPENDIX heading to the end",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "1667",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/0272989X05280562",
+   "citation": "Hawkins 2005",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/1667_Hawkins_2005/papers/01_Hawkins_2005",
+   "file": "studies/1667_Hawkins_2005/papers/01_Hawkins_2005/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

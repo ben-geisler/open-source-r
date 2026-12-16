@@ -1,0 +1,52 @@
+{
+ "covidence_id": "271",
+ "folder": "0271_Wilson_2021",
+ "record_type": "paper",
+ "study_label": "Wilson 2021",
+ "title": "Methodological Note: Reporting Deterministic versus Probabilistic Results of Markov, Partitioned Survival and Other Non-Linear Models.",
+ "authors": "Wilson, Edward C F",
+ "year": "2021",
+ "journal": "Applied Health Economics & Health Policy",
+ "doi": "10.1007/s40258-021-00664-2",
+ "pmid": "34258732",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "snowboarding 🏂",
+ "covidence_reference_urls": "",
+ "covidence_files": "Wilson-2021-Methodological Note_ Reporting Det.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Tabled on 14 Oct meeting - check with spring team to see whether or not they included tutorials",
+ "code_links": [
+  {
+   "covidence_id": "271",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/EdCFWilson/rrapidmarkov",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "271",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40258-021-00664-2",
+   "citation": "Wilson 2021",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0271_Wilson_2021/papers/01_Wilson_2021",
+   "file": "studies/0271_Wilson_2021/papers/01_Wilson_2021/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

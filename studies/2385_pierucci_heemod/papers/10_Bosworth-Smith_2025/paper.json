@@ -1,0 +1,33 @@
+{
+ "doi": "10.36469/001c.130066",
+ "title": "Cost-Effectiveness Analysis of a Heart Failure Management System in the United States",
+ "year": 2025,
+ "journal": "Journal of health economics and outcomes research",
+ "authors": [
+  "Antonia Bosworth Smith",
+  "Ubong Silas",
+  "Alex Veloz",
+  "Peter J. Mallow",
+  "Barbara Pisani",
+  "Diana Bonderman",
+  "Rhodri Saunders"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4408520494",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/40109354",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11922182",
+ "pdf_source": null,
+ "pdf_version": null,
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=11922182&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11922182/pdf/",
+   "result": "not_pdf:text/html; charset=utf-8"
+  }
+ ],
+ "status": "no_oa_pdf"
+}

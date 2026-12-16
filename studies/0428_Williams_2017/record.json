@@ -1,0 +1,62 @@
+{
+ "covidence_id": "428",
+ "folder": "0428_Williams_2017",
+ "record_type": "paper",
+ "study_label": "Williams 2017",
+ "title": "Cost-effectiveness Analysis in R Using a Multi-state Modeling Survival Analysis Framework: A Tutorial.",
+ "authors": "Williams, Claire; Lewsey, James D; Briggs, Andrew H; Mackay, Daniel F",
+ "year": "2017",
+ "journal": "Medical Decision Making",
+ "doi": "10.1177/0272989X16651869",
+ "pmid": "27281337",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "https://libkey.io/libraries/269/articles/59169370/full-text-file",
+ "covidence_files": "",
+ "n_code_links": 2,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "428",
+   "role": "primary",
+   "host": "website",
+   "url": "https://www.gla.ac.uk/media/Media_425726_smxx.zip",
+   "evidence": "agent:the R commands for the illustration later in the article are available from www.gla.ac.uk/hehta/reports/cwilliams",
+   "status": "downloaded",
+   "comment": "Landing page https://www.gla.ac.uk/schools/healthwellbeing/research/hehta/cwilliams links the zip (HTTP 200, verified as a zip archive). The zip is an author-hosted tutorial bundle (updated 2019), not the MDM supplement. Files are unchanged; the zip was unpacked with unzip (no code was run). The tut",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "428",
+   "role": "additional",
+   "host": "supplement",
+   "url": "https://journals.sagepub.com/doi/suppl/10.1177/0272989X16651869",
+   "evidence": "agent:Supplementary material for this article is available on the Medical Decision Making Web site at http://journals.sagepub.com/home/mdm",
+   "status": "blocked",
+   "comment": "The journal article and supplement pages return HTTP 403 to scripted requests (https://journals.sagepub.com/doi/10.1177/0272989X16651869 and https://journals.sagepub.com/doi/suppl/10.1177/0272989X16651869). The journal supplement could therefore not be checked. A human should open it in a browser to",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "428",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/0272989X16651869",
+   "citation": "Williams 2017",
+   "evidence": "record",
+   "status": "have_pdf",
+   "dir": "studies/0428_Williams_2017/papers/01_Williams_2017",
+   "file": "studies/0428_Williams_2017/papers/01_Williams_2017/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

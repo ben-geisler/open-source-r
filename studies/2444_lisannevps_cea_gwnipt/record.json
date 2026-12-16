@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2444",
+ "folder": "2444_lisannevps_cea_gwnipt",
+ "record_type": "repo",
+ "study_label": "lisannevps 2025",
+ "title": "lisannevps/cea_gwnipt",
+ "authors": "lisannevps",
+ "year": "2025",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/lisannevps/cea_gwnipt",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "van Prooyen Schuurman, L., de Koning, H. J., Meier, E., Galjaard, R.-J. H., & van Ravesteyn, N. T. (2025). Clinical and economic impact of genome-wide non-invasive prenatal testing (NIPT) as a first-tier screening method compared to targeted NIPT and first-trimester combined testing: A modeling study. PLOS Medicine, 22(11), e1004790. https://doi.org/10.1371/journal.pmed.1004790",
+ "code_links": [
+  {
+   "covidence_id": "2444",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/lisannevps/cea_gwnipt",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2444",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1371/journal.pmed.1004790",
+   "citation": "van Prooyen Schuurman 2025. Clinical and economic impact of genome-wide non-invasive prenatal testing (NIPT) as a first-tier screening method compared to targeted NIPT and first-trimester combined testing: A modeling study. PLOS Medicine",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2444_lisannevps_cea_gwnipt/papers/01_vanProoyenSchuurman_2025",
+   "file": "studies/2444_lisannevps_cea_gwnipt/papers/01_vanProoyenSchuurman_2025/main.pdf",
+   "comment": "Paper gives the analysis code at a GitLab project of the same name (cea_gwnipt) under the Erasmus MC public-health group. This GitHub repo may be a mirror or a derived copy, which the files cannot confirm. Paper calls itself a modeling study with cost per diagnosed case and no QALYs; the authors sta",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "no",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "doi": "10.1002/sim.8045",
+ "title": "A full Bayesian model to handle structural ones and missingness in economic evaluations from individual‐level data",
+ "year": 2018,
+ "journal": "Statistics in Medicine",
+ "authors": [
+  "Andrea Gabrio",
+  "Alexina J. Mason",
+  "Gianluca Baio"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W2787113095",
+ "oa_status": "green",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/30565727",
+ "pmcid": null,
+ "pdf_source": "https://researchonline.lshtm.ac.uk/id/eprint/4650281/1/Gabrio-etal-2018%28accepted%29.pdf",
+ "pdf_version": "acceptedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://researchonline.lshtm.ac.uk/id/eprint/4650281/1/Gabrio-etal-2018%28accepted%29.pdf",
+   "result": "pdf",
+   "bytes": 5829769
+  }
+ ],
+ "status": "have_pdf"
+}

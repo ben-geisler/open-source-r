@@ -1,0 +1,29 @@
+{
+ "doi": "10.1016/j.jval.2018.05.004",
+ "title": "Calculating the Expected Value of Sample Information Using Efficient Nested Monte Carlo: A Tutorial",
+ "year": 2018,
+ "journal": "Value in Health",
+ "authors": [
+  "Anna Heath",
+  "Gianluca Baio"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W2798554280",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/30442277",
+ "pmcid": null,
+ "pdf_source": "https://arxiv.org/pdf/1709.02319",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://www.valueinhealthjournal.com/article/S1098301518322010/pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://arxiv.org/pdf/1709.02319",
+   "result": "pdf",
+   "bytes": 138501
+  }
+ ],
+ "status": "have_pdf"
+}

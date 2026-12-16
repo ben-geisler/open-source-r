@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2292",
+ "folder": "2292_RonHandels_2026",
+ "record_type": "paper",
+ "study_label": "RonHandels 2026",
+ "title": "Prevention of dementia using mobile phone applications (PRODEMOS) � a health-economic cost-utility analysis in people aged 55�75 years with low socio-economic status",
+ "authors": "Ron Handels; Marieke Hoevenaar-Blom; Manshu Song; Carol Brayne; Eric Moll van Charante; Fiona E. Matthews; Junfang Xu; Linus Jönsson; Nicola Coley; Rachael Brooks; Xuening Jian; Tingting Qin; Youxin Wang; Wei Wang; Edo Richard; Anders Wimo",
+ "year": "2026",
+ "journal": "The Journal of Prevention of Alzheimer's Disease",
+ "doi": "10.1016/j.tjpad.2026.100526",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "2379",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "1-s2.0-S2274580726000506-main.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "2292",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/ronhandels/prodemos",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "same repo as record 2379",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2292",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1016/j.tjpad.2026.100526",
+   "citation": "RonHandels 2026",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2292_RonHandels_2026/papers/01_RonHandels_2026",
+   "file": "studies/2292_RonHandels_2026/papers/01_RonHandels_2026/main.pdf",
+   "comment": "",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "yes",
+   "source_record": "2379"
+  }
+ ]
+}

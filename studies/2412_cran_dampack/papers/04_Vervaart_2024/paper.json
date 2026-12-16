@@ -1,0 +1,27 @@
+{
+ "doi": "10.1177/0272989X241279459",
+ "title": "Calculating the Expected Net Benefit of Sampling for Survival Data: A Tutorial and Case Study",
+ "year": 2024,
+ "journal": "Medical Decision Making",
+ "authors": [
+  "Mathyn Adrianus Marinus Vervaart"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4402729556",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/39305058",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11490075",
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=11490075&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11490075/pdf/10.1177_0272989X241279459.pdf",
+   "result": "not_pdf:text/html; charset=utf-8"
+  }
+ ],
+ "status": "have_pdf"
+}

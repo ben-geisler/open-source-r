@@ -1,0 +1,23 @@
+{
+ "doi": "10.1016/j.jval.2021.06.001",
+ "title": "Cost-Effectiveness of Magnetic Resonance Imaging in Prostate Cancer Screening: A Microsimulation Study",
+ "year": 2021,
+ "journal": "Value in Health",
+ "authors": [
+  "Shuang Hao",
+  "Andreas Karlsson",
+  "Emelie Heintz",
+  "K. Miriam Elfström",
+  "Tobias Nordström",
+  "Mark Clements"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3192127954",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/34838274",
+ "pmcid": null,
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [],
+ "status": "have_pdf"
+}

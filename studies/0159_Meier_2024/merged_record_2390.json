@@ -1,0 +1,45 @@
+{
+ "covidence_id": "2390",
+ "folder": "2390_NiklausMeier_HB_CE_microsimulation",
+ "record_type": "repo",
+ "study_label": "NiklausMeier 2023",
+ "title": "NiklausMeier/HB_CE_microsimulation",
+ "authors": "NiklausMeier",
+ "year": "2023",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/NiklausMeier/HB_CE_microsimulation",
+ "zenodo_record": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Meier N, Fuchs H, Galactionova K, Hermans C, Pletscher M, Schwenkglenks M. “Cost-Effectiveness Analysis of Etranacogene Dezaparvovec Versus Extended Half-Life Prophylaxis for Moderate-to-Severe Haemophilia B in Germany.” PharmacoEconomics – Open. 2024;8(3):373–387. DOI: 10.1007/s41669-024-00480-z",
+ "abstract": "Description: R code for Hemophilia B cost-effectiveness microsimulation | README: This repository contains the R code for a de novo cost-effectiveness microsimulation. Population: Moderate-to-severe haemophilia B Intervention: Etranacogene Dezaparvovec (ED) Comparator: Prophylactic extended half-life factor IX (EHL-FIX) Outcomes: Discounted life years, quality-adjusted life years, costs, incremental cost-effectiveness ratio, incremental net monetary benefit A publication of the work based on this model has been accepted by PharmacoEconomics - Open and can be accessed at https://link.springer.com/article/10.1007/s41669-024-00480-z. I have uploaded the model with all required R code and data for the sake of transparency and as a resource for future modellers. If interested, please feel free to develop the model further, e.g., by adding further treatment strategies, sources of costs, or other data sources. These files can be downloaded and then run by a suitable version of R. The model was mainly developed in R 4.2.1 but should be compatible with future versions, as long as the required packages do not change. The following packages (and their dependencies) are required: ggplot2, RColorBrewer, pander, data.table, lookup, truncnorm, ggpubr, plyr, ggrepel, captioner, rmarkdown, kableExtra, mgcv, grf, policytree, rpart, rpart.plot, rattle, glmnet, fastDummies, DiagrammeRsvg, broom, flextable, scales, dplyr, MASS, rsvg, knitr These packages are installed and loaded in automatically when running the '00_master_file.R' script.",
+ "code_links": [
+  {
+   "covidence_id": "2390",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/NiklausMeier/HB_CE_microsimulation",
+   "evidence": "record",
+   "status": "todo",
+   "comment": "record is itself the repository"
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2390",
+   "paper_no": "1",
+   "role": "candidate",
+   "doi": "10.1007/s41669-024-00480-z",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  }
+ ]
+}

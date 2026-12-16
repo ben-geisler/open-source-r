@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2187",
+ "folder": "2187_Bilancia_2025",
+ "record_type": "code_archive",
+ "study_label": "Bilancia 2025",
+ "title": "Code accompanying the paper \"A Multi-State Markovian Model of the Economic Burden for Allergy Immunotherapy\", to appear in Applied Stochastic Models in Business and Industry",
+ "authors": "Bilancia, Massimo",
+ "year": "2025",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "15220270",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "https://zenodo.org/records/15220270",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "this is the accompanying repository for a full length manuscript of a full economic evaluation so I would include it.",
+ "code_links": [
+  {
+   "covidence_id": "2187",
+   "role": "primary",
+   "host": "zenodo",
+   "url": "https://zenodo.org/records/15220270",
+   "evidence": "covidence_ref",
+   "status": "downloaded",
+   "comment": "record is itself the code archive",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2187",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1002/asmb.70017",
+   "citation": "Bilancia 2025. A Multistate Markovian Model of the Economic Burden for Allergy Immunotherapy. Applied Stochastic Models in Business and Industry",
+   "evidence": "note",
+   "status": "no_oa_pdf",
+   "dir": "studies/2187_Bilancia_2025/papers/01_Bilancia_2025",
+   "file": "",
+   "comment": "Crossref confirms the DOI and authors (Bilancia, Serviddio; 2025-05). Crossref title reads \"A Multistate Markovian Model\" (no hyphen), which differs from the brief's \"Multi-State\" spelling. Fetch_paper.py reports closed access and no PDF. Economic evaluation judged from title and from the code: 1.si",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "yes",
+   "source_record": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "covidence_id": "210",
+ "folder": "0210_Naylor_2023",
+ "record_type": "paper",
+ "study_label": "Naylor 2023",
+ "title": "Extensions of Health Economic Evaluations in R for Microsoft Excel Users: A Tutorial for Incorporating Heterogeneity and Conducting Value of Information Analyses.",
+ "authors": "Naylor, Nichola R; Williams, Jack; Green, Nathan; Lamrock, Felicity; Briggs, Andrew",
+ "year": "2023",
+ "journal": "Pharmacoeconomics",
+ "doi": "10.1007/s40273-022-01203-0",
+ "pmid": "36437359",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial; snowboarding 🏂",
+ "covidence_reference_urls": "",
+ "covidence_files": "Naylor-2023-Extensions of Health Economic Eval.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "https://github.com/Excel-R-tutorials/Markov_Extensions",
+ "code_links": [
+  {
+   "covidence_id": "210",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Excel-R-tutorials/Markov_Extensions",
+   "evidence": "note+fulltext",
+   "status": "downloaded",
+   "comment": "paper reference list cites Excel-R-tutorials/Extensions_Paper",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "210",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40273-022-01203-0",
+   "citation": "Naylor 2023",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0210_Naylor_2023/papers/01_Naylor_2023",
+   "file": "studies/0210_Naylor_2023/papers/01_Naylor_2023/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

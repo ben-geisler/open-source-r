@@ -1,0 +1,62 @@
+{
+ "covidence_id": "251",
+ "folder": "0251_Candio_2022",
+ "record_type": "paper",
+ "study_label": "Candio 2022",
+ "title": "Modelling decay in effectiveness for evaluation of behaviour change interventions: a tutorial for public health economists.",
+ "authors": "Candio, Paolo; Pouwels, Koen B; Meads, David; Hill, Andrew J; Bojke, Laura; Williams, Claire",
+ "year": "2022",
+ "journal": "European Journal of Health Economics",
+ "doi": "10.1007/s10198-021-01417-7",
+ "pmid": "34914010",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "",
+ "covidence_files": "Candio-2022-Modelling decay in effectiveness f.pdf | 10198_2021_1417_MOESM1_ESM (1).pdf",
+ "n_code_links": 2,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "251",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs10198-021-01417-7/MediaObjects/10198_2021_1417_MOESM1_ESM.docx",
+   "evidence": "agent:R code in ESM (supplement PDF is in Covidence)",
+   "status": "downloaded",
+   "comment": "Springer ESM (Word). Appendix IV 'R code' is printed as text in the file, not as a separate .R script. Kept unchanged, not extracted.",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "251",
+   "role": "additional",
+   "host": "supplement",
+   "url": "studies/0251_Candio_2022/papers/01_Candio_2022/supplement/02__10198_2021_1417_MOESM1_ESM (1).pdf",
+   "evidence": "agent:R code in ESM (supplement PDF is in Covidence)",
+   "status": "not_found",
+   "comment": "Copy of the existing supplement PDF (already in papers/01_Candio_2022/supplement/, which was not moved). Appendix IV R CODE is printed as text in the PDF. Its content matches the Word ESM above. Kept unchanged.",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "251",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s10198-021-01417-7",
+   "citation": "Candio 2022",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0251_Candio_2022/papers/01_Candio_2022",
+   "file": "studies/0251_Candio_2022/papers/01_Candio_2022/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

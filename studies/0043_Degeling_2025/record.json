@@ -1,0 +1,52 @@
+{
+ "covidence_id": "43",
+ "folder": "0043_Degeling_2025",
+ "record_type": "paper",
+ "study_label": "Degeling 2025",
+ "title": "Discrete Event Simulation in R using the 'Simmer' Package for Health Economic Modelling: A Tutorial and Illustration in Colon Cancer.",
+ "authors": "Degeling, Koen; Karnon, Jonathan; van de Ven, Michiel; Brennan, Alan; Koffijberg, Hendrik",
+ "year": "2025",
+ "journal": "Applied Health Economics & Health Policy",
+ "doi": "10.1007/s40258-025-00983-8",
+ "pmid": "40528145",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "https://github.com/koendegeling/DES_tutor%20ial_AHEA.git",
+ "covidence_files": "Degeling-2025-Discrete Event Simulation in R u.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "All R scripts and data files related to this tutorial are available as Supplementary Material with this manuscript, as well\nas from GitHub (https://github.com/koendegeling/DES_tutor\nial_AHEA.git)",
+ "code_links": [
+  {
+   "covidence_id": "43",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/koendegeling/DES_tutorial_AHEA",
+   "evidence": "fulltext+covidence_ref",
+   "status": "downloaded",
+   "comment": "also Zenodo 10.5281/zenodo.15295123",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "43",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40258-025-00983-8",
+   "citation": "Degeling 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0043_Degeling_2025/papers/01_Degeling_2025",
+   "file": "studies/0043_Degeling_2025/papers/01_Degeling_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

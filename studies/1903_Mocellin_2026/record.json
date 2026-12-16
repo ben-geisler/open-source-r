@@ -1,0 +1,52 @@
+{
+ "covidence_id": "1903",
+ "folder": "1903_Mocellin_2026",
+ "record_type": "paper",
+ "study_label": "Mocellin 2026",
+ "title": "A Framework for Patient Prioritization in Bariatric Surgery Using a Predictive Success Score Versus a First-In First-Out Approach: A Cost-Effectiveness Analysis",
+ "authors": "Mocellin, FS; Neyeloff, JL; Fogliatto, FS; Blume, C; Bahia, L; Schaan, BD",
+ "year": "2026",
+ "journal": "VALUE IN HEALTH REGIONAL ISSUES",
+ "doi": "10.1016/j.vhri.2025.101497",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "PIIS2212109925004236.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "R code available in supplementary material",
+ "code_links": [
+  {
+   "covidence_id": "1903",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://ars.els-cdn.com/content/image/1-s2.0-S2212109925004236-mmc2.docx",
+   "evidence": "agent:providing the integral source code as supplementary material",
+   "status": "downloaded",
+   "comment": "Elsevier supplement (mmc2, Word). Appendix with Supplementary Figures 1-4, then 'Model Code' section containing the R model printed as text. Kept unchanged, not extracted.",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "1903",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1016/j.vhri.2025.101497",
+   "citation": "Mocellin 2026",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/1903_Mocellin_2026/papers/01_Mocellin_2026",
+   "file": "studies/1903_Mocellin_2026/papers/01_Mocellin_2026/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

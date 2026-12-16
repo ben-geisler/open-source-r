@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2391",
+ "folder": "2391_n8thangreen_VANTDET",
+ "record_type": "repo",
+ "study_label": "n8thangreen 2018",
+ "title": "n8thangreen/VANTDET",
+ "authors": "n8thangreen",
+ "year": "2018",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/n8thangreen/VANTDET",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Halliday A, Jain P, Hoang L, et al. “New technologies for diagnosing active TB: the VANTDET diagnostic accuracy study.” Efficacy and Mechanism Evaluation. 2021;8(5). DOI: 10.3310/eme08050\n. The economic evaluation is in Chapter 7",
+ "code_links": [
+  {
+   "covidence_id": "2391",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/n8thangreen/VANTDET",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2391",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.3310/eme08050",
+   "citation": "Halliday 2021. New technologies for diagnosing active TB: the VANTDET diagnostic accuracy study. Efficacy and Mechanism Evaluation",
+   "evidence": "note",
+   "status": "unresolved",
+   "dir": "studies/2391_n8thangreen_VANTDET/papers/01_Halliday_2021",
+   "file": "",
+   "comment": "DOI resolves to the NIHR EME report. OpenAlex lists it as diamond OA. Routes tried: (1) scripts/fetch_paper.py: no PDF; the Bristol repository copy returned 403. (2) NIHR Journals Library page returned HTTP 403 to curl and WebFetch. (3) NCBI Bookshelf NBK569471 (free full report per search results):",
+   "paper_type": "other",
+   "pdf_version": "",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

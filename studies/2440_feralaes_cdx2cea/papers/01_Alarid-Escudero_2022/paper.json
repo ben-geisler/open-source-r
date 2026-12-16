@@ -1,0 +1,25 @@
+{
+ "doi": "10.1016/j.jval.2021.07.019",
+ "title": "CDX2 Biomarker Testing and Adjuvant Therapy for Stage II Colon Cancer: An Exploratory Cost-Effectiveness Analysis",
+ "year": 2021,
+ "journal": "Value in Health",
+ "authors": [
+  "Fernando Alarid‐Escudero",
+  "Deborah Schrag",
+  "Karen M. Kuntz"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3209577548",
+ "oa_status": "bronze",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/35227453",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/8894795",
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=8894795&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "have_pdf"
+}

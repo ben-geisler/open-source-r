@@ -1,0 +1,52 @@
+{
+ "covidence_id": "167",
+ "folder": "0167_Wright_2023",
+ "record_type": "paper",
+ "study_label": "Wright 2023",
+ "title": "Development of a point-of-care genetic test for effective treatment of ischaemic stroke: an early model-based cost-effectiveness analysis.",
+ "authors": "Wright, Stuart; McDermott, John; Sen, Dwaipayan; Smith, Craig; Newman, William; Payne, Katherine",
+ "year": "2023",
+ "journal": "Wellcome Open Research",
+ "doi": "10.12688/wellcomeopenres.19202.1",
+ "pmid": "37869733",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "wellcomeopenres-8-21284.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "167",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/stuwrighthealthecon/CYP2C19",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "also Zenodo 10.5281/zenodo.7708459",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "167",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.12688/wellcomeopenres.19202.1",
+   "citation": "Wright 2023",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0167_Wright_2023/papers/01_Wright_2023",
+   "file": "studies/0167_Wright_2023/papers/01_Wright_2023/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

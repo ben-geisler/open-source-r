@@ -1,0 +1,38 @@
+{
+ "doi": "10.1002/cam4.70083",
+ "title": "Cost‐effectiveness analysis of osimertinib plus chemotherapy for patients with EGFR ‐mutated advanced non‐small cell lung cancer",
+ "year": 2024,
+ "journal": "Cancer Medicine",
+ "authors": [
+  "Wentao Tian",
+  "Lishui Niu",
+  "Rongrong Zhou",
+  "Ziqi Wang",
+  "Jiaoyang Ning",
+  "Ruoyu Lu",
+  "Yin Shi",
+  "Zhaohua Tan"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4402006552",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/39206619",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11358701",
+ "pdf_source": null,
+ "pdf_version": null,
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=11358701&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cam4.70083",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11358701/pdf/CAM4-13-e70083.pdf",
+   "result": "not_pdf:text/html; charset=utf-8"
+  }
+ ],
+ "status": "no_oa_pdf"
+}

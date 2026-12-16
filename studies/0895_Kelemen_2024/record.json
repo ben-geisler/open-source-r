@@ -1,0 +1,62 @@
+{
+ "covidence_id": "895",
+ "folder": "0895_Kelemen_2024",
+ "record_type": "paper",
+ "study_label": "Kelemen 2024",
+ "title": "Evaluating the cost-effectiveness of polygenic risk score-stratified screening for abdominal aortic aneurysm",
+ "authors": "Kelemen M.; Danesh J.; Di Angelantonio E.; Inouye M.; O'Sullivan J.; Pennells L.; Roychowdhury T.; Sweeting M.J.; Wood A.M.; Harrison S.; Kim L.G.",
+ "year": "2024",
+ "journal": "Nature Communications",
+ "doi": "10.1038/s41467-024-52452-w",
+ "pmid": "39277617",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "s41467-024-52452-w.pdf",
+ "n_code_links": 2,
+ "n_paper_links": 1,
+ "screening_notes": "Code to perform all PRS development analyses reported in this\nmanuscript is available at https://www.github.com/mkelcb/aaa-paper.\nOur final PRS model is deposited in the PGS Catalog42 at https://www.\npgscatalog.org/ and is available to download under accession code\nPGS003429. The full DES model is available at https://github.com/\nmikesweeting/AAA_DES_model.",
+ "code_links": [
+  {
+   "covidence_id": "895",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/mikesweeting/AAA_DES_model",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "895",
+   "role": "related",
+   "host": "github",
+   "url": "https://github.com/mkelcb/aaa-paper",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "PRS development code (not the economic model)",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "895",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1038/s41467-024-52452-w",
+   "citation": "Kelemen 2024",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0895_Kelemen_2024/papers/01_Kelemen_2024",
+   "file": "studies/0895_Kelemen_2024/papers/01_Kelemen_2024/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

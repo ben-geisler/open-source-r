@@ -1,0 +1,78 @@
+{
+ "covidence_id": "2405",
+ "folder": "2405_cran_hesim",
+ "record_type": "repo",
+ "study_label": "cran 2017",
+ "title": "cran/hesim",
+ "authors": "cran",
+ "year": "2017",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/cran/hesim",
+ "zenodo_record": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 4,
+ "screening_notes": "“Flexible Approaches Based on Multistate Models and Microsimulation to Perform Real-World Cost-Effectiveness Analyses: An Application to Proprotein Convertase Subtilisin-Kexin Type 9 Inhibitors.” Value in Health, 2024. DOI: 10.1016/j.jval.2024.03.008. Xu et al. “Spectrum of Models for Assessing the Cost Effectiveness of Total Knee Replacement Implants: A Comparison of Discrete-Time Cohort Markov and Continuous-Time Individual-Level Multistate Models.” PharmacoEconomics. 2026;44:477–494. Chen, E.YT., Dickman, P.W. & Clements, M.S. A Multistate Model Incorporating Relative Survival Extrapolation and Mixed Time Scales for Health Technology Assessment. PharmacoEconomics 43, 297–310 (2025). https://doi.org/10.1007/s40273-024-01457-w. Zafari, Z., et al. (2026). Cost-Effectiveness of Endovascular vs Open Surgery for Chronic Limb-Threatening Ischemia. JAMA Network Open, 9(8), e2627335. https://doi.org/10.1001/jamanetworkopen.2026.27335. PLOS ONE (2026), 21(1), e0341154. https://doi.org/10.1371/journal.pone.0341154.",
+ "abstract": "Description: This is a read-only mirror of the CRAN R package repository. hesim — Health Economic Simulation Modeling and Decision Analysis. Homepage: https://hesim-dev.github.io/hesim/, https://github.com/hesim-dev/hesim Report bugs for this package: https://github.com/hesim-dev/hesim/issues | README: hesim is a modular and computationally efficient R package for health economic simulation modeling and decision analysis that provides a general framework for integrating statistical analyses with economic evaluation. The package supports cohort discrete time state transition models (DTSTMs), N-state partitioned survival models (PSMs), and individual-level continuous time state transition models (CTSTMs), encompassing both Markov (time-homogeneous and time-inhomogeneous) and semi-Markov processes. It heavily utilizes Rcpp and data.table, making individual-level simulation, probabilistic sensitivity analysis (PSA), and incorporation of patient heterogeneity fast. Features of the current version can be summarized as follows: - Cohort DTSTMs, individual-level CTSTMs, and N-state PSMs that encompass Markov and semi-Markov processes - Options to build models directly from fitted statistical models or by defining them in terms of expressions - Parameter estimates from either an R based model or from an external source - Convenience functions for sampling model parameters from parametric distributions or via bootstrapping - Parameter uncertainty propagated with PSA - Modeling patient heterogeneity - Performing cost-effectiveness analyses and representing decision uncertainty from PSAs - Simulation code written in C++ to boost performance There are two good places to start: 2.",
+ "code_links": [
+  {
+   "covidence_id": "2405",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/cran/hesim",
+   "evidence": "record",
+   "status": "todo",
+   "comment": "record is itself the repository"
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2405",
+   "paper_no": "1",
+   "role": "candidate",
+   "doi": "10.1016/j.jval.2024.03.008",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  },
+  {
+   "covidence_id": "2405",
+   "paper_no": "2",
+   "role": "candidate",
+   "doi": "10.1007/s40273-024-01457-w",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  },
+  {
+   "covidence_id": "2405",
+   "paper_no": "3",
+   "role": "candidate",
+   "doi": "10.1001/jamanetworkopen.2026.27335",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  },
+  {
+   "covidence_id": "2405",
+   "paper_no": "4",
+   "role": "candidate",
+   "doi": "10.1371/journal.pone.0341154",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  }
+ ]
+}

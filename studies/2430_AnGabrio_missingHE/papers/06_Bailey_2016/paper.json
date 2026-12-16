@@ -1,0 +1,40 @@
+{
+ "doi": "10.3310/hta20910",
+ "title": "The Men’s Safer Sex project: intervention development and feasibility randomised controlled trial of an interactive digital intervention to increase condom use in men",
+ "year": 2016,
+ "journal": "Health Technology Assessment",
+ "authors": [
+  "Julia Bailey",
+  "Rosie Webster",
+  "Rachael Maree Hunter",
+  "Mark Griffin",
+  "Nick Freemantle",
+  "Greta Rait",
+  "Claudia S. Estcourt",
+  "Susan Michie",
+  "Jane Anderson",
+  "Judith Stephenson",
+  "Makeda Gerressu",
+  "Chee Siang Ang",
+  "Elizabeth Murray"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W2566444022",
+ "oa_status": "diamond",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/27966409",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/5204131",
+ "pdf_source": "https://njl-admin.nihr.ac.uk/document/download/2009383",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=5204131&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://njl-admin.nihr.ac.uk/document/download/2009383",
+   "result": "pdf",
+   "bytes": 27965785
+  }
+ ],
+ "status": "have_pdf"
+}

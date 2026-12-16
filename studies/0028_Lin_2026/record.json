@@ -1,0 +1,62 @@
+{
+ "covidence_id": "28",
+ "folder": "0028_Lin_2026",
+ "record_type": "paper",
+ "study_label": "Lin 2026",
+ "title": "Beyond the States: Developing a Discrete Event Simulation Model Using R.",
+ "authors": "Lin, Ziyi; Briggs, Andrew",
+ "year": "2026",
+ "journal": "Pharmacoeconomics",
+ "doi": "10.1007/s40273-025-01560-6",
+ "pmid": "41313401",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial; snowboarding 🏂",
+ "covidence_reference_urls": "",
+ "covidence_files": "Lin-2026-Beyond the States_ Developing a Discr.pdf",
+ "n_code_links": 2,
+ "n_paper_links": 1,
+ "screening_notes": "1. main paper link: the entire code is\nhosted on GitHub: https://github.com/LSHTM-GHECO/SCVPM-DES.\n2. snow ball link: https://github.com/yiqiaoxin/CVDmodel",
+ "code_links": [
+  {
+   "covidence_id": "28",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/LSHTM-GHECO/SCVPM-DES",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "28",
+   "role": "related",
+   "host": "github",
+   "url": "https://github.com/yiqiaoxin/CVDmodel",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "snowball: source model the DES is built from",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "28",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40273-025-01560-6",
+   "citation": "Lin 2026",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0028_Lin_2026/papers/01_Lin_2026",
+   "file": "studies/0028_Lin_2026/papers/01_Lin_2026/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

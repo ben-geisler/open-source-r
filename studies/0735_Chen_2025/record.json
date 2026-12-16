@@ -1,0 +1,52 @@
+{
+ "covidence_id": "735",
+ "folder": "0735_Chen_2025",
+ "record_type": "paper",
+ "study_label": "Chen 2025",
+ "title": "Evaluating the Health Economic Impacts of Baloxavir Marboxil and Oseltamivir for the Treatment of Influenza in Adult Outpatients in Hong Kong: A Cost-Effectiveness Analysis",
+ "authors": "Chen R.; Shao Z.; Bi K.; Cowling B.J.; Du Z.",
+ "year": "2025",
+ "journal": "SSRN",
+ "doi": "10.2139/ssrn.5085546",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "2442",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "Influenza Resp Viruses - 2026 - Chen - Evaluating the Health Economic Impacts of Baloxavir Marboxil and Oseltamivir for the.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "735",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/RuohanCHEN01/Cost-effectiveness-Analysis",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "same repo as record 2442",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "735",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1111/irv.70243",
+   "citation": "Chen 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0735_Chen_2025/papers/01_Chen_2025",
+   "file": "studies/0735_Chen_2025/papers/01_Chen_2025/main.pdf",
+   "comment": "Covidence record carries the SSRN preprint DOI 10.2139/ssrn.5085546; the uploaded PDF is the published article (Influenza Other Respir Viruses 2026)",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "no",
+   "source_record": "2442"
+  }
+ ]
+}

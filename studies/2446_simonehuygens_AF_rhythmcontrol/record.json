@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2446",
+ "folder": "2446_simonehuygens_AF_rhythmcontrol",
+ "record_type": "repo",
+ "study_label": "simonehuygens 2025",
+ "title": "simonehuygens/AF-rhythmcontrol",
+ "authors": "simonehuygens",
+ "year": "2025",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/simonehuygens/AF-rhythmcontrol",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "2446",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/simonehuygens/AF-rhythmcontrol",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2446",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1007/s40273-026-01604-5",
+   "citation": "Huygens 2026. The Cost Utility of Rhythm Control Treatment Sequences in Patients with Atrial Fibrillation: Anti-arrhythmic Drugs Versus Catheter Ablation. PharmacoEconomics",
+   "evidence": "discovered",
+   "status": "have_pdf",
+   "dir": "studies/2446_simonehuygens_AF_rhythmcontrol/papers/01_Huygens_2026",
+   "file": "studies/2446_simonehuygens_AF_rhythmcontrol/papers/01_Huygens_2026/main.pdf",
+   "comment": "Found by web search (WebSearch returned a 2026 PharmacoEconomics listing by Huygens and Versteegh) and matched in Crossref to title, first author and co-author Versteegh. The repo is the model whose structure is described in the paper (AAD vs catheter ablation sequences, Dutch model), but the repo d",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

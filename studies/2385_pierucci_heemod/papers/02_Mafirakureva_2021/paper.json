@@ -1,0 +1,51 @@
+{
+ "doi": "10.1111/jvh.13422",
+ "title": "Cost‐effectiveness of screening and treatment using direct‐acting antivirals for chronic Hepatitis C virus in a primary care setting in Karachi, Pakistan",
+ "year": 2020,
+ "journal": "Journal of Viral Hepatitis",
+ "authors": [
+  "Nyashadzaishe Mafirakureva",
+  "Aaron Guanliang Lim",
+  "Gul Ghuttai Khalid",
+  "Khawar Aslam",
+  "Linda Campbell",
+  "Hassaan Zahid",
+  "Rafaël Van den Bergh",
+  "Grégoire Falq",
+  "Camille Fortas",
+  "Yves Wailly",
+  "Rosa Auat",
+  "Dmytro Donchuk",
+  "Anne Loarec",
+  "Joanna Coast",
+  "Peter T. Vickerman",
+  "Josephine G. Walker"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3092210329",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/33051950",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/7821258",
+ "pdf_source": "https://eprints.whiterose.ac.uk/id/eprint/168517/16/jvh.13422.pdf",
+ "pdf_version": "acceptedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=7821258&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jvh.13422",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://research-information.bris.ac.uk/en/publications/b74c261b-f00b-45ee-9f0f-cad14f71562c",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://eprints.whiterose.ac.uk/168517/16/jvh.13422.pdf",
+   "result": "pdf",
+   "bytes": 805841
+  }
+ ],
+ "status": "have_pdf"
+}

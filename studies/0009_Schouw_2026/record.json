@@ -1,0 +1,52 @@
+{
+ "covidence_id": "9",
+ "folder": "0009_Schouw_2026",
+ "record_type": "paper",
+ "study_label": "Schouw 2026",
+ "title": "Cost-effectiveness of [11C]Choline PET/CT as first-line imaging in primary hyperparathyroidism.",
+ "authors": "Schouw, H M; Melis, J; Lutterop, J W; Boersma, H H; Noltes, M E; van der Hilst, C S; Bonnema, M I; Appelman, A P A; Zandee, W T; Kruijff, S; Vermeulen, K M; Brouwers, A H",
+ "year": "2026",
+ "journal": "European Journal of Nuclear Medicine & Molecular Imaging",
+ "doi": "10.1007/s00259-025-07746-6",
+ "pmid": "41661253",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "coded in R BUT...",
+ "covidence_reference_urls": "https://link.springer.com/article/10.1007/s00259-025-07746-6#additional-information",
+ "covidence_files": "Schouw-2026-Cost-effectiveness of [11C]Choline.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "The R model made in R-studio is provided as Online\nResource 1. Link: https://link.springer.com/article/10.1007/s00259-025-07746-6#additional-information",
+ "code_links": [
+  {
+   "covidence_id": "9",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs00259-025-07746-6/MediaObjects/259_2025_7746_MOESM3_ESM.r",
+   "evidence": "agent:The R model made in R-studio is provided as Online Resource 1.",
+   "status": "downloaded",
+   "comment": "Online Resource 1 (the R script, about 1457 lines, 'NB AI generated' header). Springer file is MOESM3; saved unchanged.",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "9",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s00259-025-07746-6",
+   "citation": "Schouw 2026",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0009_Schouw_2026/papers/01_Schouw_2026",
+   "file": "studies/0009_Schouw_2026/papers/01_Schouw_2026/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

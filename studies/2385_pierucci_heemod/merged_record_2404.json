@@ -1,0 +1,67 @@
+{
+ "covidence_id": "2404",
+ "folder": "2404_cran_heemod",
+ "record_type": "repo",
+ "study_label": "cran 2015",
+ "title": "cran/heemod",
+ "authors": "cran",
+ "year": "2015",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/cran/heemod",
+ "zenodo_record": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 3,
+ "screening_notes": "Initial nonoperative management versus emergency laparoscopic appendectomy, BMC Health Services Research (2020;20:1019). Kouame, J. M., Kouakou, C., Gnanou, S., Yacouba, B., & Siani, C. (2026). Markov modeling in R: Advanced method using a cost-effectiveness analysis. PLOS ONE, 21(6), e0350698. https://doi.org/10.1371/journal.pone.0350698. Zhou, T., et al. (2026). Cost-effectiveness analysis of combined immunotherapy regimens in non-squamous NSCLC following TKI resistance. Frontiers in Public Health, 14, 1860791. https://doi.org/10.3389/fpubh.2026.1860791. Journal of Health Economics and Outcomes Research (2025), 12(1), 113–119. https://doi.org/10.36469/001c.130066. Pembrolizumab versus docetaxel for second-line non-small cell lung cancer in China, Cancer Medicine (2019). Osimertinib plus chemotherapy for advanced EGFR-mutated non-small cell lung cancer, Cancer Medicine (2024).",
+ "abstract": "Description: This is a read-only mirror of the CRAN R package repository. heemod — Markov Models for Health Economic Evaluations. Homepage: https://aphp.github.io/heemod/ Report bugs for this package: https://github.com/aphp/heemod/issues | README: Markov Models for Health Economic Evaluations. An implementation of the modelling and reporting features described in reference textbooks and guidelines: deterministic and probabilistic sensitivity analysis, heterogeneity analysis, time dependency on state-time and model-time (semi-Markov and non-homogeneous Markov models), etc. Filipović-Pierucci A, Zarca K and Durand-Zaleski I (2017). “Markov Models for Health Economic Evaluation: The R Package heemod.” *ArXiv e-prints*. R package version 0.8.0, 1702.03252 Most of the analyses presented in Decision Modelling for Health Economic Evaluation can be performed with heemod. See the *Reproducing Exact Results from DMHEE* vignette for an exact reproduction of the analyses from the book. To get started read the *An Introduction to* heemod vignette. Specific analysis examples (mostly inspired from Decision Modelling for Health Economic Evaluation) can be found in the package vignettes. Kevin Zarca and Antoine Filipović-Pierucci.",
+ "code_links": [
+  {
+   "covidence_id": "2404",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/cran/heemod",
+   "evidence": "record",
+   "status": "todo",
+   "comment": "record is itself the repository"
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2404",
+   "paper_no": "1",
+   "role": "candidate",
+   "doi": "10.1371/journal.pone.0350698",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  },
+  {
+   "covidence_id": "2404",
+   "paper_no": "2",
+   "role": "candidate",
+   "doi": "10.3389/fpubh.2026.1860791",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  },
+  {
+   "covidence_id": "2404",
+   "paper_no": "3",
+   "role": "candidate",
+   "doi": "10.36469/001c.130066",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  }
+ ]
+}

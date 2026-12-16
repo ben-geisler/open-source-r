@@ -1,0 +1,52 @@
+{
+ "covidence_id": "104",
+ "folder": "0104_Xie_2024",
+ "record_type": "paper",
+ "study_label": "Xie 2024",
+ "title": "Simplified Methods for Modelling Dependent Parameters in Health Economic Evaluations: A Tutorial.",
+ "authors": "Xie, Xuanqian; Schaink, Alexis K; Liu, Sichen; Wang, Myra; Rios, Juan David; Volodin, Andrei",
+ "year": "2024",
+ "journal": "Applied Health Economics & Health Policy",
+ "doi": "10.1007/s40258-024-00874-4",
+ "pmid": "38376793",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "",
+ "covidence_files": "Xie-2024-Simplified Methods for Modelling Depe.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Example 6",
+ "code_links": [
+  {
+   "covidence_id": "104",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs40258-024-00874-4/MediaObjects/40258_2024_874_MOESM1_ESM.docx",
+   "evidence": "agent:the SAS and R code for the examples can be found in the Appendices",
+   "status": "downloaded",
+   "comment": "Code is printed as text inside this Word file (Appendix 1: A1.4 SAS, A1.5 R for Examples 1-3; Appendix 2: A2.4 SAS, A2.5 R for Examples 4-5; Appendix 3: A3.4 SAS, A3.5 R for Example 6). Kept unchanged, not extracted. The main PDF (11 pages) does not contain the appendices; they are only in this onli",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "104",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40258-024-00874-4",
+   "citation": "Xie 2024",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0104_Xie_2024/papers/01_Xie_2024",
+   "file": "studies/0104_Xie_2024/papers/01_Xie_2024/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

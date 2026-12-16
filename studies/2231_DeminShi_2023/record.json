@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2231",
+ "folder": "2231_DeminShi_2023",
+ "record_type": "paper",
+ "study_label": "DeminShi 2023",
+ "title": "Cost-effectiveness of sacituzumab govitecan in hormone receptor-positive/human epidermal growth factor receptor 2-negative metastatic breast cancer",
+ "authors": "Demin Shi; Yan Li; Xueyan Liang; Lingyuan Chen",
+ "year": "2023",
+ "journal": "Frontiers in Oncology",
+ "doi": "10.3389/fonc.2023.1162360",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "pdf.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Model developed in R but I cannot find R code. The link the paper takes me does not show code. It mentions further info upon request. ; Include: \"We conducted our statistical analyses in R, version\n4.0.5, 2021 (R Foundation for Statistical Computing) using the hesim\nand heemod packages.\" Page 04 (Right above Results heading)",
+ "code_links": [
+  {
+   "covidence_id": "2231",
+   "role": "primary",
+   "host": "none",
+   "url": "https://www.frontiersin.org/articles/10.3389/fonc.2023.1162360/full",
+   "evidence": "agent:The original contributions presented in the study are included in the article/Supplementary Material. Further inquiries can be directed to the corresponding aut",
+   "status": "not_found",
+   "comment": "No code repository is named in the article, and a web search found none. The analyses were run in R 4.0.5 using the hesim and heemod packages (quote, page 4), but no R script is shared. The article's Supplementary Material is a single file, DataSheet_1.docx (listed on the Frontiers article page); it",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2231",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.3389/fonc.2023.1162360",
+   "citation": "DeminShi 2023",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2231_DeminShi_2023/papers/01_DeminShi_2023",
+   "file": "studies/2231_DeminShi_2023/papers/01_DeminShi_2023/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

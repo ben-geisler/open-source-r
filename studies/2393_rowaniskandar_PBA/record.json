@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2393",
+ "folder": "2393_rowaniskandar_PBA",
+ "record_type": "repo",
+ "study_label": "rowaniskandar 2020",
+ "title": "rowaniskandar/PBA",
+ "authors": "rowaniskandar",
+ "year": "2020",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/rowaniskandar/PBA",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0205543",
+ "code_links": [
+  {
+   "covidence_id": "2393",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/rowaniskandar/PBA",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2393",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1371/journal.pone.0205543",
+   "citation": "Iskandar 2018. A theoretical foundation for state-transition cohort models in health decision analysis. PLoS ONE",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2393_rowaniskandar_PBA/papers/01_Iskandar_2018",
+   "file": "studies/2393_rowaniskandar_PBA/papers/01_Iskandar_2018/main.pdf",
+   "comment": "Paper is a theory/methods paper on state-transition cohort models, with a numerical exercise, not an economic evaluation of a health technology. The PBA repo is linked to it by the README only (one-way from the repo side). The PBA README's main manuscript is 'Probability bound analysis: a novel appr",
+   "paper_type": "methods_or_tutorial",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "no",
+   "repo_names_paper": "yes",
+   "source_record": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2315",
+ "folder": "2315_HandelsRon_2023",
+ "record_type": "paper",
+ "study_label": "HandelsRon 2023",
+ "title": "The value of maintaining cognition in patients with mild cognitive impairment: The innovation headroom and potential cost-effectiveness of roflumilast",
+ "authors": "Handels Ron; Grimm Sabine; Blokland Arjan; Possemis Nina; Ramakers Inez; Sambeth Anke; Verhey Frans; Vos Stephanie; Joore Manuela; Prickaerts Jos; Jönsson Linus",
+ "year": "2023",
+ "journal": "Alzheimer's &amp; Dementia,",
+ "doi": "10.1002/alz.13001",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "snowboarding 🏂",
+ "covidence_reference_urls": "",
+ "covidence_files": "Handels-2023-The value of maintaining cognitio.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "The IPECAD open-source model, which this work is based upon, is\nfreely available at www.ipecad.org",
+ "code_links": [
+  {
+   "covidence_id": "2315",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/ronhandels/IPECAD",
+   "evidence": "agent:An individual patient-level version of the open-source model was developed to fit the purpose of this study.",
+   "status": "downloaded",
+   "comment": "Repository linked from the screening note (www.ipecad.org redirects to https://ipecadgroup.wordpress.com). The paper says it chose the IPECAD framework 'for its open-source availability', but the individual patient-level version used for this study is not described or identified in the repo. The rep",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2315",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1002/alz.13001",
+   "citation": "HandelsRon 2023",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2315_HandelsRon_2023/papers/01_HandelsRon_2023",
+   "file": "studies/2315_HandelsRon_2023/papers/01_HandelsRon_2023/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

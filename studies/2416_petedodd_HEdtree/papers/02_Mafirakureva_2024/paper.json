@@ -1,0 +1,36 @@
+{
+ "doi": "10.1136/bmjgh-2024-016416",
+ "title": "Cost-effectiveness of integrating paediatric tuberculosis services into child healthcare services in Africa: a modelling analysis of a cluster-randomised trial",
+ "year": 2024,
+ "journal": "BMJ Global Health",
+ "authors": [
+  "Nyashadzaishe Mafirakureva",
+  "Lise Denoeud‐Ndam",
+  "Boris Tchounga",
+  "Rose Otieno-Masaba",
+  "Nicole Herrera",
+  "Sushant Mukherjee",
+  "Martina Casenghi",
+  "Appolinaire Tiam",
+  "Peter J. Dodd"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4405533934",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/39694623",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11667313",
+ "pdf_source": "https://gh.bmj.com/content/bmjgh/9/12/e016416.full.pdf",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=11667313&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://gh.bmj.com/content/9/12/e016416.full.pdf",
+   "result": "pdf",
+   "bytes": 917251
+  }
+ ],
+ "status": "have_pdf"
+}

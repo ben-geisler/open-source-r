@@ -1,0 +1,57 @@
+{
+ "doi": "10.3310/GJHS2715",
+ "title": "Effects and costs of a group-based educational intervention to reduce opioid use in people with chronic pain: I-WOTCH RCT",
+ "year": 2026,
+ "journal": "Health Technology Assessment",
+ "authors": [
+  "Harbinder Kaur Sandhu",
+  "Katie Booth",
+  "Sheeja Manchira Krishnan",
+  "Charles Abraham",
+  "Sharisse Alleyne",
+  "Shyam Balasubramanian",
+  "Lauren Betteley",
+  "Tom Bromilow",
+  "Dawn Carnes",
+  "Andrea D Furlan",
+  "Vijay S. Gc",
+  "Kirstie L. Haywood",
+  "Maddy Hill",
+  "Cynthia P Iglesias-Urrutia",
+  "Ranjit Lall",
+  "Andrea Manca",
+  "Dipesh Mistry",
+  "Joe W. E. Moss",
+  "Sian Newton",
+  "Vivien P. Nichols",
+  "Jennifer Noyes",
+  "Emma Padfield",
+  "Anisur Rahman",
+  "Kate Seers",
+  "Jane Shaw",
+  "Nicole K. Y. Tang",
+  "Stephanie JC Taylor",
+  "Colin Tysall",
+  "Martin R Underwood",
+  "Sam S. Eldabe"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7161241389",
+ "oa_status": "diamond",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/42138313",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13200030",
+ "pdf_source": "https://eprints.whiterose.ac.uk/id/eprint/241272/1/3051015.pdf",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=13200030&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/241272/1/3051015.pdf",
+   "result": "pdf",
+   "bytes": 1974869
+  }
+ ],
+ "status": "have_pdf"
+}

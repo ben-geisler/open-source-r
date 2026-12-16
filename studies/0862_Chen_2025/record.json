@@ -1,0 +1,52 @@
+{
+ "covidence_id": "862",
+ "folder": "0862_Chen_2025",
+ "record_type": "paper",
+ "study_label": "Chen 2025",
+ "title": "A Multistate Model Incorporating Relative Survival Extrapolation and Mixed Time Scales for Health Technology Assessment",
+ "authors": "Chen E.Y.-T.; Dickman P.W.; Clements M.S.",
+ "year": "2025",
+ "journal": "PharmacoEconomics",
+ "doi": "10.1007/s40273-024-01457-w",
+ "pmid": "39586963",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "coded in R BUT...",
+ "covidence_reference_urls": "",
+ "covidence_files": "Chen-2025-A Multistate Model Incorporating Rel.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "We conducted all statistical analyses using R version 4.4.1.",
+ "code_links": [
+  {
+   "covidence_id": "862",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/enochytchen/ChenEYT_microsim",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "862",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40273-024-01457-w",
+   "citation": "Chen 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0862_Chen_2025/papers/01_Chen_2025",
+   "file": "studies/0862_Chen_2025/papers/01_Chen_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

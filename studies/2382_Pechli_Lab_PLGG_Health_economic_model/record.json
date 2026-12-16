@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2382",
+ "folder": "2382_Pechli_Lab_PLGG_Health_economic_model",
+ "record_type": "repo",
+ "study_label": "Pechli-Lab 2020",
+ "title": "Pechli-Lab/PLGG-Health-economic-model",
+ "authors": "Pechli-Lab",
+ "year": "2020",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/Pechli-Lab/PLGG-Health-economic-model",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Rios JD, Velummailum R, Bennett J, et al. “Clinical and economic impact of molecular testing for BRAF fusion in pediatric low-grade glioma.” BMC Pediatrics. 2022;22:13. DOI: 10.1186/s12887-021-03069-1",
+ "code_links": [
+  {
+   "covidence_id": "2382",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Pechli-Lab/PLGG-Health-economic-model",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2382",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1186/s12887-021-03069-1",
+   "citation": "Rios 2022. Clinical and economic impact of molecular testing for BRAF fusion in pediatric low-grade Glioma. BMC Pediatrics",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2382_Pechli_Lab_PLGG_Health_economic_model/papers/01_Rios_2022",
+   "file": "studies/2382_Pechli_Lab_PLGG_Health_economic_model/papers/01_Rios_2022/main.pdf",
+   "comment": "PDF from the BMC counter URL (publishedVersion, 2.9 MB). Europe PMC copy returned 403. The PDF states data are available on request, but the R code is on GitHub.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "yes",
+   "source_record": ""
+  }
+ ]
+}

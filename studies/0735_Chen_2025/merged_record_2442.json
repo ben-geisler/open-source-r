@@ -1,0 +1,45 @@
+{
+ "covidence_id": "2442",
+ "folder": "2442_RuohanCHEN01_Cost_effectiveness_Analysis",
+ "record_type": "repo",
+ "study_label": "RuohanCHEN01 2024",
+ "title": "RuohanCHEN01/Cost-effectiveness-Analysis",
+ "authors": "RuohanCHEN01",
+ "year": "2024",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/RuohanCHEN01/Cost-effectiveness-Analysis",
+ "zenodo_record": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Chen, R., Shao, Z., Bi, K., Cowling, B. J., & Du, Z. (2026). Evaluating the Health Economic Impacts of Baloxavir Marboxil and Oseltamivir for the Treatment of Influenza in Adult Outpatients in Hong Kong: A Cost-Effectiveness Analysis. Influenza and Other Respiratory Viruses, 20(3), e70243. https://doi.org/10.1111/irv.70243",
+ "abstract": "Description: A cost-effectiveness of using Baloxavir Marboxil and Oseltamivir to treat influenza in Hong Kong | README: A cost-effectiveness of using Baloxavir Marboxil and Oseltamivir to treat influenza in Hong Kong. We created a decision tree using Amua, and exported the Amua decision tree to R script. check_base_usd_Sep11_all.amua: decision tree model built in AMUA.\\ main.R: R code of AMUA decision model and a list of input parameters with basecase values. We wrote R scripts to analyze cost-effectiveness. R codes:\\ Param_all.csv: Max & Min of parameters.\\ 01_owsa.R: Input the model structured on AMUA, calculated basic ICERs, and ran one way sensitivity analysis (OWSA).\\ 02_owas_icer.R: Calculated OWSA ICERs.\\ 03_owsa_icer_table.R: Organized table format.\\ 04_tornado.R: Plotted tornado of OWSA results.\\ 05_PSA.R: Ran probabilistic sensitivity analysis (PSA).\\ 06_PSA_ICERs.R: Ran ICERs of PSA.\\ 07_Scenario_cal.R: Ran scenario analysis.\\ 08_O_Resistant_ceac.R: Calculated result of cost-effectiveness acceptability curves (CEAC).\\ 09_O_Resistant_ceac_save.R: Organized table format. The result outputs:\\ ceac_piv_all_save.csv: The table of CEAC results.\\ ie.csv: icost-iQALYs result of strategies vs. baseline.\\ ie_BvsO.csv: icost-iQALYs result of baloxavir vs. oseltamivir.\\ mysamp.csv: PAS input parameter.\\ owsa_output.csv: OWSA result.\\ psa_data_result.csv: PAS result. Dampack; AMUA; Rstudio; Introduction to R for cost-effectiveness analysis - Eva Enns & Zoe Kao; Cost-effectiveness analysis.",
+ "code_links": [
+  {
+   "covidence_id": "2442",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/RuohanCHEN01/Cost-effectiveness-Analysis",
+   "evidence": "record",
+   "status": "todo",
+   "comment": "record is itself the repository"
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2442",
+   "paper_no": "1",
+   "role": "candidate",
+   "doi": "10.1111/irv.70243",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  }
+ ]
+}

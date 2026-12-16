@@ -1,0 +1,31 @@
+{
+ "doi": "10.1007/s40273-025-01562-4",
+ "title": "Individualized Treatment Rules Based on Cost-Effectiveness Criteria in Microsimulations",
+ "year": 2025,
+ "journal": "PharmacoEconomics",
+ "authors": [
+  "Niklaus Meier",
+  "Ana Cecilia Quiroga Gutiérrez",
+  "Mark Pletscher",
+  "Matthias M. Schwenkglenks"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4416088436",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/41212393",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13013149",
+ "pdf_source": "https://link.springer.com/content/pdf/10.1007/s40273-025-01562-4.pdf?error=cookies_not_supported&code=7575e695-0487-4e18-8e99-99b46bb56de7",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=13013149&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://link.springer.com/content/pdf/10.1007/s40273-025-01562-4.pdf",
+   "result": "pdf",
+   "bytes": 1055830
+  }
+ ],
+ "status": "have_pdf"
+}

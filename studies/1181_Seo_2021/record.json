@@ -1,0 +1,52 @@
+{
+ "covidence_id": "1181",
+ "folder": "1181_Seo_2021",
+ "record_type": "paper",
+ "study_label": "Seo 2021",
+ "title": "A Practical Guide to Modeling and Conducting a Cost-Effectiveness Analysis of Companion Biomarker Tests for Targeted Therapies Using R: Tutorial Paper",
+ "authors": "Seo M.K.; Strong M.",
+ "year": "2021",
+ "journal": "PharmacoEconomics",
+ "doi": "10.1007/s40273-021-01069-8",
+ "pmid": "34414545",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "",
+ "covidence_files": "Seo-2021-A Practical Guide to Modeling and Con.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "1181",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs40273-021-01069-8/MediaObjects/40273_2021_1069_MOESM1_ESM.txt",
+   "evidence": "agent:R codes are provided in electronic supplementary material (ESM) 1-7",
+   "status": "downloaded",
+   "comment": "One Springer ESM text file (711 lines) containing all seven R code files, headed 'SUPPLEMENTARY INFORMATION FILE 1' to 'FILE 7' (Steps 1-7). Kept unchanged.",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "1181",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40273-021-01069-8",
+   "citation": "Seo 2021",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/1181_Seo_2021/papers/01_Seo_2021",
+   "file": "studies/1181_Seo_2021/papers/01_Seo_2021/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

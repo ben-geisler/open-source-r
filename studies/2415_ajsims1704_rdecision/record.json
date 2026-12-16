@@ -1,0 +1,69 @@
+{
+ "covidence_id": "2415",
+ "folder": "2415_ajsims1704_rdecision",
+ "record_type": "repo",
+ "study_label": "ajsims1704 2020",
+ "title": "ajsims1704/rdecision",
+ "authors": "ajsims1704",
+ "year": "2020",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/ajsims1704/rdecision",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 2,
+ "screening_notes": "Tenkorang et al. (2026). “Economic Evaluation of Screening Strategies for Thalassaemia Prevention: A Case Study From Thailand.” International Journal of Health Policy and Management, 15:9851. DOI: 10.34172/ijhpm.9851.\n\nSargood, Ortal-Cruz, Chew, and Painter (2025). “Early cost-effectiveness analysis of a novel rapid diagnostic test for tuberculosis in rural Philippine settings.” PLOS Global Public Health, 5(10):e0005364. DOI: 10.1371/journal.pgph.0005364",
+ "code_links": [
+  {
+   "covidence_id": "2415",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/ajsims1704/rdecision",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2415",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.34172/ijhpm.9851",
+   "citation": "Tenkorang 2026. Economic Evaluation of Screening Strategies for Thalassaemia Prevention: A Case Study From Thailand. International Journal of Health Policy and Management",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2415_ajsims1704_rdecision/papers/01_Tenkorang_2026",
+   "file": "studies/2415_ajsims1704_rdecision/papers/01_Tenkorang_2026/main.pdf",
+   "comment": "Decision-tree cost-effectiveness analysis that uses rdecision.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "no",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "2415",
+   "paper_no": "2",
+   "role": "uses_code",
+   "doi": "10.1371/journal.pgph.0005364",
+   "citation": "Sargood 2025. Early cost-effectiveness analysis of a novel rapid diagnostic test for tuberculosis in rural Philippine settings. PLOS Global Public Health",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2415_ajsims1704_rdecision/papers/02_Sargood_2025",
+   "file": "studies/2415_ajsims1704_rdecision/papers/02_Sargood_2025/main.pdf",
+   "comment": "Hybrid decision tree and Markov model CEA built with rdecision. The paper's code link is a different GitHub organisation (nLRDT-Philippines), not this repository.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

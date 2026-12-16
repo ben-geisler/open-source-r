@@ -1,0 +1,52 @@
+{
+ "covidence_id": "30",
+ "folder": "0030_Peeters_2026",
+ "record_type": "paper",
+ "study_label": "Peeters 2026",
+ "title": "Developing, updating and validating DepMod 2.0: an R-based decision-analytic model for the cost-effectiveness of depression interventions.",
+ "authors": "Peeters, Stijn B; Thielen, Frederick W; Wijnen, Ben F M",
+ "year": "2026",
+ "journal": "Expert Review of Pharmacoeconomics & Outcomes Research",
+ "doi": "10.1080/14737167.2026.2634764",
+ "pmid": "41773777",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "Peeters-2026-Developing, updating and validati.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "3.2. The DepMod R-package and Shiny application:\n...\"The R model and Shiny application are publicly available\nthrough the DepMod package on CRAN (CRAN: Package\nDepMod).\"...",
+ "code_links": [
+  {
+   "covidence_id": "30",
+   "role": "primary",
+   "host": "cran",
+   "url": "https://cran.r-project.org/package=DepMod",
+   "evidence": "note",
+   "status": "downloaded",
+   "comment": "R package on CRAN; look for a development repo",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "30",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1080/14737167.2026.2634764",
+   "citation": "Peeters 2026",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0030_Peeters_2026/papers/01_Peeters_2026",
+   "file": "studies/0030_Peeters_2026/papers/01_Peeters_2026/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "covidence_id": "2400",
+ "folder": "2400_aphp_heemod",
+ "record_type": "repo",
+ "study_label": "aphp 2022",
+ "title": "aphp/heemod",
+ "authors": "aphp",
+ "year": "2022",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/aphp/heemod",
+ "zenodo_record": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "“Cost-effectiveness analysis of initial nonoperative management versus emergency laparoscopic appendectomy for acute complicated appendicitis.” BMC Health Services Research, 2020;20:1019. “The clinical value and cost-effectiveness of treatments for patients with coronary artery disease.” Health Economics Review, 2022;12:56. “Cost-effectiveness of pembrolizumab versus docetaxel as second-line treatment of non-small cell lung cancer in China.” Cancer Medicine, 2019. “Cost-effectiveness of neoadjuvant pembrolizumab plus chemotherapy followed by adjuvant pembrolizumab in early-stage non-small cell lung cancer.” Frontiers in Immunology, 2023. “Cost-effectiveness analysis of osimertinib plus chemotherapy for advanced EGFR-mutated non-small cell lung cancer.” Cancer Medicine, 2024.",
+ "abstract": "Description: Markov Models for Health Economic Evaluations | README: Markov Models for Health Economic Evaluations. An implementation of the modelling and reporting features described in reference textbooks and guidelines: deterministic and probabilistic sensitivity analysis, heterogeneity analysis, time dependency on state-time and model-time (semi-Markov and non-homogeneous Markov models), etc. Filipović-Pierucci A, Zarca K and Durand-Zaleski I (2017). “Markov Models for Health Economic Evaluation: The R Package heemod.” *ArXiv e-prints*. R package version 0.8.0, 1702.03252 Most of the analyses presented in Decision Modelling for Health Economic Evaluation can be performed with heemod. See the *Reproducing Exact Results from DMHEE* vignette for an exact reproduction of the analyses from the book. To get started read the *An Introduction to* heemod vignette. Specific analysis examples (mostly inspired from Decision Modelling for Health Economic Evaluation) can be found in the package vignettes. Kevin Zarca and Antoine Filipović-Pierucci.",
+ "code_links": [
+  {
+   "covidence_id": "2400",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/aphp/heemod",
+   "evidence": "record",
+   "status": "todo",
+   "comment": "record is itself the repository"
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2400",
+   "paper_no": "1",
+   "role": "candidate",
+   "doi": "",
+   "citation": "“Cost-effectiveness analysis of initial nonoperative management versus emergency laparoscopic appendectomy for acute complicated appendicitis.” BMC Health Services Research, 2020;20:1019. “The clinical value and cost-effectiveness of treatments for patients with coronary artery disease.” Health Econ",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": "no DOI in note - resolve"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doi": "10.12688/wellcomeopenres.15807.1",
+ "title": "Making health economic models Shiny: A tutorial",
+ "year": 2020,
+ "journal": "Wellcome Open Research",
+ "authors": [
+  "Robert A. Smith",
+  "Paul Peter Schneider"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3016848704",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/32904933",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/7459889",
+ "pdf_source": "https://wellcomeopenresearch-files.f1000.com/manuscripts/17775/8edf5201-aace-4379-8a7f-e4c1fb501cbb_15807_-_robert_smith_v2.pdf?doi=10.12688/wellcomeopenres.15807.2&gtmKey=GTM-MWFK8L5J&gtmAuth=hzk0Vc3qFsQYhCrIoHz68A&gtmPreview=env-1&immUserUrl=https%3A%2F%2Fwor-proxy.f1krdev.com%2Feditor%2Fmember%2Fshow%2F&otid=23226e40-fdd0-4acd-97a3-d9bad93befed&s3BucketUrl=https%3A%2F%2Fwellcomeopenresearch-files.f1000.com&submissionUrl=%2Ffor-authors%2Fpublish-your-research&transcendEnv=cm&transcendId=ef49a3f1-d8c1-47d6-88fc-50e41130631f&numberOfBrowsableCollections=15&numberOfBrowsableInstitutionalCollections=0&numberOfBrowsableGateways=24",
+ "pdf_attempts": [
+  {
+   "url": "https://wellcomeopenresearch.org/articles/5-69/v2/pdf",
+   "result": "pdf",
+   "bytes": 778290
+  }
+ ],
+ "status": "have_pdf"
+}

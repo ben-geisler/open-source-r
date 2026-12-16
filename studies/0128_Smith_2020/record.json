@@ -1,0 +1,52 @@
+{
+ "covidence_id": "128",
+ "folder": "0128_Smith_2020",
+ "record_type": "paper",
+ "study_label": "Smith 2020",
+ "title": "Making health economic models Shiny: A tutorial.",
+ "authors": "Smith, Robert; Schneider, Paul",
+ "year": "2020",
+ "journal": "Wellcome Open Research",
+ "doi": "10.12688/wellcomeopenres.15807.1",
+ "pmid": "32904933",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "https://libkey.io/libraries/269/articles/621716143/content-location",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Peer reviewed tutorial - all code and data available https://robertasmith.github.io/healthecon_shiny/",
+ "code_links": [
+  {
+   "covidence_id": "128",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/RobertASmith/healthecon_shiny",
+   "evidence": "note",
+   "status": "downloaded",
+   "comment": "note gives the github.io page",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "128",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.12688/wellcomeopenres.15807.1",
+   "citation": "Smith 2020",
+   "evidence": "record",
+   "status": "have_pdf",
+   "dir": "studies/0128_Smith_2020/papers/01_Smith_2020",
+   "file": "studies/0128_Smith_2020/papers/01_Smith_2020/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

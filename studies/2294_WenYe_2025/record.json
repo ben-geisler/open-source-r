@@ -1,0 +1,62 @@
+{
+ "covidence_id": "2294",
+ "folder": "2294_WenYe_2025",
+ "record_type": "paper",
+ "study_label": "WenYe 2025",
+ "title": "Cost-Effectiveness of Primary Prevention of Stroke in Type 2 Diabetes in the United States: A Microsimulation Analysis",
+ "authors": "Wen Ye; Xiaqing Jiang; Jing Li; Shihchen Kuo; Christopher J. Becker; William H. Herman; Weizhou Zhang; Lewis B. Morgenstern; Lynda D. Lisabeth",
+ "year": "2025",
+ "journal": "ournal of General Internal Medicine�",
+ "doi": "10.1007/s11606-025-10067-x",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "Wen-2025-Cost-Effectiveness of Primary Prevent.pdf",
+ "n_code_links": 2,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "2294",
+   "role": "primary",
+   "host": "website",
+   "url": "https://michigandiabetesmodelinggroup.github.io/Software_App/MMD_3_2",
+   "evidence": "agent:which was programmed in R and is available to the public",
+   "status": "blocked",
+   "comment": "Access is by request, not by download. The software page lists 'MMD 3.2 R Shiny Code (Please contact [address on the linked page])' and 'MMD 3.2 R Shiny App Full Version (online access)'; the simplified app is 'coming soon'. The user manual says 'we share the R code with users who need to make additional changes'.",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "2294",
+   "role": "additional",
+   "host": "website",
+   "url": "https://github.com/MichiganDiabetesModelingGroup/MichiganDiabetesModelingGroup.github.io",
+   "evidence": "agent:",
+   "status": "not_found",
+   "comment": "The site repository holds the GitHub Pages website and the MMD 3.2 and CKD user manuals, but no MMD model source code (checked with gh api contents listing, root only). Not cloned.",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2294",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s11606-025-10067-x",
+   "citation": "WenYe 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2294_WenYe_2025/papers/01_WenYe_2025",
+   "file": "studies/2294_WenYe_2025/papers/01_WenYe_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

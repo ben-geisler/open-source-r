@@ -1,0 +1,37 @@
+{
+ "doi": "10.1002/ijc.35513",
+ "title": "Cost effectiveness analysis of prostate cancer screening strategies in Germany: A microsimulation study",
+ "year": 2025,
+ "journal": "International Journal of Cancer",
+ "authors": [
+  "Muchandifunga Trust Muchadeyi",
+  "Shuang Hao",
+  "K. Hernández-Villafuerte",
+  "Shah Alam Khan",
+  "Nikolaus Becker",
+  "Agnė Krilavičiūtė",
+  "Petra Seibold",
+  "Roman Gulati",
+  "Peter Albers",
+  "Michael Schlander",
+  "Mark Clements"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4412487516",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/40665795",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12375846",
+ "pdf_source": null,
+ "pdf_version": null,
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=12375846&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ijc.35513",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "no_oa_pdf"
+}

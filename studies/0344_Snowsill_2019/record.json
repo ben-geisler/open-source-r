@@ -1,0 +1,52 @@
+{
+ "covidence_id": "344",
+ "folder": "0344_Snowsill_2019",
+ "record_type": "paper",
+ "study_label": "Snowsill 2019",
+ "title": "A New Method for Model-Based Health Economic Evaluation Utilizing and Extending Moment-Generating Functions.",
+ "authors": "Snowsill, Tristan",
+ "year": "2019",
+ "journal": "Medical Decision Making",
+ "doi": "10.1177/0272989X19860119",
+ "pmid": "31319752",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "snowsill-2019-a-new-method-for-model-based-health-economic-evaluation-utilizing-and-extending-moment-generating.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Needs full text. Did not have any results for the University of Oslo when trying to log in through institution; Link to repository https://github.com/tristansnowsill/mgf-example/",
+ "code_links": [
+  {
+   "covidence_id": "344",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/tristansnowsill/mgf-example",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "344",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/0272989X19860119",
+   "citation": "Snowsill 2019",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0344_Snowsill_2019/papers/01_Snowsill_2019",
+   "file": "studies/0344_Snowsill_2019/papers/01_Snowsill_2019/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

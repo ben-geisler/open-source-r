@@ -1,0 +1,32 @@
+{
+ "doi": "10.3389/fpubh.2026.1860791",
+ "title": "Cost-effectiveness analysis of combined immunotherapy regimens for non-squamous non-small lung cancer after tyrosine kinase inhibitors resistance",
+ "year": 2026,
+ "journal": "Frontiers in Public Health",
+ "authors": [
+  "Mengmeng Teng",
+  "Bo Yang",
+  "R J Zhang",
+  "Fuhong Qin",
+  "Jianwei Ji"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7170173304",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/42564047",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13441919",
+ "pdf_source": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1860791/pdf",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=13441919&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1860791/pdf",
+   "result": "pdf",
+   "bytes": 5164624
+  }
+ ],
+ "status": "have_pdf"
+}

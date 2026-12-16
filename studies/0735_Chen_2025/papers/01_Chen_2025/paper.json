@@ -1,0 +1,35 @@
+{
+ "doi": "10.1111/irv.70243",
+ "title": "Evaluating the Health Economic Impacts of Baloxavir Marboxil and Oseltamivir for the Treatment of Influenza in Adult Outpatients in Hong Kong: A Cost‐Effectiveness Analysis",
+ "year": 2026,
+ "journal": "Influenza and Other Respiratory Viruses",
+ "authors": [
+  "Ruohan Chen",
+  "Zengyang Shao",
+  "Kaiming Bi",
+  "Benjamin John Cowling",
+  "Zhanwei Du"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7133906577",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/41784471",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12962020",
+ "pdf_source": null,
+ "pdf_version": null,
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=12962020&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12962020/pdf/IRV-20-e70243.pdf",
+   "result": "not_pdf:text/html; charset=utf-8"
+  },
+  {
+   "url": "https://digitalcommons.library.tmc.edu/context/uthsph_docs/article/2338/viewcontent/IRV_20_e70243.pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "no_oa_pdf"
+}

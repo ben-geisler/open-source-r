@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2399",
+ "folder": "2399_Bogdasayen_prostata_exploration",
+ "record_type": "repo",
+ "study_label": "Bogdasayen 2020",
+ "title": "Bogdasayen/prostata-exploration",
+ "authors": "Bogdasayen",
+ "year": "2020",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/Bogdasayen/prostata-exploration",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "“The cost-effectiveness of prostate cancer screening using the Stockholm3 test.” PLOS ONE. 2021;16(2):e0246674. DOI: 10.1371/journal.pone.0246674",
+ "code_links": [
+  {
+   "covidence_id": "2399",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Bogdasayen/prostata-exploration",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2399",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1371/journal.pone.0246674",
+   "citation": "Karlsson 2021. The cost-effectiveness of prostate cancer screening using the Stockholm3 test. PLoS ONE",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2399_Bogdasayen_prostata_exploration/papers/01_Karlsson_2021",
+   "file": "studies/2399_Bogdasayen_prostata_exploration/papers/01_Karlsson_2021/main.pdf",
+   "comment": "The repo is a fork or copy of mclements/prostata (origin is Bogdasayen/prostata-exploration; history includes merges from mclements/prostata). The paper names only the upstream repo, so the link to this specific repo is indirect. The screening note is the only evidence that this repo was used in the",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "no",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

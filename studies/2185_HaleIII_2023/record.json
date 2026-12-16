@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2185",
+ "folder": "2185_HaleIII_2023",
+ "record_type": "code_archive",
+ "study_label": "HaleIII 2023",
+ "title": "Accompanying code for \"Hidden Markov Model Detection of Interpersonal Interaction dynamics in Predicting Patient Depression Improvement in Psychotherapy: Proof-of-Concept Study\"",
+ "authors": "Hale III, William W.; Aarts, Emmeke",
+ "year": "2023",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "7621460",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "https://www.sciencedirect.com/science/article/pii/S2666915323001737",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "2185",
+   "role": "primary",
+   "host": "zenodo",
+   "url": "https://zenodo.org/records/7621460",
+   "evidence": "csv_ref",
+   "status": "downloaded",
+   "comment": "record is itself the code archive",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2185",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1016/j.jadr.2023.100635",
+   "citation": "Hale 2023. Hidden Markov model detection of interpersonal interaction dynamics in predicting patient depression improvement in psychotherapy: Proof-of-concept study. Journal of Affective Disorders Reports",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2185_HaleIII_2023/papers/01_Hale_2023",
+   "file": "studies/2185_HaleIII_2023/papers/01_Hale_2023/main.pdf",
+   "comment": "Paper is NOT an economic evaluation: it is a methods proof-of-concept study using a hidden Markov model of interaction dynamics to predict depression improvement in psychotherapy. No cost or QALY outcomes. The DOI was found by Crossref title and author match (Hale III, Aarts; J Affect Disord Rep, 20",
+   "paper_type": "methods_or_tutorial",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

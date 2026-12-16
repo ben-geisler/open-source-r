@@ -1,0 +1,31 @@
+{
+ "doi": "10.1200/JCO-24-01960",
+ "title": "Cost and Cost-Effectiveness of Treating Human Epidermal Growth Factor Receptor 2–Low Metastatic Breast Cancer",
+ "year": 2025,
+ "journal": "Journal of Clinical Oncology",
+ "authors": [
+  "James Charles Dickerson",
+  "Marcus T. Moen",
+  "Perry Nielsen",
+  "Fauzia Riaz",
+  "Edward Tran",
+  "Jennifer Lee Caswell-Jin",
+  "Wesley Suen",
+  "Jeremy D. Goldhaber‐Fiebert",
+  "Fernando Alarid‐Escudero"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4410577840",
+ "oa_status": "green",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/40397834",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12331244",
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=12331244&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "have_pdf"
+}

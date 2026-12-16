@@ -1,0 +1,39 @@
+{
+ "doi": "10.1186/s12888-014-0219-6",
+ "title": "Clinical and cost effectiveness of staff training in Positive Behaviour Support (PBS) for treating challenging behaviour in adults with intellectual disability: a cluster randomised controlled trial",
+ "year": 2014,
+ "journal": "BMC Psychiatry",
+ "authors": [
+  "Angela A Hassiotis",
+  "André Strydom",
+  "Mike Crawford",
+  "Ian Hall",
+  "Rumana Omar",
+  "Victoria Vickerstaff",
+  "Rachael Maree Hunter",
+  "Jason W. Crabtree",
+  "Vivien Cooper",
+  "Asit Baran Biswas",
+  "William Howie",
+  "Michael King"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W2003394242",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/25927187",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/4149205",
+ "pdf_source": "https://link.springer.com/content/pdf/10.1186/s12888-014-0219-6.pdf?error=cookies_not_supported&code=9fabd332-eb76-41d3-9afb-a8d6384f0581",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=4149205&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://link.springer.com/content/pdf/10.1186/s12888-014-0219-6.pdf",
+   "result": "pdf",
+   "bytes": 630774
+  }
+ ],
+ "status": "have_pdf"
+}

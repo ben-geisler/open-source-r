@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2445",
+ "folder": "2445_Regulatory_Science_Lab_PartSA_repHTA",
+ "record_type": "repo",
+ "study_label": "Regulatory-Science-Lab 2024",
+ "title": "Regulatory-Science-Lab/PartSA_repHTA",
+ "authors": "Regulatory-Science-Lab",
+ "year": "2024",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/Regulatory-Science-Lab/PartSA_repHTA",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Cupples, G., Krebs, E., Weymann, D., Ho, C., & Regier, D. A. (2025). Adopting life-cycle HTA: a tumor-agnostic precision oncology index economic evaluation from publicly available reimbursement reviews. International Journal of Technology Assessment in Health Care, 41(1), e41. https://doi.org/10.1017/S0266462325100111",
+ "code_links": [
+  {
+   "covidence_id": "2445",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Regulatory-Science-Lab/PartSA_repHTA",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2445",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1017/S0266462325100111",
+   "citation": "Cupples 2025. Adopting life-cycle HTA: a tumor-agnostic precision oncology index economic evaluation from publicly available reimbursement reviews. International Journal of Technology Assessment in Health Care",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2445_Regulatory_Science_Lab_PartSA_repHTA/papers/01_Cupples_2025",
+   "file": "studies/2445_Regulatory_Science_Lab_PartSA_repHTA/papers/01_Cupples_2025/main.pdf",
+   "comment": "Title is an economic evaluation (index economic evaluation of a tumour-agnostic therapy). The repo's PartSA model is the analysis the paper reports, so the topic links them, but no citation exists in either direction.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "no",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

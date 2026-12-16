@@ -1,0 +1,33 @@
+# Copyrighted full texts and supplements: never committed
+studies/*/papers/**/*.pdf
+studies/*/papers/**/supplement/
+data/raw/covidence_fulltext/
+data/raw/*.zip
+
+# Third-party repositories and code archives: pinned by commit hash in
+# data/manifest/repo_snapshots.csv, re-created with scripts/02_clone_repos.py
+studies/*/repo/
+
+# Raw Covidence exports contain reviewer names and free-text screening notes
+data/raw/review_*_included_*.csv
+data/raw/review_*_included_*.ris
+
+# Derived caches
+data/cache/
+
+# Tooling
+.venv/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+node_modules/
+site/dist/
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+
+# impeccable hook cache
+.impeccable/hook.cache.json
+.impeccable/config.local.json

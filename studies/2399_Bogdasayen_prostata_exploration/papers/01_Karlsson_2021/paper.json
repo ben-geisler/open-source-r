@@ -1,0 +1,35 @@
+{
+ "doi": "10.1371/journal.pone.0246674",
+ "title": "The cost-effectiveness of prostate cancer screening using the Stockholm3 test",
+ "year": 2021,
+ "journal": "PLoS ONE",
+ "authors": [
+  "Andreas Karlsson",
+  "Shuang Hao",
+  "Alexandra Jauhiainen",
+  "K. Miriam Elfström",
+  "Lars Egevad",
+  "Tobias Nordström",
+  "Emelie Heintz",
+  "Mark Clements"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3132345162",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/33630863",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/7906342",
+ "pdf_source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0246674&type=printable",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=7906342&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0246674&type=printable",
+   "result": "pdf",
+   "bytes": 1475112
+  }
+ ],
+ "status": "have_pdf"
+}

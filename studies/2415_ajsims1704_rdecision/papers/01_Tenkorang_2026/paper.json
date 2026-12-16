@@ -1,0 +1,31 @@
+{
+ "doi": "10.34172/ijhpm.9851",
+ "title": "Economic Evaluation of Screening Strategies for Thalassaemia Prevention: A Case Study From Thailand",
+ "year": 2026,
+ "journal": "International Journal of Health Policy and Management",
+ "authors": [
+  "Phyllis Tenkorang",
+  "Phrutsamon Wongnak",
+  "Kiatpakdee Benjaporn",
+  "Kittiphong Paiboonsukwong",
+  "Naima Nasir",
+  "Caesar Atuire",
+  "Chris Painter",
+  "Wirichada Pan Ngum"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7222008898",
+ "oa_status": "gold",
+ "pmid": null,
+ "pmcid": null,
+ "pdf_source": "https://www.ijhpm.com/article_4932_b3746c4a274181d2bcc315ab1f7aa87d.pdf",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://www.ijhpm.com/article_4932_b3746c4a274181d2bcc315ab1f7aa87d.pdf",
+   "result": "pdf",
+   "bytes": 1233962
+  }
+ ],
+ "status": "have_pdf"
+}

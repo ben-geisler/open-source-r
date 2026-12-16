@@ -1,0 +1,45 @@
+{
+ "covidence_id": "2379",
+ "folder": "2379_ronhandels_prodemos",
+ "record_type": "repo",
+ "study_label": "ronhandels 2025",
+ "title": "ronhandels/prodemos",
+ "authors": "ronhandels",
+ "year": "2025",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/ronhandels/prodemos",
+ "zenodo_record": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Handels, R., et al. (2026). Prevention of dementia using mobile phone applications (PRODEMOS) – a health-economic cost-utility analysis in people aged 55–75 years with low socio-economic status. The Journal of Prevention of Alzheimer's Disease, 13, 100526. https://doi.org/10.1016/j.tjpad.2026.100526",
+ "abstract": "Description: PRODEMOS open-source health-economic simulation model | README: This GitHub repository provides the PRODEMOS open-source health-economic simulation model aimed to estimate the cost-effectiveness of the PRODEMOS coach-supported mobile health intervention for the primary prevention of dementia. A detailed description of the model and its input estimates can be found here: , which is linked to released version 1.0.0. The branch \"main\" is for development and fune tuning before release and is intended to be stable. The branch \"develop\" (if present) is for developing and testing and is not necessarily intended to be stable. Releases are stable versions often associated to specific applications of the model. Contact details of the main developer Ron Handels can be found here: . The model script is written in R (version 4.3.1) and relies on the package 'heemod' (version 1.0.1). - Make sure to have R installed ( ) and possibly also RStudio installed (https://www.rstudio.com). - Download latest release (e.g., via ). - Extract ZIP to your desired folder. - Open R file named \"PRODEMOS open-source model.R\" (stored in folder \"R\") in R or RStudio. - Follow the instruction at the beginning of the script to set the working directory and install packages. - Run the remainder of the script or source it with echo. The script loosely follows the DARTH coding framework in terms of headings and prefixes, contains in-line comments and loosely follows the TidyVerse styleguide . Results are printed in the console. Name: PRODEMOS open-source model .",
+ "code_links": [
+  {
+   "covidence_id": "2379",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/ronhandels/prodemos",
+   "evidence": "record",
+   "status": "todo",
+   "comment": "record is itself the repository"
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2379",
+   "paper_no": "1",
+   "role": "candidate",
+   "doi": "10.1016/j.tjpad.2026.100526",
+   "citation": "",
+   "evidence": "note",
+   "status": "todo",
+   "file": "",
+   "comment": ""
+  }
+ ]
+}

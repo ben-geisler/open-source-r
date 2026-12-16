@@ -1,0 +1,30 @@
+{
+ "doi": "10.1016/j.onehlt.2023.100629",
+ "title": "AHHME: A model for estimating the holistic cost-effectiveness of antimicrobial resistance interventions in food animal production",
+ "year": 2023,
+ "journal": "One Health",
+ "authors": [
+  "Eve Emes",
+  "Jeff K. Waage",
+  "Gwenan M. Knight",
+  "Nichola R. Naylor"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4386759004",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/38024268",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/10665148",
+ "pdf_source": "https://researchonline.lshtm.ac.uk/id/eprint/4671496/1/Emes-etal-2023-A-model-for-estimating-the-holistic-cost-effectiveness-of-antimicrobial-resistance-interventions-in-food-animal-production.pdf",
+ "pdf_attempts": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10665148/pdf/main.pdf",
+   "result": "not_pdf:text/html; charset=utf-8"
+  },
+  {
+   "url": "https://researchonline.lshtm.ac.uk/id/eprint/4671496/1/Emes-etal-2023-A-model-for-estimating-the-holistic-cost-effectiveness-of-antimicrobial-resistance-interventions-in-food-animal-production.pdf",
+   "result": "pdf",
+   "bytes": 3359559
+  }
+ ],
+ "status": "have_pdf"
+}

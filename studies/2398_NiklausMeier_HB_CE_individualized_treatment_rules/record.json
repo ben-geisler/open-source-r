@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2398",
+ "folder": "2398_NiklausMeier_HB_CE_individualized_treatment_rules",
+ "record_type": "repo",
+ "study_label": "NiklausMeier 2025",
+ "title": "NiklausMeier/HB_CE_individualized-treatment-rules",
+ "authors": "NiklausMeier",
+ "year": "2025",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/NiklausMeier/HB_CE_individualized-treatment-rules",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Meier, N., Quiroga Gutiérrez, A. C., Pletscher, M., & Schwenkglenks, M. (2026). Individualized Treatment Rules Based on Cost-Effectiveness Criteria in Microsimulations. PharmacoEconomics, 44(4), 439–450. https://doi.org/10.1007/s40273-025-01562-4",
+ "code_links": [
+  {
+   "covidence_id": "2398",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/NiklausMeier/HB_CE_individualized-treatment-rules",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2398",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1007/s40273-025-01562-4",
+   "citation": "Meier 2026. Individualized Treatment Rules Based on Cost-Effectiveness Criteria in Microsimulations. PharmacoEconomics",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2398_NiklausMeier_HB_CE_individualized_treatment_rules/papers/01_Meier_2026",
+   "file": "studies/2398_NiklausMeier_HB_CE_individualized_treatment_rules/papers/01_Meier_2026/main.pdf",
+   "comment": "Hybrid OA (Springer). Paper is a methods paper on individualized treatment rules, with a haemophilia B microsimulation as the case study, so classed methods_or_tutorial. The paper's code is the HB_CE_microsimulation repo (record 2390), so this paper's code is likely in a different repository than re",
+   "paper_type": "methods_or_tutorial",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "no",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

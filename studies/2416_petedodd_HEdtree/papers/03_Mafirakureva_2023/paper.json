@@ -1,0 +1,42 @@
+{
+ "doi": "10.1016/s2214-109x(23)00451-5",
+ "title": "Cost-effectiveness of community-based household tuberculosis contact management for children in Cameroon and Uganda: a modelling analysis of a cluster-randomised trial",
+ "year": 2023,
+ "journal": "The Lancet Global Health",
+ "authors": [
+  "Nyashadzaishe Mafirakureva",
+  "Boris Tchounga",
+  "Sushant Mukherjee",
+  "Boris Tchakounte Youngui",
+  "Bob Ssekyanzi",
+  "Leonie Simo",
+  "Richard Okello",
+  "Stavia Turyahabwe",
+  "Albert Kuate Kuate",
+  "Jennifer Cohn",
+  "Anca Vasiliu",
+  "Martina Casenghi",
+  "Daniel Atwine",
+  "Maryline Bonnet",
+  "Peter J. Dodd"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4388102118",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/37918416",
+ "pmcid": null,
+ "pdf_source": "https://eprints.whiterose.ac.uk/id/eprint/233073/1/8193c58c-e07b-4219-a548-6d1b7cc0c068.pdf",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://www.thelancet.com/article/S2214109X23004515/pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/233073/1/8193c58c-e07b-4219-a548-6d1b7cc0c068.pdf",
+   "result": "pdf",
+   "bytes": 350369
+  }
+ ],
+ "status": "have_pdf"
+}

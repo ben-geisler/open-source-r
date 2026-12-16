@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2239",
+ "folder": "2239_WentaoTian_2024",
+ "record_type": "paper",
+ "study_label": "WentaoTian 2024",
+ "title": "Cost-effectiveness analysis of osimertinib plus chemotherapy for patients with EGFR-mutated advanced non-small cell lung cancer",
+ "authors": "Wentao Tian; Lishui Niu; Rongrong Zhou; Ziqi Wang; Jiaoyang Ning; Ruoyu Lu; Yin Shi; Zhaohua Tan",
+ "year": "2024",
+ "journal": "Cancer Medicine",
+ "doi": "10.1002/cam4.70083",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "Wentao-2024-Cost-effectiveness analysis of osi.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Link to code https://github.com/TwT9807/FLAURA2-CEA",
+ "code_links": [
+  {
+   "covidence_id": "2239",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/TwT9807/FLAURA2-CEA",
+   "evidence": "note+fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2239",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1002/cam4.70083",
+   "citation": "WentaoTian 2024",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2239_WentaoTian_2024/papers/01_WentaoTian_2024",
+   "file": "studies/2239_WentaoTian_2024/papers/01_WentaoTian_2024/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

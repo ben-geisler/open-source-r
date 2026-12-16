@@ -1,0 +1,52 @@
+{
+ "covidence_id": "383",
+ "folder": "0383_Hirst_2018",
+ "record_type": "paper",
+ "study_label": "Hirst 2018",
+ "title": "Cost-effectiveness modeling for neuropathic pain treatments: investigating the relative importance of parameters using an open-source model.",
+ "authors": "Hirst, Matthew; Bending, Matthew W; Baio, Gianluca; Yesufu-Udechuku, Amina; Dunlop, William C N",
+ "year": "2018",
+ "journal": "Journal of Medical Economics",
+ "doi": "10.1080/13696998.2018.1486845",
+ "pmid": "29882452",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "https://doi.org/10.5281/zenodo.1212328",
+ "covidence_files": "Hirst-2018-Cost-effectiveness modeling for neu.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "code available at doi.org/10.5281/zenodo.1212328",
+ "code_links": [
+  {
+   "covidence_id": "383",
+   "role": "primary",
+   "host": "zenodo",
+   "url": "https://doi.org/10.5281/zenodo.1212328",
+   "evidence": "covidence_ref+fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "383",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1080/13696998.2018.1486845",
+   "citation": "Hirst 2018",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0383_Hirst_2018/papers/01_Hirst_2018",
+   "file": "studies/0383_Hirst_2018/papers/01_Hirst_2018/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

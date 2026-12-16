@@ -1,0 +1,52 @@
+{
+ "covidence_id": "173",
+ "folder": "0173_Lin_2023",
+ "record_type": "paper",
+ "study_label": "Lin 2023",
+ "title": "A Simple Cost-Effectiveness Model of Screening: An Open-Source Teaching and Research Tool Coded in R.",
+ "authors": "Lin, Yi-Shu; O'Mahony, James F; van Rosmalen, Joost",
+ "year": "2023",
+ "journal": "PharmacoEconomics Open",
+ "doi": "10.1007/s41669-023-00414-1",
+ "pmid": "37261616",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "excel",
+ "covidence_reference_urls": "",
+ "covidence_files": "s41669-023-00414-1.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "R with an Excel interface",
+ "code_links": [
+  {
+   "covidence_id": "173",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/yishu-lin/Pedagogical-CEA-Model-of-Screening",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "173",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s41669-023-00414-1",
+   "citation": "Lin 2023",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0173_Lin_2023/papers/01_Lin_2023",
+   "file": "studies/0173_Lin_2023/papers/01_Lin_2023/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

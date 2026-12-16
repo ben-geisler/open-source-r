@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2443",
+ "folder": "2443_MrJimb0_CEA_of_TDXd",
+ "record_type": "repo",
+ "study_label": "MrJimb0 2024",
+ "title": "MrJimb0/CEA_of_TDXd_",
+ "authors": "MrJimb0",
+ "year": "2024",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/MrJimb0/CEA_of_TDXd_",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Dickerson, J. C., Moen, M. T., Nielsen, P., Riaz, F., Tran, E., Caswell-Jin, J. L., Suen, W., Goldhaber-Fiebert, J. D., & Alarid-Escudero, F. (2025). Cost and Cost-Effectiveness of Treating Human Epidermal Growth Factor Receptor 2-Low Metastatic Breast Cancer. Journal of Clinical Oncology, 43(19), 2208–2217. https://doi.org/10.1200/JCO-24-01960.",
+ "code_links": [
+  {
+   "covidence_id": "2443",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/MrJimb0/CEA_of_TDXd_",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2443",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1200/JCO-24-01960",
+   "citation": "Dickerson 2025. Cost and Cost-Effectiveness of Treating Human Epidermal Growth Factor Receptor 2–Low Metastatic Breast Cancer. Journal of Clinical Oncology",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2443_MrJimb0_CEA_of_TDXd/papers/01_Dickerson_2025",
+   "file": "studies/2443_MrJimb0_CEA_of_TDXd/papers/01_Dickerson_2025/main.pdf",
+   "comment": "scripts/fetch_paper.py returned exit 2: Crossref reports green OA (an author-archived version may exist) but no PDF was retrieved. Title is a cost-effectiveness analysis.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "yes",
+   "source_record": ""
+  }
+ ]
+}

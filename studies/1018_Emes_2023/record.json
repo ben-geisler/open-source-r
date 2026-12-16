@@ -1,0 +1,52 @@
+{
+ "covidence_id": "1018",
+ "folder": "1018_Emes_2023",
+ "record_type": "paper",
+ "study_label": "Emes 2023",
+ "title": "AHHME: A model for estimating the holistic cost-effectiveness of antimicrobial resistance interventions in food animal production",
+ "authors": "Emes E.T.; Waage J.; Knight G.M.; Naylor N.R.",
+ "year": "2023",
+ "journal": "One Health",
+ "doi": "10.1016/j.onehlt.2023.100629",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "https://libkey.io/libraries/269/articles/585060967/full-text-file",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "GitHub respository: https://github.com/Trescovia/AHHME",
+ "code_links": [
+  {
+   "covidence_id": "1018",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Trescovia/AHHME",
+   "evidence": "note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "1018",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1016/j.onehlt.2023.100629",
+   "citation": "Emes 2023",
+   "evidence": "record",
+   "status": "have_pdf",
+   "dir": "studies/1018_Emes_2023/papers/01_Emes_2023",
+   "file": "studies/1018_Emes_2023/papers/01_Emes_2023/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

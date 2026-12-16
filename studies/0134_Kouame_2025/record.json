@@ -1,0 +1,52 @@
+{
+ "covidence_id": "134",
+ "folder": "0134_Kouame_2025",
+ "record_type": "paper",
+ "study_label": "Kouame 2025",
+ "title": "Modeling in R: a practical application using a cost-effectiveness analysis.",
+ "authors": "Kouame, Jean Martial; Siani, Carole; Kouakou, Christian; Gnanou, Soualio; LaRue, Simon; Guertin, Jason Robert",
+ "year": "2025",
+ "journal": "Health Economics Review",
+ "doi": "10.1186/s13561-025-00686-9",
+ "pmid": "41182505",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "",
+ "covidence_files": "Kouame-2025-Modeling in R_ a practical applica.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Peer reviewed tutorial - Code available at https://github.com/KKJM1/Tutorial-for-Beguinner-.git",
+ "code_links": [
+  {
+   "covidence_id": "134",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/KKJM1/Tutorial-for-Beguinner-",
+   "evidence": "note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "134",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1186/s13561-025-00686-9",
+   "citation": "Kouame 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0134_Kouame_2025/papers/01_Kouame_2025",
+   "file": "studies/0134_Kouame_2025/papers/01_Kouame_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

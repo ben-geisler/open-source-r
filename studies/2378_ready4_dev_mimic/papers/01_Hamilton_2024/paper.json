@@ -1,0 +1,43 @@
+{
+ "doi": "10.1007/s40273-024-01378-8",
+ "title": "A Prototype Software Framework for Transferable Computational Health Economic Models and Its Early Application in Youth Mental Health",
+ "year": 2024,
+ "journal": "PharmacoEconomics",
+ "authors": [
+  "Matthew P. Hamilton",
+  "Caroline X. Gao",
+  "Glen Wiesner",
+  "Kate Filia",
+  "Jana M Menssink",
+  "Petra Plencnerova",
+  "David G. Baker",
+  "Patrick D. McGorry",
+  "Alexandra G. Parker",
+  "Jonathan D. Karnon",
+  "Sue Cotton",
+  "Cathrine Mihalopoulos"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4398138647",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/38767713",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11249430",
+ "pdf_source": "https://arxiv.org/pdf/2310.14138",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=11249430&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11249430/pdf/40273_2024_Article_1378.pdf",
+   "result": "not_pdf:text/html; charset=utf-8"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2310.14138",
+   "result": "pdf",
+   "bytes": 341589
+  }
+ ],
+ "status": "have_pdf"
+}

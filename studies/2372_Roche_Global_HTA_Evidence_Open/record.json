@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2372",
+ "folder": "2372_Roche_Global_HTA_Evidence_Open",
+ "record_type": "repo",
+ "study_label": "Roche 2019",
+ "title": "Roche/Global-HTA-Evidence-Open",
+ "authors": "Roche",
+ "year": "2019",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/Roche/Global-HTA-Evidence-Open",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Lopez Manzano C, Sadek AS, Cooper C, et al. “Natalizumab and Tyruko (natalizumab biosimilar) for treating highly active relapsing-remitting multiple sclerosis after at least one disease-modifying therapy: a systematic review and economic model.” Health Technology Assessment. 2026;30(60). DOI: 10.3310/GJHT1811",
+ "code_links": [
+  {
+   "covidence_id": "2372",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Roche/Global-HTA-Evidence-Open",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2372",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.3310/GJHT1811",
+   "citation": "Lopez Manzano 2026. Natalizumab and Tyruko (natalizumab biosimilar) for treating highly active relapsing-remitting multiple sclerosis after at least one disease-modifying therapy: a systematic review and economic model. Health Technology Assessment",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2372_Roche_Global_HTA_Evidence_Open/papers/01_LopezManzano_2026",
+   "file": "studies/2372_Roche_Global_HTA_Evidence_Open/papers/01_LopezManzano_2026/main.pdf",
+   "comment": "The fetch script returned no_oa_pdf, but the DOI has oa_status diamond. A CC BY 4.0 publisher's PDF (version of record, 319 pages, NIHR Journals Library report) was downloaded from the University of Bristol Research Portal: https://research-information.bris.ac.uk/ws/files/495202065/3051743.pdf . pap",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

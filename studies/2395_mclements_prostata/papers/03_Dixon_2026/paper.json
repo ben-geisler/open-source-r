@@ -1,0 +1,27 @@
+{
+ "doi": "10.1007/s10198-026-01969-6",
+ "title": "Modelling the potential contributions of polygenic risk stratification to cost-effective screening for prostate cancer",
+ "year": 2026,
+ "journal": "The European Journal of Health Economics",
+ "authors": [
+  "Padraig Dixon",
+  "Jonathan J. Aning",
+  "Richard Michael Martin",
+  "Mark Clements"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7223472908",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/42925359",
+ "pmcid": null,
+ "pdf_source": "https://link.springer.com/content/pdf/10.1007/s10198-026-01969-6.pdf?error=cookies_not_supported&code=90f91935-162b-47b5-ba6b-f5e4d4f5868d",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://link.springer.com/content/pdf/10.1007/s10198-026-01969-6.pdf",
+   "result": "pdf",
+   "bytes": 1063032
+  }
+ ],
+ "status": "have_pdf"
+}

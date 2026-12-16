@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2338",
+ "folder": "2338_ChristopherWeyant_2021",
+ "record_type": "paper",
+ "study_label": "ChristopherWeyant 2021",
+ "title": "Personalization of Medical Treatment Decisions: Simplifying Complex Models while Maintaining Patient Health Outcomes",
+ "authors": "Christopher Weyant; Margaret L. Brandeau",
+ "year": "2021",
+ "journal": "Medical Decision Making",
+ "doi": "10.1177/0272989x211037921",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "weyant-brandeau-2021-personalization-of-medical-treatment-decisions-simplifying-complex-models-while-maintaining.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "full text not free access; The link shows that it was created in 2019, but the article is from 2021; Link to R script https://searchworks.stanford.edu/view/rf973hg5932",
+ "code_links": [
+  {
+   "covidence_id": "2338",
+   "role": "primary",
+   "host": "institutional",
+   "url": "https://purl.stanford.edu/rf973hg5932",
+   "evidence": "agent:All analyses were programmed in R version 3.5.1, with input data and statistical code for replication and extension of our analysis published at https://sdr.sta",
+   "status": "downloaded",
+   "comment": "Downloaded from the Stanford Digital Repository object druid:rf973hg5932 via https://stacks.stanford.edu/file/druid:rf973hg5932/Archive.zip. The SDR JSON (https://purl.stanford.edu/rf973hg5932.json) lists this as the only file, and the MD5 matched. The SearchWorks page (https://searchworks.stanford.",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2338",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/0272989x211037921",
+   "citation": "ChristopherWeyant 2021",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2338_ChristopherWeyant_2021/papers/01_ChristopherWeyant_2021",
+   "file": "studies/2338_ChristopherWeyant_2021/papers/01_ChristopherWeyant_2021/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

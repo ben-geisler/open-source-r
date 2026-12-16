@@ -1,0 +1,52 @@
+{
+ "covidence_id": "387",
+ "folder": "0387_Krijkamp_2018",
+ "record_type": "paper",
+ "study_label": "Krijkamp 2018",
+ "title": "Microsimulation Modeling for Health Decision Sciences Using R: A Tutorial.",
+ "authors": "Krijkamp, Eline M; Alarid-Escudero, Fernando; Enns, Eva A; Jalal, Hawre J; Hunink, M G Myriam; Pechlivanoglou, Petros",
+ "year": "2018",
+ "journal": "Medical Decision Making",
+ "doi": "10.1177/0272989X18754513",
+ "pmid": "29587047",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "",
+ "covidence_files": "krijkamp-et-al-2018-microsimulation-modeling-for-health-decision-sciences-using-r-a-tutorial.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "We guide the reader through the necessary steps and provide generic R code that is flexible and can be adapted for other models... needs institutional access though; https://github.com/DARTH-git/Microsimulation-tutorial",
+ "code_links": [
+  {
+   "covidence_id": "387",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/DARTH-git/Microsimulation-tutorial",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "387",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/0272989X18754513",
+   "citation": "Krijkamp 2018",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0387_Krijkamp_2018/papers/01_Krijkamp_2018",
+   "file": "studies/0387_Krijkamp_2018/papers/01_Krijkamp_2018/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2440",
+ "folder": "2440_feralaes_cdx2cea",
+ "record_type": "repo",
+ "study_label": "feralaes 2021",
+ "title": "feralaes/cdx2cea",
+ "authors": "feralaes",
+ "year": "2021",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/feralaes/cdx2cea",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Alarid-Escudero F, Schrag D, Kuntz KM. “CDX2 Biomarker Testing and Adjuvant Therapy for Stage II Colon Cancer: An Exploratory Cost-Effectiveness Analysis.” Value in Health. 2022;25(3):409–418. DOI: 10.1016/j.jval.2021.07.019",
+ "code_links": [
+  {
+   "covidence_id": "2440",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/feralaes/cdx2cea",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2440",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1016/j.jval.2021.07.019",
+   "citation": "Alarid-Escudero 2021. CDX2 Biomarker Testing and Adjuvant Therapy for Stage II Colon Cancer: An Exploratory Cost-Effectiveness Analysis. Value in Health",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2440_feralaes_cdx2cea/papers/01_Alarid-Escudero_2022",
+   "file": "studies/2440_feralaes_cdx2cea/papers/01_Alarid-Escudero_2022/main.pdf",
+   "comment": "scripts/fetch_paper.py returned exit 2: Crossref lists the DOI as bronze OA (free to read on the publisher site) but no PDF was retrieved. Title is an exploratory cost-effectiveness analysis.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "yes",
+   "source_record": ""
+  }
+ ]
+}

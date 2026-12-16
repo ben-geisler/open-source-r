@@ -1,0 +1,36 @@
+{
+ "doi": "10.1177/23814683251386472",
+ "title": "Cost-Effectiveness of Metoclopramide, Paracetamol, and Ceftriaxone for the Prevention of Infections and Fever in Elderly Patients with Acute Stroke",
+ "year": 2026,
+ "journal": "MDM Policy & Practice",
+ "authors": [
+  "Mathyn Adrianus Marinus Vervaart",
+  "Jeroen Christiaan de Jonge",
+  "Philip M. Bath",
+  "Hans Olav Melberg",
+  "Hendrik Reinink",
+  "Wouter M. Sluis",
+  "Lisa Jane Woodhouse",
+  "H. Bart van der Worp",
+  "Anne Hege Aamodt",
+  "the PRECIOUS Investigators"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7124622784",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/41555913",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12812187",
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=12812187&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://nottingham-repository.worktribe.com/preview/54268028/suppl-material-converted-from-pdf%20%281%29.pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "have_pdf"
+}

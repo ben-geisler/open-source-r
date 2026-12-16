@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2394",
+ "folder": "2394_HealthInformaticsUT_TrajectoryMarkovAnalysis",
+ "record_type": "repo",
+ "study_label": "HealthInformaticsUT 2022",
+ "title": "HealthInformaticsUT/TrajectoryMarkovAnalysis",
+ "authors": "HealthInformaticsUT",
+ "year": "2022",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/HealthInformaticsUT/TrajectoryMarkovAnalysis",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Haug, M., Oja, M., Pajusalu, M., Mooses, K., Reisberg, S., Vilo, J., Fernández Giménez, A., Falconer, T., Danilović, A., Maljkovic, F., Dawoud, D., & Kolde, R. (2024). Markov modeling for cost-effectiveness using federated health data network. Journal of the American Medical Informatics Association (JAMIA), 31(5), 1093–1101. https://doi.org/10.1093/jamia/ocae044",
+ "code_links": [
+  {
+   "covidence_id": "2394",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/HealthInformaticsUT/TrajectoryMarkovAnalysis",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2394",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1093/jamia/ocae044",
+   "citation": "Haug 2024. Markov modeling for cost-effectiveness using federated health data network. Journal of the American Medical Informatics Association",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2394_HealthInformaticsUT_TrajectoryMarkovAnalysis/papers/01_Haug_2024",
+   "file": "studies/2394_HealthInformaticsUT_TrajectoryMarkovAnalysis/papers/01_Haug_2024/main.pdf",
+   "comment": "Hybrid OA per OpenAlex. PMCID 11031209 (PMID 38472144). Publisher PDF (academic.oup.com) returned 403. The PMC PDF URL returned a 'Preparing to download' page rather than a PDF, so no PDF was saved. Paper type is judged from the title only; abstract not read. Repo README states the publication descr",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "yes",
+   "source_record": ""
+  }
+ ]
+}

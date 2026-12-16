@@ -1,0 +1,31 @@
+{
+ "doi": "10.1007/s10198-026-01905-8",
+ "title": "Evaluating the cost-effectiveness of Everyday Life Rehabilitation (ELR) for individuals with serious mental illness in supported accommodation",
+ "year": 2026,
+ "journal": "The European Journal of Health Economics",
+ "authors": [
+  "André Sjöberg",
+  "Per Liv",
+  "Lars Hjalmar Lindholm",
+  "Maria Lindström"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7139986932",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/41862742",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13840482",
+ "pdf_source": "https://link.springer.com/content/pdf/10.1007/s10198-026-01905-8.pdf?error=cookies_not_supported&code=3ad2b27e-a39a-4fdd-a2b4-d5b76f8ecd65",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=13840482&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://link.springer.com/content/pdf/10.1007/s10198-026-01905-8.pdf",
+   "result": "pdf",
+   "bytes": 1266579
+  }
+ ],
+ "status": "have_pdf"
+}

@@ -1,0 +1,52 @@
+{
+ "covidence_id": "681",
+ "folder": "0681_Changalucha_2026",
+ "record_type": "paper",
+ "study_label": "Changalucha 2026",
+ "title": "Comparative effectiveness and cost-effectiveness of policies for provisioning rabies post-exposure vaccines",
+ "authors": "Changalucha J.; Ferguson E.; Luka M.M.; Lushasi K.; Rees E.; Anderson D.; Hoffu H.; Gwakisa S.; Mtema Z.; Sambo M.; Sharadhuri K.; Sikana L.; Lupindu A.; Yoder J.; Lankester F.; Hampson K.",
+ "year": "2026",
+ "journal": "Vaccine",
+ "doi": "10.1016/j.vaccine.2025.128178",
+ "pmid": "41564610",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "main.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "681",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Changalucha/PEP_cost_effectiveness",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "681",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1016/j.vaccine.2025.128178",
+   "citation": "Changalucha 2026",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0681_Changalucha_2026/papers/01_Changalucha_2026",
+   "file": "studies/0681_Changalucha_2026/papers/01_Changalucha_2026/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "doi": "10.1016/j.jadr.2023.100635",
+ "title": "Hidden Markov model detection of interpersonal interaction dynamics in predicting patient depression improvement in psychotherapy: Proof-of-concept study",
+ "year": 2023,
+ "journal": "Journal of Affective Disorders Reports",
+ "authors": [
+  "William W. Hale",
+  "Emmeke Aarts"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4384564949",
+ "oa_status": "gold",
+ "pmid": null,
+ "pmcid": null,
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666915323001737/pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "have_pdf"
+}

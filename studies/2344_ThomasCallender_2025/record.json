@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2344",
+ "folder": "2344_ThomasCallender_2025",
+ "record_type": "paper",
+ "study_label": "ThomasCallender 2025",
+ "title": "The benefits, harms, and cost-effectiveness of age-based and risk-stratified screening for prostate cancer with MRI",
+ "authors": "Thomas Callender; Caroline M Moore; Elena Frangou; Mark Emberton; Nora Pashayan",
+ "year": "2025",
+ "journal": "",
+ "doi": "10.64898/2025.11.28.25341221",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "Thomas-2025-The benefits, harms, and cost-effe.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Link to code https://github.com/callta/mri-screening-prostate/blob/main/code/03_tables_and_text.jl",
+ "code_links": [
+  {
+   "covidence_id": "2344",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/callta/mri-screening-prostate",
+   "evidence": "note+fulltext",
+   "status": "downloaded",
+   "comment": "note points at a .jl file - check language",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2344",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.64898/2025.11.28.25341221",
+   "citation": "ThomasCallender 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2344_ThomasCallender_2025/papers/01_ThomasCallender_2025",
+   "file": "studies/2344_ThomasCallender_2025/papers/01_ThomasCallender_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

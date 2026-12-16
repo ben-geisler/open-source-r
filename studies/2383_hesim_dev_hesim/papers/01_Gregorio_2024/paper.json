@@ -1,0 +1,34 @@
+{
+ "doi": "10.1016/j.jval.2024.03.008",
+ "title": "Flexible Approaches Based on Multistate Models and Microsimulation to Perform Real-World Cost-Effectiveness Analyses: An Application to Proprotein Convertase Subtilisin-Kexin Type 9 Inhibitors",
+ "year": 2024,
+ "journal": "Value in Health",
+ "authors": [
+  "Caterina Gregorio",
+  "Federico Rea",
+  "Francesca Ieva",
+  "Arjuna Scagnetto",
+  "Carla Indennidate",
+  "Chiara Cappelletto",
+  "Andrea Di Lenarda",
+  "Giulia Barbati"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4393188393",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/38548178",
+ "pmcid": null,
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://arts.units.it/bitstream/11368/3074538/3/1-s2.0-S1098301524001232-main.pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://re.public.polimi.it/bitstream/11311/1264801/1/1-s2.0-S1098301524001232-main.pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "have_pdf"
+}

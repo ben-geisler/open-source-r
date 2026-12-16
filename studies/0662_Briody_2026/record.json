@@ -1,0 +1,52 @@
+{
+ "covidence_id": "662",
+ "folder": "0662_Briody_2026",
+ "record_type": "paper",
+ "study_label": "Briody 2026",
+ "title": "Bevacizumab for Metastatic Colorectal Cancer with Chromosomal Instability: Cost-Effectiveness Analysis for a Novel Precision Treatment Approach in Germany, Ireland and Spain",
+ "authors": "Briody J.; Miller I.S.; O'Mahony J.F.; Tilson L.; O'Farrell A.C.; Chen Q.; Murphy V.; Casey O.; Schulte N.; Ebert M.P.; Prehn J.H.M.; Lambrechts D.; Ylstra B.; Dienstmann R.; Byrne A.T.; Bennett K.",
+ "year": "2026",
+ "journal": "PharmacoEconomics",
+ "doi": "10.1007/s40273-025-01585-x",
+ "pmid": "41636995",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "https://github.com/JonathanBriody/COLOSSUS_Model",
+ "covidence_files": "Briody-2026-Bevacizumab for Metastatic Colorec.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "https://github.com/JonathanBriody/COLOSSUS_Model",
+ "code_links": [
+  {
+   "covidence_id": "662",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/JonathanBriody/COLOSSUS_Model",
+   "evidence": "covidence_ref+fulltext",
+   "status": "downloaded",
+   "comment": "also Zenodo 10.5281/zenodo.10528539",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "662",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40273-025-01585-x",
+   "citation": "Briody 2026",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0662_Briody_2026/papers/01_Briody_2026",
+   "file": "studies/0662_Briody_2026/papers/01_Briody_2026/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

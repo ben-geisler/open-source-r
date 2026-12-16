@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2378",
+ "folder": "2378_ready4_dev_mimic",
+ "record_type": "repo",
+ "study_label": "ready4-dev 2025",
+ "title": "ready4-dev/mimic",
+ "authors": "ready4-dev",
+ "year": "2025",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/ready4-dev/mimic",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "2378",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/ready4-dev/mimic",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2378",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1007/s40273-024-01378-8",
+   "citation": "Hamilton 2024. A Prototype Software Framework for Transferable Computational Health Economic Models and Its Early Application in Youth Mental Health. PharmacoEconomics",
+   "evidence": "discovered",
+   "status": "have_pdf",
+   "dir": "studies/2378_ready4_dev_mimic/papers/01_Hamilton_2024",
+   "file": "studies/2378_ready4_dev_mimic/papers/01_Hamilton_2024/main.pdf",
+   "comment": "Discovered, not in the note. Chosen as the closest peer-reviewed methods paper: mimic's DESCRIPTION says it is 'Designed for use with the ready4 framework', and this paper describes that framework. The PDF saved by fetch_paper.py is the arXiv preprint (arxiv.org/pdf/2310.14138, submittedVersion), no",
+   "paper_type": "software",
+   "pdf_version": "submittedVersion",
+   "paper_names_repo": "no",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

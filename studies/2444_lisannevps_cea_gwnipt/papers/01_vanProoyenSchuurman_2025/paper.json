@@ -1,0 +1,32 @@
+{
+ "doi": "10.1371/journal.pmed.1004790",
+ "title": "Clinical and economic impact of genome-wide non-invasive prenatal testing (NIPT) as a first-tier screening method compared to targeted NIPT and first-trimester combined testing: A modeling study",
+ "year": 2025,
+ "journal": "PLoS Medicine",
+ "authors": [
+  "Lisanne van Prooyen Schuurman",
+  "Harry J. de Koning",
+  "E. Meier",
+  "Robert‐Jan H. Galjaard",
+  "Nicolien T. van Ravesteyn"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4415933796",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/41191637",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12611151",
+ "pdf_source": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1004790&type=printable",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=12611151&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://journals.plos.org/plosmedicine/article/file?id=10.1371/journal.pmed.1004790&type=printable",
+   "result": "pdf",
+   "bytes": 991061
+  }
+ ],
+ "status": "have_pdf"
+}

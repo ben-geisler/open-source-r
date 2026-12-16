@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2401",
+ "folder": "2401_PolicyAnalysisInc_heRoMod",
+ "record_type": "repo",
+ "study_label": "PolicyAnalysisInc 2017",
+ "title": "PolicyAnalysisInc/heRoMod",
+ "authors": "PolicyAnalysisInc",
+ "year": "2017",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/PolicyAnalysisInc/heRoMod",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "https://www.sciencedirect.com/science/article/pii/S1879850018302972",
+ "code_links": [
+  {
+   "covidence_id": "2401",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/PolicyAnalysisInc/heRoMod",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2401",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1016/j.prro.2018.10.003",
+   "citation": "Levy 2019. Evaluating the Cost-Effectiveness of Hydrogel Rectal Spacer in Prostate Cancer Radiation Therapy. Practical Radiation Oncology",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2401_PolicyAnalysisInc_heRoMod/papers/01_Levy_2019",
+   "file": "studies/2401_PolicyAnalysisInc_heRoMod/papers/01_Levy_2019/main.pdf",
+   "comment": "DOI derived from the ScienceDirect PII in the note (PII S1879850018302972 = Pract Radiat Oncol; Crossref PII lookup). Accepted by the lead agent after the subagent rejected it on title; the paper is a cost-effectiveness analysis and whether it names heRoMod must be checked once the PDF is available.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

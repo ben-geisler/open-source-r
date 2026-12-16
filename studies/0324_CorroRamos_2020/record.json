@@ -1,0 +1,52 @@
+{
+ "covidence_id": "324",
+ "folder": "0324_CorroRamos_2020",
+ "record_type": "paper",
+ "study_label": "CorroRamos 2020",
+ "title": "How to Address Uncertainty in Health Economic Discrete-Event Simulation Models: An Illustration for Chronic Obstructive Pulmonary Disease.",
+ "authors": "Corro Ramos, Isaac; Hoogendoorn, Martine; Rutten-van Molken, Maureen P M H",
+ "year": "2020",
+ "journal": "Medical Decision Making",
+ "doi": "10.1177/0272989X20932145",
+ "pmid": "32608322",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "",
+ "covidence_files": "corro-ramos-et-al-2020-how-to-address-uncertainty-in-health-economic-discrete-event-simulation-models-an-illustration.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "The full R code used to build the COPD model can be found on GitHub (https://github.com/icorroramos/PLDES_COPD_model",
+ "code_links": [
+  {
+   "covidence_id": "324",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/icorroramos/PLDES_COPD_model",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "324",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/0272989X20932145",
+   "citation": "CorroRamos 2020",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0324_CorroRamos_2020/papers/01_CorroRamos_2020",
+   "file": "studies/0324_CorroRamos_2020/papers/01_CorroRamos_2020/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

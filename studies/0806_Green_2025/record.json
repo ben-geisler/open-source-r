@@ -1,0 +1,52 @@
+{
+ "covidence_id": "806",
+ "folder": "0806_Green_2025",
+ "record_type": "paper",
+ "study_label": "Green 2025",
+ "title": "Latent tuberculosis infection screening of adult close contacts: a cost-utility analysis",
+ "authors": "Green N.; Manalan K.; Hayama M.; O'donoghue M.; Seneviratne S.; Drey N.; Kon O.M.",
+ "year": "2025",
+ "journal": "ERJ Open Research",
+ "doi": "10.1183/23120541.00818-2024",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "Green-2025-Latent tuberculosis infection scree.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Decision trees and a Markov model were constructed and analysed\nusing Microsoft (MS) Excel and the statistical programming language R (www.R-project.org/).",
+ "code_links": [
+  {
+   "covidence_id": "806",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/n8thangreen/LTBIdiagTST",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "806",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1183/23120541.00818-2024",
+   "citation": "Green 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0806_Green_2025/papers/01_Green_2025",
+   "file": "studies/0806_Green_2025/papers/01_Green_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

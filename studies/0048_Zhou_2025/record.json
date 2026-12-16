@@ -1,0 +1,52 @@
+{
+ "covidence_id": "48",
+ "folder": "0048_Zhou_2025",
+ "record_type": "paper",
+ "study_label": "Zhou 2025",
+ "title": "Cost-effectiveness of ten commonly used antipsychotics in first-episode schizophrenia in the UK: economic evaluation based on a de novo discrete event simulation model.",
+ "authors": "Zhou, Junwen; Millier, Aurelie; Aballea, Samuel; Francois, Clement; Jin, Huajin; Williams, Ryan; Lennox, Belinda; Tsiachristas, Apostolos; Toumi, Mondher",
+ "year": "2025",
+ "journal": "British Journal of Psychiatry",
+ "doi": "10.1192/bjp.2024.251",
+ "pmid": "39721946",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "Zhou-2025-Cost-effectiveness of ten commonly u.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "https://github.com/zhoujunwen/HE-DES-Schizophrenia-UK",
+ "code_links": [
+  {
+   "covidence_id": "48",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/zhoujunwen/HE-DES-Schizophrenia-UK",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "48",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1192/bjp.2024.251",
+   "citation": "Zhou 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0048_Zhou_2025/papers/01_Zhou_2025",
+   "file": "studies/0048_Zhou_2025/papers/01_Zhou_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "covidence_id": "840",
+ "folder": "0840_Lim_2025",
+ "record_type": "paper",
+ "study_label": "Lim 2025",
+ "title": "Cost-effectiveness of maintaining an active hospital microbiology laboratory service in Timor-Leste",
+ "authors": "Lim C.; Maung Swe M.M.; Devine A.; Oakley T.; Champlin K.; Sone OO P.; Sarmento N.; Da Costa Barreto I.; Givney R.C.; Yan J.; Francis J.R.; Cooper B.S.",
+ "year": "2025",
+ "journal": "The Lancet Regional Health - Southeast Asia",
+ "doi": "10.1016/j.lansea.2025.100582",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "1-s2.0-S2772368225000538-main.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "https://github.com/Cherrylim128/CEA_\nmaintain_active_microbiology.",
+ "code_links": [
+  {
+   "covidence_id": "840",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Cherrylim128/CEA_maintain_active_microbiology",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "840",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1016/j.lansea.2025.100582",
+   "citation": "Lim 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0840_Lim_2025/papers/01_Lim_2025",
+   "file": "studies/0840_Lim_2025/papers/01_Lim_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

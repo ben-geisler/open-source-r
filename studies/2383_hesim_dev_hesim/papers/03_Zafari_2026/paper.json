@@ -1,0 +1,43 @@
+{
+ "doi": "10.1001/jamanetworkopen.2026.27335",
+ "title": "Cost-Effectiveness of Endovascular vs Open Surgery for Chronic Limb-Threatening Ischemia",
+ "year": 2026,
+ "journal": "JAMA Network Open",
+ "authors": [
+  "Zafar Zafarí",
+  "Mehdi Najafzadeh",
+  "Mufaddal Mahesri",
+  "HoJin Shin",
+  "Philip P. Goodney",
+  "Michael S. Conte",
+  "Mark A. Creager",
+  "Michael D. Dake",
+  "John A. Kaufman",
+  "Richard J. Powell",
+  "Christopher J. White",
+  "Michael B. Strong",
+  "Kenneth Rosenfield",
+  "Alik M. Farber",
+  "Matthew T. Menard",
+  "Niteesh K. Choudhry"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7172395799",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/42550504",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13439427",
+ "pdf_source": "https://www.medrxiv.org/content/medrxiv/early/2025/09/27/2025.09.22.25336403.full.pdf",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=13439427&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.medrxiv.org/content/medrxiv/early/2025/09/27/2025.09.22.25336403.full.pdf",
+   "result": "pdf",
+   "bytes": 2644139
+  }
+ ],
+ "status": "have_pdf"
+}

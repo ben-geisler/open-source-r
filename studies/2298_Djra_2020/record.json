@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2298",
+ "folder": "2298_Djra_2020",
+ "record_type": "paper",
+ "study_label": "Dj�ra 2020",
+ "title": "Developing and Validating Metamodels of a Microsimulation Model of Infant HIV Testing and Screening Strategies Used in a Decision Support Tool for Health Policy Makers",
+ "authors": "Dj� ra I. Soeteman; Stephen C. Resch; Hawre Jalal; Caitlin M. Dugdale; Martina Penazzato; Milton C. Weinstein; Andrew Phillips; Taige Hou; Elaine J. Abrams; Lorna Dunning; Marie-Louise Newell; Pamela P. Pei; Kenneth A. Freedberg; Rochelle P. Walensky; Andrea L. Ciaranello",
+ "year": "2020",
+ "journal": "MDM Policy &amp; Practice",
+ "doi": "10.1177/2381468320932894",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "soeteman-et-al-2020-developing-and-validating-metamodels-of-a-microsimulation-model-of-infant-hiv-testing-and-screening.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Code is given in appendix B here: https://journals.sagepub.com/doi/full/10.1177/2381468320932894#supplementary-materials",
+ "code_links": [
+  {
+   "covidence_id": "2298",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7294506/supplementaryFiles",
+   "evidence": "agent:models were developed in R software and the code is provided in Appendix B",
+   "status": "downloaded",
+   "comment": "Appendix B (Word, 'Code used in R Studio to develop and validate the metamodels and create the Bland-Altman plots'). R code is printed as text inside the file, not as a .R script. Kept unchanged, not extracted. Obtained from the PMC copy (PMC7294506) via the Europe PMC supplementary-files zip. Full ",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2298",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/2381468320932894",
+   "citation": "Dj�ra 2020",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2298_Djra_2020/papers/01_Djra_2020",
+   "file": "studies/2298_Djra_2020/papers/01_Djra_2020/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

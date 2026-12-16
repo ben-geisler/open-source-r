@@ -1,0 +1,26 @@
+{
+ "doi": "10.21105/joss.04206",
+ "title": "BCEA: An R Package for Cost-Effectiveness Analysis",
+ "year": 2022,
+ "journal": "The Journal of Open Source Software",
+ "authors": [
+  "Nathan Green",
+  "Anna Heath",
+  "Gianluca Baio"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4226192622",
+ "oa_status": "diamond",
+ "pmid": null,
+ "pmcid": null,
+ "pdf_source": "https://joss.theoj.org/papers/10.21105/joss.04206.pdf",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://joss.theoj.org/papers/10.21105/joss.04206.pdf",
+   "result": "pdf",
+   "bytes": 210715
+  }
+ ],
+ "status": "have_pdf"
+}

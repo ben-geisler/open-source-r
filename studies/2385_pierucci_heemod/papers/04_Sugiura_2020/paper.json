@@ -1,0 +1,33 @@
+{
+ "doi": "10.1186/s12913-020-05839-6",
+ "title": "Cost-effectiveness analysis of initial nonoperative management versus emergency laparoscopic appendectomy for acute complicated appendicitis",
+ "year": 2020,
+ "journal": "BMC Health Services Research",
+ "authors": [
+  "Kiyoaki Sugiura",
+  "Keiichi Suzuki",
+  "Tomoshige Umeyama",
+  "Kenshi Omagari",
+  "Takeo Hashimoto",
+  "Akihiko Tamura"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3041285840",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/33167993",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/7653840",
+ "pdf_source": "https://link.springer.com/content/pdf/10.1186/s12913-020-05839-6.pdf",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=7653840&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://bmchealthservres.biomedcentral.com/track/pdf/10.1186/s12913-020-05839-6",
+   "result": "pdf",
+   "bytes": 1281330
+  }
+ ],
+ "status": "have_pdf"
+}

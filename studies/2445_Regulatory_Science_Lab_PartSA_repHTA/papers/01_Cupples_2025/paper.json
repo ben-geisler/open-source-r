@@ -1,0 +1,32 @@
+{
+ "doi": "10.1017/S0266462325100111",
+ "title": "Adopting life-cycle HTA: a tumor-agnostic precision oncology index economic evaluation from publicly available reimbursement reviews",
+ "year": 2025,
+ "journal": "International Journal of Technology Assessment in Health Care",
+ "authors": [
+  "Gemma Cupples",
+  "Emanuel Krebs",
+  "Deirdre Weymann",
+  "Cheryl Ho",
+  "Dean A. Regier"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4411574638",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/40551670",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12257039",
+ "pdf_source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0D2EDE14C1454C0BCF3C63601975DE57/S0266462325100111a.pdf/div-class-title-adopting-life-cycle-hta-a-tumour-agnostic-precision-oncology-index-economic-evaluation-from-publicly-available-reimbursement-reviews-div.pdf",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=12257039&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0D2EDE14C1454C0BCF3C63601975DE57/S0266462325100111a.pdf/div-class-title-adopting-life-cycle-hta-a-tumour-agnostic-precision-oncology-index-economic-evaluation-from-publicly-available-reimbursement-reviews-div.pdf",
+   "result": "pdf",
+   "bytes": 3127384
+  }
+ ],
+ "status": "have_pdf"
+}

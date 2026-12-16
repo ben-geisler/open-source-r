@@ -1,0 +1,52 @@
+{
+ "covidence_id": "159",
+ "folder": "0159_Meier_2024",
+ "record_type": "paper",
+ "study_label": "Meier 2024",
+ "title": "Cost-Effectiveness Analysis of Etranacogene Dezaparvovec Versus Extended Half-Life Prophylaxis for Moderate-to-Severe Haemophilia B in Germany.",
+ "authors": "Meier, Niklaus; Fuchs, Hendrik; Galactionova, Katya; Hermans, Cedric; Pletscher, Mark; Schwenkglenks, Matthias",
+ "year": "2024",
+ "journal": "PharmacoEconomics Open",
+ "doi": "10.1007/s41669-024-00480-z",
+ "pmid": "38520664",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "2390",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "s41669-024-00480-z.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "159",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/NiklausMeier/HB_CE_microsimulation",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "same repo as record 2390",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "159",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s41669-024-00480-z",
+   "citation": "Meier 2024",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0159_Meier_2024/papers/01_Meier_2024",
+   "file": "studies/0159_Meier_2024/papers/01_Meier_2024/main.pdf",
+   "comment": "",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "yes",
+   "source_record": "2390"
+  }
+ ]
+}

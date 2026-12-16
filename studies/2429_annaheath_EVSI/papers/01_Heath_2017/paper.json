@@ -1,0 +1,26 @@
+{
+ "doi": "10.1177/0272989x17738515",
+ "title": "Efficient Monte Carlo Estimation of the Expected Value of Sample Information Using Moment Matching",
+ "year": 2017,
+ "journal": "Medical Decision Making",
+ "authors": [
+  "Anna Heath",
+  "Ioanna Manolopoulou",
+  "Gianluca Baio"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W2610182341",
+ "oa_status": "green",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/29126364",
+ "pmcid": null,
+ "pdf_source": "https://arxiv.org/pdf/1611.01373",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://arxiv.org/pdf/1611.01373",
+   "result": "pdf",
+   "bytes": 479985
+  }
+ ],
+ "status": "have_pdf"
+}

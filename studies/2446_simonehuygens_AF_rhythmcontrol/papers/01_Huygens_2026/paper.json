@@ -1,0 +1,32 @@
+{
+ "doi": "10.1007/s40273-026-01604-5",
+ "title": "The Cost Utility of Rhythm Control Treatment Sequences in Patients with Atrial Fibrillation: Anti-arrhythmic Drugs Versus Catheter Ablation",
+ "year": 2026,
+ "journal": "PharmacoEconomics",
+ "authors": [
+  "Simone A. Huygens",
+  "Matthijs Versteegh",
+  "Martin E W Hemels",
+  "Dominik Linz",
+  "Michiel Rienstra",
+  "Sing‐Chien Yap"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7139973176",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/41863566",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/13290834",
+ "pdf_source": null,
+ "pdf_version": null,
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=13290834&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290834/pdf/40273_2026_Article_1604.pdf",
+   "result": "not_pdf:text/html; charset=utf-8"
+  }
+ ],
+ "status": "no_oa_pdf"
+}

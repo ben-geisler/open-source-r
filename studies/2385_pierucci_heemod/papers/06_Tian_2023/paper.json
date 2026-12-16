@@ -1,0 +1,34 @@
+{
+ "doi": "10.3389/fimmu.2023.1268070",
+ "title": "Cost-effectiveness of neoadjuvant pembrolizumab plus chemotherapy with adjuvant pembrolizumab for early-stage non-small cell lung cancer in the United States",
+ "year": 2023,
+ "journal": "Frontiers in Immunology",
+ "authors": [
+  "Wentao Tian",
+  "Lishui Niu",
+  "Ziqi Wang",
+  "Ruoyu Lu",
+  "Gang Xiao",
+  "Fuxing Deng",
+  "Guilong Tanzhu",
+  "Rongrong Zhou"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4387103152",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/37822936",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/10562534",
+ "pdf_source": null,
+ "pdf_version": null,
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=10562534&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10562534/pdf/fimmu-14-1268070.pdf",
+   "result": "not_pdf:text/html; charset=utf-8"
+  }
+ ],
+ "status": "no_oa_pdf"
+}

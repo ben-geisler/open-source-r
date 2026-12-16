@@ -1,0 +1,45 @@
+{
+ "doi": "10.3310/eme08050",
+ "title": "New technologies for diagnosing active TB: the VANTDET diagnostic accuracy study",
+ "year": 2021,
+ "journal": "Efficacy and Mechanism Evaluation",
+ "authors": [
+  "Alice Halliday",
+  "Pooja Jain",
+  "Long Truong Hoang",
+  "Robert S. Parker",
+  "Mica Tolosa-Wright",
+  "Tereza Masonou",
+  "Nathan Green",
+  "Aime Boakye",
+  "Yemisi Takwoingi",
+  "Shea Hamilton",
+  "Vinay K. Mandagere",
+  "Anastasia Fries",
+  "Lachlan Coin",
+  "Jonathan James Deeks",
+  "Peter J White",
+  "Michael Levin",
+  "Peter C. L. Beverley",
+  "Onn Min Kon",
+  "Ajit Lalvani"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3153067790",
+ "oa_status": "diamond",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/33852261",
+ "pmcid": null,
+ "pdf_source": null,
+ "pdf_version": null,
+ "pdf_attempts": [
+  {
+   "url": "https://njl-admin.nihr.ac.uk/document/download/2036359",
+   "result": "error:<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  {
+   "url": "https://research-information.bris.ac.uk/files/289133263/Full_text_PDF_final_published_version_.pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "no_oa_pdf"
+}

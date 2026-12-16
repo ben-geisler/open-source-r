@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2448",
+ "folder": "2448_nLRDT_Philippines_cost_effectiveness_analysis",
+ "record_type": "repo",
+ "study_label": "nLRDT-Philippines 2024",
+ "title": "nLRDT-Philippines/cost-effectiveness-analysis",
+ "authors": "nLRDT-Philippines",
+ "year": "2024",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/nLRDT-Philippines/cost-effectiveness-analysis",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Sargood, A., Ortal-Cruz, A., Chew, R., & Painter, C. (2025). Early cost-effectiveness analysis of a novel rapid diagnostic test for tuberculosis in rural Philippine settings. PLOS Global Public Health, 5(10), e0005364. https://doi.org/10.1371/journal.pgph.0005364",
+ "code_links": [
+  {
+   "covidence_id": "2448",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/nLRDT-Philippines/cost-effectiveness-analysis",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2448",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1371/journal.pgph.0005364",
+   "citation": "Sargood 2025. Early cost-effectiveness analysis of a novel rapid diagnostic test for tuberculosis in rural Philippine settings. PLOS Global Public Health",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2448_nLRDT_Philippines_cost_effectiveness_analysis/papers/01_Sargood_2025",
+   "file": "studies/2448_nLRDT_Philippines_cost_effectiveness_analysis/papers/01_Sargood_2025/main.pdf",
+   "comment": "Title is an early cost-effectiveness analysis. The paper gives the repo as the code location and the repo is the model (Decision Tree and Markov scripts via rdecision), so the paper-to-repo direction is confirmed. The repo itself does not cite the paper.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

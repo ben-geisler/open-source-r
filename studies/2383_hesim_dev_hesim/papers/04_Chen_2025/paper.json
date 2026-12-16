@@ -1,0 +1,30 @@
+{
+ "doi": "10.1007/s40273-024-01457-w",
+ "title": "A Multistate Model Incorporating Relative Survival Extrapolation and Mixed Time Scales for Health Technology Assessment",
+ "year": 2024,
+ "journal": "PharmacoEconomics",
+ "authors": [
+  "Enoch Yi‐Tung Chen",
+  "Paul William Dickman",
+  "Mark Clements"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4404706372",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/39586963",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11825556",
+ "pdf_source": "https://link.springer.com/content/pdf/10.1007/s40273-024-01457-w.pdf?error=cookies_not_supported&code=c0c4724c-3b4e-413c-bc67-88c32b91141c",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=11825556&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://link.springer.com/content/pdf/10.1007/s40273-024-01457-w.pdf",
+   "result": "pdf",
+   "bytes": 2596392
+  }
+ ],
+ "status": "have_pdf"
+}

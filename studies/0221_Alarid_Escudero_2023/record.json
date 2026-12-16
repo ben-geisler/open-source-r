@@ -1,0 +1,52 @@
+{
+ "covidence_id": "221",
+ "folder": "0221_Alarid_Escudero_2023",
+ "record_type": "paper",
+ "study_label": "Alarid-Escudero 2023",
+ "title": "An Introductory Tutorial on Cohort State-Transition Models in R Using a Cost-Effectiveness Analysis Example.",
+ "authors": "Alarid-Escudero, Fernando; Krijkamp, Eline; Enns, Eva A; Yang, Alan; Hunink, M G Myriam; Pechlivanoglou, Petros; Jalal, Hawre",
+ "year": "2023",
+ "journal": "Medical Decision Making",
+ "doi": "10.1177/0272989X221103163",
+ "pmid": "35770931",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial",
+ "covidence_reference_urls": "https://github.com/DARTH-git/cohort-modeling-tutorial-intro",
+ "covidence_files": "alarid-escudero-et-al-2022-an-introductory-tutorial-on-cohort-state-transition-models-in-r-using-a-cost-effectiveness.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "221",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/DARTH-git/cohort-modeling-tutorial-intro",
+   "evidence": "covidence_ref+fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "221",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/0272989X221103163",
+   "citation": "Alarid-Escudero 2023",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0221_Alarid_Escudero_2023/papers/01_Alarid_Escudero_2023",
+   "file": "studies/0221_Alarid_Escudero_2023/papers/01_Alarid_Escudero_2023/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

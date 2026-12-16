@@ -1,0 +1,30 @@
+{
+ "doi": "10.1177/0272989X16651869",
+ "title": "Cost-effectiveness Analysis in R Using a Multi-state Modeling Survival Analysis Framework: A Tutorial",
+ "year": 2016,
+ "journal": "Medical Decision Making",
+ "authors": [
+  "Claire Williams",
+  "Jim Lewsey",
+  "Andrew H. Briggs",
+  "Daniel Mackay"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W2308780747",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/27281337",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/5424858",
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=5424858&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://journals.sagepub.com/doi/pdf/10.1177/0272989X16651869",
+   "result": "error:HTTP Error 403: Forbidden"
+  }
+ ],
+ "status": "have_pdf"
+}

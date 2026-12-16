@@ -1,0 +1,26 @@
+{
+ "doi": "10.1177/0272989x19837983",
+ "title": "Estimating the Expected Value of Sample Information across Different Sample Sizes Using Moment Matching and Nonlinear Regression",
+ "year": 2019,
+ "journal": "Medical Decision Making",
+ "authors": [
+  "Anna Heath",
+  "Ioanna Manolopoulou",
+  "Gianluca Baio"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W2798441388",
+ "oa_status": "green",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/31161867",
+ "pmcid": null,
+ "pdf_source": "https://arxiv.org/pdf/1804.09590",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://arxiv.org/pdf/1804.09590",
+   "result": "pdf",
+   "bytes": 1157466
+  }
+ ],
+ "status": "have_pdf"
+}

@@ -1,0 +1,31 @@
+{
+ "doi": "10.1007/s40273-025-01578-w",
+ "title": "Spectrum of Models for Assessing the Cost Effectiveness of Total Knee Replacement Implants: A Comparison of Discrete-Time Cohort Markov and Continuous-Time Individual-Level Multistate Models",
+ "year": 2026,
+ "journal": "PharmacoEconomics",
+ "authors": [
+  "Yixin Xu",
+  "Elsa M. R. Marques",
+  "Nicky J. Welton",
+  "Linda P. Hunt",
+  "Michael Richard Whitehouse",
+  "Ashley William Blom",
+  "Andrew David Beswick",
+  "Howard H. Z. Thom"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W7118119732",
+ "oa_status": "green",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/41485175",
+ "pmcid": null,
+ "pdf_source": "https://research-information.bris.ac.uk/ws/files/480127430/Spectrum_of_Models_for_Assessing_the_Cost_Effectiveness_of_Total_Knee_Replacement_Implants.pdf",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://research-information.bris.ac.uk/ws/files/480127430/Spectrum_of_Models_for_Assessing_the_Cost_Effectiveness_of_Total_Knee_Replacement_Implants.pdf",
+   "result": "pdf",
+   "bytes": 1990656
+  }
+ ],
+ "status": "have_pdf"
+}

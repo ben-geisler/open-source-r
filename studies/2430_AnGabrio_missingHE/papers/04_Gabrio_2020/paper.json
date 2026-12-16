@@ -1,0 +1,30 @@
+{
+ "doi": "10.1111/rssa.12522",
+ "title": "A Bayesian Parametric Approach to Handle Missing Longitudinal Outcome Data in Trial-based Health Economic Evaluations",
+ "year": 2019,
+ "journal": "Journal of the Royal Statistical Society Series A (Statistics in Society)",
+ "authors": [
+  "Andrea Gabrio",
+  "Michael J. Daniels",
+  "Gianluca Baio"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W2803713495",
+ "oa_status": "green",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/34385761",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/8356910",
+ "pdf_source": "https://arxiv.org/pdf/1805.07147",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=8356910&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://arxiv.org/pdf/1805.07147",
+   "result": "pdf",
+   "bytes": 7608436
+  }
+ ],
+ "status": "have_pdf"
+}

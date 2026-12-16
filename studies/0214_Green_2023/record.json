@@ -1,0 +1,52 @@
+{
+ "covidence_id": "214",
+ "folder": "0214_Green_2023",
+ "record_type": "paper",
+ "study_label": "Green 2023",
+ "title": "Health Economic Evaluation Using Markov Models in R for Microsoft Excel Users: A Tutorial.",
+ "authors": "Green, Nathan; Lamrock, Felicity; Naylor, Nichola; Williams, Jack; Briggs, Andrew",
+ "year": "2023",
+ "journal": "Pharmacoeconomics",
+ "doi": "10.1007/s40273-022-01199-7",
+ "pmid": "36336774",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Tutorial; snowboarding 🏂",
+ "covidence_reference_urls": "",
+ "covidence_files": "Green-2023-Health Economic Evaluation Using Ma.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Peer reviewed - Code for the R model used in this tutorial can be\nfound on GitHub at the following link https://github.com/Excel-R-\ntutorials/Markov_Intro.",
+ "code_links": [
+  {
+   "covidence_id": "214",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Excel-R-tutorials/Markov-model-introduction",
+   "evidence": "fulltext+note",
+   "status": "downloaded",
+   "comment": "paper cites Excel-R-tutorials/Markov_Intro which redirects here",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "214",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s40273-022-01199-7",
+   "citation": "Green 2023",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0214_Green_2023/papers/01_Green_2023",
+   "file": "studies/0214_Green_2023/papers/01_Green_2023/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

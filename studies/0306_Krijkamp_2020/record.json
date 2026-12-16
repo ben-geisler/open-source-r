@@ -1,0 +1,52 @@
+{
+ "covidence_id": "306",
+ "folder": "0306_Krijkamp_2020",
+ "record_type": "paper",
+ "study_label": "Krijkamp 2020",
+ "title": "A Multidimensional Array Representation of State-Transition Model Dynamics.",
+ "authors": "Krijkamp, Eline M; Alarid-Escudero, Fernando; Enns, Eva A; Pechlivanoglou, Petros; Hunink, M G Myriam; Yang, Alan; Jalal, Hawre J",
+ "year": "2020",
+ "journal": "Medical Decision Making",
+ "doi": "10.1177/0272989X19893973",
+ "pmid": "31989862",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "https://libkey.io/libraries/269/articles/368199486/full-text-file | https://journals.sagepub.com/doi/pdf/10.1177/0272989X19893973",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Code stored in GitHub. Link provided",
+ "code_links": [
+  {
+   "covidence_id": "306",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/DARTH-git/state-transition-model-dynamics",
+   "evidence": "agent:cSTM programmed in R provided in the supplementary material and in GitHub https://github.com/DARTH-git/state-transition-model-dynamics",
+   "status": "downloaded",
+   "comment": "Cloned with --filter=blob:none --no-checkout. Git checkout on Windows failed on 8 tree entries whose names are invalid on NTFS (7 contain a colon, e.g. 'markdown/...fig:2D time_....RData|rdb|rdx' and 'markdown/...figure-latex/fig:2D time-1.pdf', plus 'Simulation study/Icon' with a carriage return). ",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "306",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/0272989X19893973",
+   "citation": "Krijkamp 2020",
+   "evidence": "record",
+   "status": "have_pdf",
+   "dir": "studies/0306_Krijkamp_2020/papers/01_Krijkamp_2020",
+   "file": "studies/0306_Krijkamp_2020/papers/01_Krijkamp_2020/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "submittedVersion",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

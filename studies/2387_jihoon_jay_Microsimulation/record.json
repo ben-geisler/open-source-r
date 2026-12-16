@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2387",
+ "folder": "2387_jihoon_jay_Microsimulation",
+ "record_type": "repo",
+ "study_label": "jihoon-jay 2024",
+ "title": "jihoon-jay/Microsimulation",
+ "authors": "jihoon-jay",
+ "year": "2024",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/jihoon-jay/Microsimulation",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "Lim J, Russell WA, El-Sheikh M, et al. “Economic evaluation of the effect of needle and syringe programs on skin, soft tissue, and vascular infections in people who inject drugs: a microsimulation modelling approach.” Harm Reduction Journal. 2024;21:126. DOI: 10.1186/s12954-024-01037-3",
+ "code_links": [
+  {
+   "covidence_id": "2387",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/jihoon-jay/Microsimulation",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2387",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1186/s12954-024-01037-3",
+   "citation": "Lim 2024. Economic evaluation of the effect of needle and syringe programs on skin, soft tissue, and vascular infections in people who inject drugs: a microsimulation modelling approach. Harm Reduction Journal",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2387_jihoon_jay_Microsimulation/papers/01_Lim_2024",
+   "file": "studies/2387_jihoon_jay_Microsimulation/papers/01_Lim_2024/main.pdf",
+   "comment": "Paper link is confirmed in both directions by the paper's own availability statement (one-way only). Clone is in repo/jihoon-jay__Microsimulation.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2302",
+ "folder": "2302_Stijntje_2022",
+ "record_type": "paper",
+ "study_label": "Stijntje 2022",
+ "title": "Emerging Therapies for COVID-19: The Value of Information From More Clinical Trials",
+ "authors": "Stijntje W. Dijk; Eline Krijkamp; Natalia Kunst; Cary P. Gross; John B. Wong; M.G. Myriam Hunink",
+ "year": "2022",
+ "journal": "Value in Health",
+ "doi": "10.1016/j.jval.2022.03.016",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "1-s2.0-S1098301522001589-main.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "2302",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/krijkamp/Emerging-Therapies-for-COVID-19",
+   "evidence": "fulltext",
+   "status": "downloaded",
+   "comment": "",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2302",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1016/j.jval.2022.03.016",
+   "citation": "Stijntje 2022",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/2302_Stijntje_2022/papers/01_Stijntje_2022",
+   "file": "studies/2302_Stijntje_2022/papers/01_Stijntje_2022/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

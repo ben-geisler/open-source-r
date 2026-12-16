@@ -1,0 +1,39 @@
+{
+ "doi": "10.1016/j.jad.2020.10.049",
+ "title": "Cost-effectiveness of genetic and clinical predictors for choosing combined psychotherapy and pharmacotherapy in major depression",
+ "year": 2020,
+ "journal": "Journal of Affective Disorders",
+ "authors": [
+  "Chiara Fabbri",
+  "Siegfried F. Kasper",
+  "Joseph Zohar",
+  "Daniel Souery",
+  "Stuart Montgomery",
+  "Diego Albani",
+  "Gianluigi Forloni",
+  "Panagiotis P. Ferentinos",
+  "Dan Rujescu",
+  "Julien Mendlewicz",
+  "Alessandro Serretti",
+  "Cathryn M. Lewis"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3097271159",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/33217644",
+ "pmcid": null,
+ "pdf_source": "https://www.medrxiv.org/content/medrxiv/early/2020/04/02/2020.03.31.20048538.full.pdf",
+ "pdf_version": "submittedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://www.sciencedirect.com/science/article/pii/S0165032720328937/pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://www.medrxiv.org/content/medrxiv/early/2020/04/02/2020.03.31.20048538.full.pdf",
+   "result": "pdf",
+   "bytes": 1403913
+  }
+ ],
+ "status": "have_pdf"
+}

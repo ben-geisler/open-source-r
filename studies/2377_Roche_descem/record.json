@@ -1,0 +1,52 @@
+{
+ "covidence_id": "2377",
+ "folder": "2377_Roche_descem",
+ "record_type": "repo",
+ "study_label": "Roche 2021",
+ "title": "Roche/descem",
+ "authors": "Roche",
+ "year": "2021",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/Roche/descem",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "University of Bristol Technology Assessment Group (NIHR Evidence Synthesis Programme, Project NIHR 165943). (2025). Natalizumab (Originator and Biosimilar) for Treating Highly Active Relapsing–Remitting Multiple Sclerosis After Disease-Modifying Therapy: A Multiple Technology Appraisal. NIHR Journals Library / NCBI Bookshelf (NBK624036). (Companion ISPOR presentation: Discrete event simulation and treatment sequencing cost-effectiveness model in second line highly active relapsing-remitting multiple sclerosis for a NICE Multiple Technology Appraisal).",
+ "code_links": [
+  {
+   "covidence_id": "2377",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/Roche/descem",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2377",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.3310/GJHT1811",
+   "citation": "Lopez Manzano 2026. Natalizumab and Tyruko (natalizumab biosimilar) for treating highly active relapsing-remitting multiple sclerosis after at least one disease-modifying therapy: a systematic review and economic model. Health Technology Assessment",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2377_Roche_descem/papers/01_LopezManzano_2026",
+   "file": "studies/2377_Roche_descem/papers/01_LopezManzano_2026/main.pdf",
+   "comment": "The screening note's citation (University of Bristol TAG, NIHR project 165943, 2025, 'A Multiple Technology Appraisal', NCBI Bookshelf NBK624036) does not match what NBK624036 is: the NCBI search snippet titles that record as the 2026 HTA 'systematic review and economic model' (same as record 2372).",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

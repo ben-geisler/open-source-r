@@ -1,0 +1,32 @@
+{
+ "doi": "10.1186/s12954-024-01037-3",
+ "title": "Economic evaluation of the effect of needle and syringe programs on skin, soft tissue, and vascular infections in people who inject drugs: a microsimulation modelling approach",
+ "year": 2024,
+ "journal": "Harm Reduction Journal",
+ "authors": [
+  "Jihoon Lim",
+  "W. Alton Russell",
+  "Mariam Z. El Sheikh",
+  "David Llewellyn Buckeridge",
+  "Dimitra Panagiotoglou"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4400126400",
+ "oa_status": "gold",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/38943164",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/11212409",
+ "pdf_source": "https://link.springer.com/content/pdf/10.1186/s12954-024-01037-3.pdf?error=cookies_not_supported&code=6a6029c3-4e47-4faf-8896-8894e5b15569",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=11212409&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://link.springer.com/content/pdf/10.1186/s12954-024-01037-3.pdf",
+   "result": "pdf",
+   "bytes": 1244657
+  }
+ ],
+ "status": "have_pdf"
+}

@@ -1,0 +1,33 @@
+{
+ "doi": "10.21037/atm-21-4178",
+ "title": "Cost-effectiveness of pembrolizumab versus docetaxel as second-line treatment of non-small cell lung cancer in China",
+ "year": 2021,
+ "journal": "Annals of Translational Medicine",
+ "authors": [
+  "Yafei Shi",
+  "Wei Chen",
+  "Yujun Zhang",
+  "Mingming Bo",
+  "Chunyu Li",
+  "Mingyu Zhang",
+  "Guohui Li"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W3202306154",
+ "oa_status": "diamond",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/34734032",
+ "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/8506708",
+ "pdf_source": null,
+ "pdf_version": null,
+ "pdf_attempts": [
+  {
+   "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=8506708&blobtype=pdf",
+   "result": "error:HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://atm.amegroups.com/article/viewFile/79484/pdf",
+   "result": "not_pdf:text/html"
+  }
+ ],
+ "status": "no_oa_pdf"
+}

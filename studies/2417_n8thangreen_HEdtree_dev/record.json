@@ -1,0 +1,69 @@
+{
+ "covidence_id": "2417",
+ "folder": "2417_n8thangreen_HEdtree_dev",
+ "record_type": "repo",
+ "study_label": "n8thangreen 2022",
+ "title": "n8thangreen/HEdtree-dev",
+ "authors": "n8thangreen",
+ "year": "2022",
+ "journal": "",
+ "doi": "",
+ "pmid": "",
+ "record_url": "https://github.com/n8thangreen/HEdtree-dev",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "",
+ "n_code_links": 1,
+ "n_paper_links": 2,
+ "screening_notes": "“Xpert Ultra stool testing to diagnose tuberculosis in children in Ethiopia and Indonesia.” BMJ Open, 2022. DOI: 10.1136/bmjopen-2021-058388\n“Cost-effectiveness of integrating paediatric tuberculosis services into child healthcare services in Africa.” BMJ Global Health, 2024.",
+ "code_links": [
+  {
+   "covidence_id": "2417",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/n8thangreen/HEdtree-dev",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "2417",
+   "paper_no": "1",
+   "role": "uses_code",
+   "doi": "10.1136/bmjopen-2021-058388",
+   "citation": "Mafirakureva 2022. Xpert Ultra stool testing to diagnose tuberculosis in children in Ethiopia and Indonesia: a model-based cost-effectiveness analysis. BMJ Open",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2417_n8thangreen_HEdtree_dev/papers/01_Mafirakureva_2022",
+   "file": "studies/2417_n8thangreen_HEdtree_dev/papers/01_Mafirakureva_2022/main.pdf",
+   "comment": "The paper names the package HEdtree and links the upstream repo petedodd/HEdtree, not this fork (n8thangreen/HEdtree-dev). Same paper as paper 1 of record 2416.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "no",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "2417",
+   "paper_no": "2",
+   "role": "uses_code",
+   "doi": "10.1136/bmjgh-2024-016416",
+   "citation": "Mafirakureva 2024. Cost-effectiveness of integrating paediatric tuberculosis services into child healthcare services in Africa: a modelling analysis of a cluster-randomised trial. BMJ Global Health",
+   "evidence": "note",
+   "status": "have_pdf",
+   "dir": "studies/2417_n8thangreen_HEdtree_dev/papers/02_Mafirakureva_2024",
+   "file": "studies/2417_n8thangreen_HEdtree_dev/papers/02_Mafirakureva_2024/main.pdf",
+   "comment": "Note gave title, journal and year but no DOI; DOI confirmed by Crossref title match. HEdtree is cited only in the reference list, so the link is weak. Same paper as paper 2 of record 2416.",
+   "paper_type": "economic_evaluation",
+   "pdf_version": "publishedVersion",
+   "paper_names_repo": "yes",
+   "repo_names_paper": "no",
+   "source_record": ""
+  }
+ ]
+}

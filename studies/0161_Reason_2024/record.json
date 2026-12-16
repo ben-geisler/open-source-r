@@ -1,0 +1,52 @@
+{
+ "covidence_id": "161",
+ "folder": "0161_Reason_2024",
+ "record_type": "paper",
+ "study_label": "Reason 2024",
+ "title": "Artificial Intelligence to Automate Health Economic Modelling: A Case Study to Evaluate the Potential Application of Large Language Models.",
+ "authors": "Reason, Tim; Rawlinson, William; Langham, Julia; Gimblett, Andy; Malcolm, Bill; Klijn, Sven",
+ "year": "2024",
+ "journal": "PharmacoEconomics Open",
+ "doi": "10.1007/s41669-024-00477-8",
+ "pmid": "38340276",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "Machine learning; snowboarding 🏂",
+ "covidence_reference_urls": "",
+ "covidence_files": "s41669-024-00477-8.pdf",
+ "n_code_links": 1,
+ "n_paper_links": 1,
+ "screening_notes": "",
+ "code_links": [
+  {
+   "covidence_id": "161",
+   "role": "primary",
+   "host": "supplement",
+   "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs41669-024-00477-8/MediaObjects/41669_2024_477_MOESM1_ESM.docx",
+   "evidence": "agent:All AI-generated R code has been provided in the Online Resource, in addition to the prompts",
+   "status": "downloaded",
+   "comment": "Single Springer supplement (Word). R code is printed as text: Online Resource 5 (AI-generated NSCLC model script), Online Resource 8 (AI-generated RCC model script) and Online Resource 9 (user-defined R functions). Online Resources 1-2 are error descriptions, 3-4 and 7 are prompts, 6 is RCC input da",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "161",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1007/s41669-024-00477-8",
+   "citation": "Reason 2024",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0161_Reason_2024/papers/01_Reason_2024",
+   "file": "studies/0161_Reason_2024/papers/01_Reason_2024/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}

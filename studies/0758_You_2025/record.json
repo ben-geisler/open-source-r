@@ -1,0 +1,62 @@
+{
+ "covidence_id": "758",
+ "folder": "0758_You_2025",
+ "record_type": "paper",
+ "study_label": "You 2025",
+ "title": "Cost-effectiveness of sequential treatment strategies involving first-line pembrolizumab with trastuzumab and chemotherapy for unresectable metastatic HER2-positive gastric or gastroesophageal junction adenocarcinoma",
+ "authors": "You C.; Zhang J.; Lei J.; Fu W.; Zheng B.; Cai H.; Liu M.; Li N.",
+ "year": "2025",
+ "journal": "Therapeutic Advances in Medical Oncology",
+ "doi": "10.1177/17588359251378294",
+ "pmid": "",
+ "record_url": "",
+ "zenodo_record": "",
+ "merged_covidence_ids": "",
+ "tags": "",
+ "covidence_reference_urls": "",
+ "covidence_files": "you-et-al-2025-cost-effectiveness-of-sequential-treatment-strategies-involving-first-line-pembrolizumab-with.pdf",
+ "n_code_links": 2,
+ "n_paper_links": 1,
+ "screening_notes": "Available link  https://github.com/youcaicong/Pharmacoeconomic-\nevaluation–Gastric-cancer. but doesn't seem to work",
+ "code_links": [
+  {
+   "covidence_id": "758",
+   "role": "primary",
+   "host": "github",
+   "url": "https://github.com/youcaicong/Pharmacoeconomic-evaluation-Gastric-cancer",
+   "evidence": "fulltext+note",
+   "status": "dead_link",
+   "comment": "URL printed in the paper returns 404; see the additional row for the redirected repository",
+   "source_record": ""
+  },
+  {
+   "covidence_id": "758",
+   "role": "additional",
+   "host": "github",
+   "url": "https://github.com/youcaicong/Pharmacoeconomic-evaluation--Gastric-cancer",
+   "evidence": "agent:The full model code is available at: https://github.com/youcaicong/Pharmacoeconomic-evaluation–Gastric-cancer",
+   "status": "downloaded",
+   "comment": "The paper's URL (with an en dash in the repository name) and the screening note's single-hyphen URL both fail, but the double-hyphen form https://github.com/youcaicong/Pharmacoeconomic-evaluation--Gastric-cancer returns HTTP 301 to https://github.com/Youzip7/Pharmacoeconomic-evaluation--Gastric-canc",
+   "source_record": ""
+  }
+ ],
+ "paper_links": [
+  {
+   "covidence_id": "758",
+   "paper_no": "1",
+   "role": "primary",
+   "doi": "10.1177/17588359251378294",
+   "citation": "You 2025",
+   "evidence": "record+covidence_upload",
+   "status": "have_pdf",
+   "dir": "studies/0758_You_2025/papers/01_You_2025",
+   "file": "studies/0758_You_2025/papers/01_You_2025/main.pdf",
+   "comment": "",
+   "paper_type": "",
+   "pdf_version": "",
+   "paper_names_repo": "",
+   "repo_names_paper": "",
+   "source_record": ""
+  }
+ ]
+}
