@@ -1,7 +1,8 @@
 """Build the package for the interns who check the extracted values.
 
     internship/package/
-      Internship guide.docx   internship/GUIDE.md converted with pandoc (the one explanation)
+      Internship guide.docx   internship/GUIDE.md converted with pandoc (the one explanation),
+                              addressed by name if internship/addressees.txt exists
       verification.xlsx       one shared workbook for SharePoint: claim records, check values,
                               find missing papers, answer open questions
       records.zip             every record folder with papers, supplements and code (no .git)
@@ -9,7 +10,9 @@
       website_exports/        where interns put CSV exports of the site's Review page
 
 The package is not committed: the zip holds copyrighted papers and third-party
-code, and the workbook comes back filled in. internship/GUIDE.md is committed.
+code, and the workbook comes back filled in. internship/GUIDE.md is committed
+without names. internship/addressees.txt (one first name per line, git-ignored)
+holds who takes part in this phase; the Word guide greets them by name.
 
 Run:   uv run --no-project --with pyyaml --with openpyxl python -I scripts/17_build_internship_package.py [--no-zip]
 """
@@ -398,8 +401,16 @@ def build_guide():
         shutil.copy(src, os.path.join(OUT, "Internship guide.md"))
         print("pandoc not found: copied the guide as Markdown instead of converting it to Word")
         return
-    subprocess.run(pandoc + [src, "-f", "markdown", "-o", dst], check=True)
-    print("Internship guide.docx written")
+    text = open(src, encoding="utf-8").read()
+    names_file = os.path.join(ROOT, "internship", "addressees.txt")
+    names = [n.strip() for n in open(names_file, encoding="utf-8")] if os.path.exists(names_file) else []
+    names = sorted(n for n in names if n and not n.startswith("#"))
+    greeting = ("Dear " + (", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]) + ",") if names else ""
+    text, n = re.subn(r"<!-- greeting:.*?-->\n\n?", greeting + "\n\n" if greeting else "", text, count=1, flags=re.S)
+    if greeting and not n:
+        sys.exit("GUIDE.md has no greeting marker; the names were not inserted")
+    subprocess.run(pandoc + ["-f", "markdown", "-o", dst], input=text.encode("utf-8"), check=True)
+    print("Internship guide.docx written" + (f", addressed to {len(names)} people" if names else ", without names (no internship/addressees.txt)"))
 
 
 def main():

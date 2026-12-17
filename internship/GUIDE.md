@@ -3,37 +3,35 @@
 Open-source R models for health economic evaluation: a systematic review.
 Department of Health Management and Health Economics, University of Oslo.
 
-This guide is the only document you need to read before you start. It explains
-what the project is, what has been done so far, what was merged and excluded,
-and the three tasks we ask you to do. Questions go to Ben Geisler,
-<b.p.geisler@medisin.uio.no>.
+<!-- greeting: scripts/17_build_internship_package.py puts the addressees' names here, from internship/addressees.txt (not committed) -->
 
-## 1. The project in one paragraph
+You know the project from your work on Phase 1 or Phase 2, so this guide skips
+the background. It covers what is new since then: how the values were
+extracted, where everything now lives, what was merged and excluded, and the
+three tasks of this phase. It is the only document you need to read before you
+start. Questions go to Ben Geisler, <b.p.geisler@medisin.uio.no>.
 
-We are reviewing decision-analytic models for health economic evaluation that
-are written in R and whose code is openly available. For every model we collect
-the peer-reviewed paper or papers and the code, and we describe both with a
-fixed list of 65 items: who wrote it, what disease and intervention it covers,
-what kind of model it is, which analyses were done, how the code is organised,
-whether it is licensed, tested and documented, and so on. The result will be a
-peer-reviewed article and a public catalogue on a website.
-
-A record is included if it meets one rule: **a decision-analytic model for
-health economic evaluation, written in R, with code that is openly available,
-and at least one peer-reviewed paper that used that code.**
-
-## 2. What has been done, and what you are here for
+## 1. What has happened since you last worked on the project
 
 | Step | State |
 |----------|----------|
-| Searching and screening (in Covidence) | Done: 88 records included |
-| Collecting papers and code for every record | Done for 72 of 77 records; 13 papers still missing |
-| Extracting the 65 items | Done by AI models and scripts |
+| Phase 1: searching and screening in Covidence | 88 records included so far; being completed alongside Phase 2 |
+| Collecting the papers and the code for every record | Done for 72 of 77 records; 13 papers still missing |
+| Phase 2: extracting the 65 items | Done by AI models and scripts |
 | **Checking the extracted values** | **Not started. This is your main task.** |
 | Running the code and reproducing results | Not started, not part of your task |
 
-The extraction was done by two different AI models that worked independently
-and could not see each other's answers. Each answer had to come with a
+The 88 records became 77 because eleven were merged into another record
+(section 4).
+
+For the extraction, the 65 items of the extraction sheet were turned into 83
+fields, each with an exact definition and a list of allowed answers. That list
+is the codebook. Fields that need no judgement, such as dates, packages, the
+licence and the lines of code, were computed by scripts. The other fields were
+extracted by AI models, as follows.
+
+Two different AI models worked independently and could not see each other's
+answers. Each answer had to come with a
 word-for-word quote from the paper or the code and the place where the quote
 stands. A script checked that every quote really occurs in the source. Where
 the two models agreed, the value was accepted. Where they disagreed, a third AI
@@ -54,7 +52,7 @@ the same mistake. Until a person has looked at a value, it is a careful first
 reading and nothing more. Your check is what turns it into a result we can
 publish.
 
-## 3. The repository and the website
+## 2. The repository and the website
 
 Everything except the copyrighted files is in a public GitHub repository:
 
@@ -80,7 +78,7 @@ The paper PDFs and the copies of the code are **not** in the public repository,
 because the papers are copyrighted and much of the code has no licence. You get
 them in the zip file described next.
 
-## 4. What is in your package
+## 3. What is in your package
 
 The package is in the project's SharePoint folder.
 
@@ -112,7 +110,7 @@ Each record folder looks like this:
 The file `index.csv` at the top of the zip lists every record with its papers,
 its code folder and the exact version (commit) of the code.
 
-## 5. What was merged, what was excluded, and why
+## 4. What was merged, what was excluded, and why
 
 ### Merged: 88 records became 77
 
@@ -155,7 +153,9 @@ about the code describe the package, not the study's own model.
 ### Excluded: at screening only
 
 Records that did not meet the inclusion rule were excluded during screening in
-Covidence. Those decisions and their reasons are stored in Covidence, not in
+Covidence. As a reminder, the rule is: a decision-analytic model for health
+economic evaluation, written in R, with code that is openly available, and at
+least one peer-reviewed paper that used that code. Those decisions and their reasons are stored in Covidence, not in
 the repository; the repository starts from the 88 included records.
 
 **Since then, nothing has been excluded.** While collecting the papers and the
@@ -190,7 +190,7 @@ whether they stay.
   it in the comment column of the record.
 - Nobody has run any of the code. That is a separate step later.
 
-## 6. Task 1: check the extracted values
+## 5. Task 1: check the extracted values
 
 ### What checking means
 
@@ -259,7 +259,7 @@ record at a time.
 
 ### Route A: in the Excel file
 
-Go to the sheet "Values", show only your record (see section 9 on how to filter
+Go to the sheet "Values", show only your record (see section 8 on how to filter
 without disturbing the others), and fill the four blue columns: YOUR DECISION,
 Corrected value, Your comment, Checked by. In the sheet "Records" set
 "Done via" to `Excel`. The column "Decided so far" there counts your rows.
@@ -282,7 +282,7 @@ data or change computer. That is why you export every time.
 Both routes ask the same question and record the same answer. Use whichever you
 prefer, but only one route per record.
 
-## 7. Task 2: find the missing papers
+## 6. Task 2: find the missing papers
 
 The sheet "Papers to find" lists 13 papers. For some we have nothing, for some
 only a preprint where the published version is needed, and for some the
@@ -312,7 +312,7 @@ has it, and we will decide what is needed.
 When a paper arrives, it is filed and extracted, and its values are added to
 the check list later.
 
-## 8. Task 3: answer the open questions
+## 7. Task 3: answer the open questions
 
 The sheet "Open questions" lists 24 questions about individual records that the
 pipeline could not settle. They are of six kinds:
@@ -338,7 +338,7 @@ on the strength of your own proposal, and do not discuss a record's inclusion
 only by chat: the sheet is the record of why a decision was taken, and we need
 it for the article.
 
-## 9. Working together in one Excel file
+## 8. Working together in one Excel file
 
 `verification.xlsx` lives in SharePoint so that all of you can work in it at
 the same time. A few habits keep that safe.
@@ -363,10 +363,10 @@ The sheets:
 | Values | One row per value to check (task 1) |
 | Papers to find | Task 2 |
 | Open questions | Task 3 |
-| Merged and excluded | The lists from section 5, for reference |
+| Merged and excluded | The lists from section 4, for reference |
 | Codebook | The definition of every item |
 
-## 10. Rules
+## 9. Rules
 
 - **The PDFs and the zip stay inside the project.** The papers are copyrighted.
   Do not share them, and do not upload them to other services.
@@ -378,16 +378,15 @@ The sheets:
 - **Ask early.** If a definition does not fit a case, it is probably a problem
   with the definition and will affect other records too.
 
-## 11. Words used in the files
+## 10. Words used in the files
 
 | Word | Meaning |
 |----|----------------|
-| Record | One included entry of the review, identified by its Covidence number |
 | Paper values, code values | Items answered from the paper, and items answered from the code |
 | Primary code | The one code folder of a record that was analysed |
 | Framework | A general-purpose package, as opposed to a model of one decision problem |
 | Agreed | Both AI extractors gave the same value |
 | Adjudicated | They disagreed and a third AI session decided |
 | Unresolved | The adjudicator could not decide; a person must |
-| Codebook | The definitions and allowed answers for all items |
+| Codebook | The 65 items of the extraction sheet as 83 fields, each with a definition and its allowed answers |
 | Commit | The exact version of a code repository, identified by a long code |

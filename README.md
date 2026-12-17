@@ -160,8 +160,8 @@ value, quote, location, status and what each extractor said),
 Every extracted value is checked by a person against its source, and the
 decision is right, wrong (with a corrected value and where it was found) or
 unsure. [internship/GUIDE.md](internship/GUIDE.md) is the full explanation
-given to the checkers: the project, what was merged and excluded, and their
-three tasks (check the values, find the missing papers, answer the open
+given to the checkers: how the values were extracted, what was merged and
+excluded, and their three tasks (check the values, find the missing papers, answer the open
 questions in `data/manifest/queries.csv`). Reviewers propose; corrections and
 inclusion decisions are taken by the review lead.
 

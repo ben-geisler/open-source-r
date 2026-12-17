@@ -49,3 +49,5 @@ extraction/review/
 
 # The internship package is built by scripts/17: the zip holds copyrighted papers and third-party code, the workbook comes back filled in
 internship/package/
+# Who takes part in the current phase is not published; the Word guide is addressed from this file
+internship/addressees.txt

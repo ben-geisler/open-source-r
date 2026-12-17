@@ -167,8 +167,12 @@ the owner's decisions. Only committed, non-copyrighted data may reach the site.
 ## Human check of the values
 
 `internship/GUIDE.md` is the one explanation for the people who check the
-values: the project, the merges and exclusions, and the three tasks (check
-values, find missing papers, answer the open questions). Keep it in step with
+values: what happened since Phase 1 and 2, the merges and exclusions, and the
+three tasks (check values, find missing papers, answer the open questions).
+Its readers worked on Phase 1 or 2, so it does not explain the project. The
+committed file names nobody; the Word version greets the people listed in
+`internship/addressees.txt` (git-ignored, because who takes part in a phase
+is not published). Keep it in step with
 `docs/merges.md`, `queries.csv` and `status.md`; it carries their numbers.
 `scripts/17_build_internship_package.py` builds `internship/package/`: the
 guide as Word, `verification.xlsx` (one shared workbook for SharePoint with a
