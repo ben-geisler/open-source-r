@@ -156,7 +156,10 @@ in `site/`. Deployment: `.github/workflows/pages.yml` publishes on every push
 to `main` that touches the site or its data, to
 https://ben-geisler.github.io/open-source-r/ (repository
 `ben-geisler/open-source-r`, public since 17 December 2026; the owner approved
-the UiO logo and the contact address). A push is therefore a publication:
+the UiO logo and the contact address). The owner's GitHub account has a custom
+domain, so that address redirects to https://ben-geisler.com/open-source-r/,
+which is where the site is actually served; documents link to the github.io
+address because it keeps working if the domain setting changes. A push is therefore a publication:
 check for names, e-mail addresses and copyrighted files first. The licence is
 still undecided and `indexable` in `site.config.mjs` is still false; both are
 the owner's decisions. Only committed, non-copyrighted data may reach the site.
