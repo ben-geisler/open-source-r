@@ -122,6 +122,10 @@ number and the proxy sign-in) and which are general. The browser steps are in
 
 ## Extraction
 
+- The tag `extraction-run-2026-12-17` (commit 78b2faa) is the record of the
+  extraction the manuscript reports. Since then `scripts/` receives bug fixes
+  only, each recorded in `docs/extraction_run.md`; new generic tooling goes
+  into extractSR (the sibling repository), not here.
 - `docs/extraction.md` describes the tool and how to run it;
   `docs/extraction_run.md` records the run of 17 December 2026 (models
   `claude-haiku-5-5` and `claude-sonnet-5-5`, adjudicator `claude-sonnet-5-5`).

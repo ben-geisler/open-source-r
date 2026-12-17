@@ -128,3 +128,12 @@ Of the adjudicated fields, the adjudicator chose one extractor's answer in 351
 98, and rejected both in 9. Most often disputed: declared_origin (98),
 parameters (25), disciplines (25), survival_inputs (25), runtime (25),
 calibration (23), scenario_analysis (20), model_type (18).
+
+## Record of this run
+
+The state of the repository after the re-extraction (commit 78b2faa) is
+tagged `extraction-run-2026-12-17`: the scripts, codebook v0.2, task files and
+`values.csv` the manuscript reports. After the tag, `scripts/` receives bug
+fixes only; any fix is listed here with its commit and the files it changes.
+
+Fixes after the tag: none.
