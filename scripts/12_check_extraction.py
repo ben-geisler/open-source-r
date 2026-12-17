@@ -50,6 +50,9 @@ class Sources:
         key = ("p", pu["text"])
         if key not in self.cache:
             texts = {pu["text"]: squash(read_text(os.path.join(ROOT, pu["text"])))}
+            raw = pu["text"][:-4] + ".raw.txt"      # same paper in reading order, for quotes that span lines of a two-column page
+            if os.path.exists(os.path.join(ROOT, raw)):
+                texts[raw] = squash(read_text(os.path.join(ROOT, raw)))
             for s in pu.get("supplement_texts", []):
                 texts[s] = squash(read_text(os.path.join(ROOT, s)))
             self.cache[key] = texts

@@ -7,5 +7,5 @@ export const site = {
   contact: 'Corrections are welcome through the project repository once it is public.',
   repoUrl: '',
   indexable: false, // set to true when the catalogue is ready to be found by search engines
-  status: 'Work in progress. Values marked as not yet reviewed have not been checked by a person.',
+  status: 'Work in progress: values were extracted by AI models and scripts and have not yet been checked by a person.',
 };

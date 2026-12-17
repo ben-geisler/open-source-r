@@ -65,6 +65,11 @@ def main():
         for pdf in glob.glob(os.path.join(base, "papers", "*", "main.pdf")):
             rel = os.path.relpath(pdf, base)
             n += convert(pdf, os.path.join(OUT, folder, rel[:-4] + ".txt"))
+            # reading-order text (columns not interleaved): used only to verify quotes that span lines
+            raw = os.path.join(OUT, folder, rel[:-4] + ".raw.txt")
+            if not os.path.exists(raw) or os.path.getmtime(raw) < os.path.getmtime(pdf):
+                p = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, timeout=300)
+                open(raw, "w", encoding="utf-8").write(p.stdout.decode("utf-8", "replace"))
         for f in glob.glob(os.path.join(base, "papers", "*", "supplement", "*")):
             if f.lower().endswith((".pdf", ".docx")):
                 n += convert(f, os.path.join(OUT, folder, os.path.relpath(f, base) + ".txt"))

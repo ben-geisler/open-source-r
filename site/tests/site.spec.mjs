@@ -25,16 +25,41 @@ test('catalogue shows an empty state and recovers', async ({ page }) => {
   await expect(page.locator('#empty')).toBeHidden();
 });
 
-test('catalogue sorts by lines of R in both directions', async ({ page }) => {
+test('catalogue sorts by lines of R', async ({ page, isMobile }) => {
   await page.goto('/');
+  const loc = async () => Number(await page.locator('#cat tbody tr').first().getAttribute('data-loc'));
+  if (isMobile) {                       // on a phone the column headers are replaced by a select
+    await page.getByLabel('Sort by').selectOption('loc:descending');
+    const top = await loc();
+    await page.getByLabel('Sort by').selectOption('label:ascending');
+    expect(top).toBeGreaterThan(await loc());
+    return;
+  }
   const th = page.locator('th', { has: page.getByRole('button', { name: 'Lines of R' }) });
   await page.getByRole('button', { name: 'Lines of R' }).click();
   await expect(th).toHaveAttribute('aria-sort', 'ascending');
-  const first = Number(await page.locator('#cat tbody tr').first().getAttribute('data-loc'));
+  const first = await loc();
   await page.getByRole('button', { name: 'Lines of R' }).click();
   await expect(th).toHaveAttribute('aria-sort', 'descending');
-  const top = Number(await page.locator('#cat tbody tr').first().getAttribute('data-loc'));
-  expect(top).toBeGreaterThanOrEqual(first);
+  expect(await loc()).toBeGreaterThanOrEqual(first);
+});
+
+test('a catalogue cell opens the evidence for that value', async ({ page }) => {
+  const m = models.find((x) => x.license && x.has_code);
+  await page.goto('/');
+  await page.locator(`a.cell[href$="/models/${m.id}/#v-license-repo"]`).click();
+  await expect(page.locator('#v-license-repo')).toHaveAttribute('data-open', '');
+  await expect(page.locator('#v-license-repo .evidence')).toBeVisible();
+});
+
+test('column headers stay in view while scrolling the catalogue', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'no column headers on a phone');
+  await page.goto('/');
+  await page.mouse.wheel(0, 2500);
+  await page.waitForTimeout(200);
+  const box = await page.locator('#cat thead th').first().boundingBox();
+  expect(box.y).toBeGreaterThanOrEqual(0);
+  expect(box.y).toBeLessThan(60);
 });
 
 test('framework packages can be left out', async ({ page }) => {
@@ -82,6 +107,9 @@ test('review mode records a decision and keeps it after reload', async ({ page }
   await page.goto(`/review/?record=${withValues.id}`);
   const row = page.locator('.rv').first();
   await expect(row).toBeVisible();
+  await row.getByRole('button', { name: 'Wrong' }).click();          // refused: no initials yet
+  await expect(page.locator('#progress')).toContainText('Enter your initials first');
+  await page.getByLabel('Your initials').fill('TT');
   await row.getByRole('button', { name: 'Wrong' }).click();
   await row.getByPlaceholder('Corrected value').fill('test value');
   await expect(page.locator('#progress')).toContainText(': 1 of');

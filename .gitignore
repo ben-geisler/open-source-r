@@ -43,3 +43,6 @@ extraction/pilot/_groups.json
 extraction/raw/
 extraction/pilot/raw/
 extraction/adjudication/
+
+# Review workbooks are generated (scripts/16) and come back filled in by reviewers
+extraction/review/

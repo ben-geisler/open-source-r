@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import models from '../data/models.json';
 import corpus from '../data/corpus.json';
 import { site } from '../site.config.mjs';
-import { word, parts, num } from '../lib/format.mjs';
+import { word, short, parts, num } from '../lib/format.mjs';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const uniq = (key) => [...new Set(models.flatMap((m) => parts(m[key])))].filter((v) => !['not_reported', 'not_applicable', 'unclear'].includes(v)).sort((a, b) => word(a).localeCompare(word(b)));
@@ -16,12 +16,15 @@ const hasValues = models.some((m) => m.has_values);
 <Base title={site.name} current="catalogue">
   <div class="band">
     <div class="uio-app-wrapper">
-      <h1 class="wide">{corpus.n_records} open-source R models for health economic evaluation, with the evidence behind every value</h1>
+      <h1 class="wide">{corpus.n_models} models, {corpus.n_frameworks} framework packages, every value sourced</h1>
       <form class="filters" role="search" aria-label="Filter the catalogue" onsubmit="return false">
         <div>
           <label for="q">Search title, author, repository or package</label>
           <input class="field" id="q" type="search" placeholder="e.g. microsimulation, Tanzania, heemod" autocomplete="off" />
         </div>
+        <details class="filters__more" id="more" open>
+          <summary>More filters</summary>
+          <div class="filters__grid">
         <div>
           <label for="f-type">Model type</label>
           <select class="field" id="f-type"><option value="">All types</option>{types.map((t) => <option value={t}>{word(t)}</option>)}</select>
@@ -38,6 +41,9 @@ const hasValues = models.some((m) => m.has_values);
           <label for="f-lic">Licence</label>
           <select class="field" id="f-lic"><option value="">Any licence</option>{licences.map((t) => <option value={t}>{t === 'none' ? 'No licence' : word(t)}</option>)}</select>
         </div>
+          </div>
+        </details>
+        <script is:inline>if (window.matchMedia('(max-width: 768px)').matches && !location.search) document.getElementById('more').removeAttribute('open');</script>
       </form>
     </div>
   </div>
@@ -50,7 +56,12 @@ const hasValues = models.some((m) => m.has_values);
         <button type="button" class="linkbutton" id="reset" hidden style="margin-left:25px">Clear filters</button>
       </p>
     </div>
-    {!hasValues && <p class="small muted">Model type, disease area and setting are being extracted and will appear here once two independent extractions have been compared.</p>}
+    <p class="small" style="margin:0 0 15px;max-width:1000px">Values were extracted by two AI models and by scripts. <strong>No value has been checked by a person yet.</strong> Select a value to see the sentence or line of code it comes from.{!hasValues && ' Model type, disease area and setting are still being extracted.'}</p>
+    <p class="sortby"><label for="sortby">Sort by</label>
+      <select class="field" id="sortby">
+        <option value="year:descending">Newest first</option><option value="label:ascending">Model name</option>
+        <option value="loc:descending">Most lines of R</option><option value="updated:descending">Most recent commit</option>
+      </select></p>
 
     <div class="table-wrap" tabindex="0" role="region" aria-label="Catalogue of models">
       <table class="cat" id="cat">
@@ -70,7 +81,7 @@ const hasValues = models.some((m) => m.has_values);
         <tbody>
           {[...models].sort((a, b) => Number(b.year) - Number(a.year) || a.label.localeCompare(b.label)).map((m) => (
             <tr
-              data-label={m.label.toLowerCase()} data-year={m.year || 0} data-type={word(parts(m.model_type)[0] || '').toLowerCase()}
+              data-label={m.label.toLowerCase()} data-year={m.year || 0} data-type={short(parts(m.model_type)[0] || '').toLowerCase()}
               data-disease={word(m.disease).toLowerCase()} data-setting={(m.setting || '').toLowerCase()} data-host={m.host}
               data-license={m.license} data-loc={m.loc || 0} data-updated={m.last_commit}
               data-types={parts(m.model_type).join('|')} data-diseases={parts(m.disease).join('|')} data-pkgs={m.he_packages.join('|')} data-cls={m.cls}
@@ -81,21 +92,21 @@ const hasValues = models.some((m) => m.has_values);
                 {m.cls === 'framework' && <span class="tag tag--framework">Framework package</span>}
                 <span class="t">{m.title}</span>
               </td>
-              <td class="num">{m.year}</td>
-              <td>{m.model_type ? parts(m.model_type).map(word).join(', ') : <span class="pending" title="Not yet extracted">–</span>}</td>
-              <td>{m.disease ? word(m.disease) : <span class="pending" title="Not yet extracted">–</span>}</td>
-              <td>{m.setting && !['not_applicable', 'not_reported'].includes(m.setting) ? m.setting : <span class="pending">–</span>}</td>
-              <td>{m.code_url ? <a href={m.code_url} rel="noopener">{word(m.host)}</a> : (m.host ? word(m.host) : <span class="pending">None found</span>)}</td>
-              <td>{m.license ? (m.license === 'none' ? 'No licence' : word(m.license)) : <span class="pending">–</span>}</td>
-              <td class="num">{num(m.loc) || <span class="pending">–</span>}</td>
-              <td class="num">{m.last_commit || <span class="pending">–</span>}</td>
+              <td class="num" data-l="Year">{m.year}</td>
+              <td data-l="Type">{m.model_type ? <a class="cell" href={`${base}/models/${m.id}/#v-model_type-${m.has_code ? 'repo' : 'paper'}`}>{parts(m.model_type).map(short).join(', ')}</a> : <span class="pending" title="Not extracted">–</span>}</td>
+              <td data-l="Disease area">{m.disease ? <a class="cell" href={`${base}/models/${m.id}/#v-disease_area-paper`}>{word(m.disease)}</a> : <span class="pending" title="Not extracted">–</span>}</td>
+              <td data-l="Setting">{m.setting && !['not_applicable', 'not_reported'].includes(m.setting) ? <a class="cell" href={`${base}/models/${m.id}/#v-setting_country-paper`}>{m.setting}</a> : <span class="pending">–</span>}</td>
+              <td data-l="Code">{m.code_url ? <a href={m.code_url} rel="noopener">{word(m.host)}</a> : (m.host ? word(m.host) : <span class="pending">None found</span>)}</td>
+              <td data-l="Licence">{m.license ? <a class="cell" href={`${base}/models/${m.id}/#v-license-repo`}>{m.license === 'none' ? 'No licence' : word(m.license)}</a> : <span class="pending">–</span>}</td>
+              <td class="num" data-l="Lines of R">{m.loc !== '' ? <a class="cell" href={`${base}/models/${m.id}/#v-size-repo`}>{num(m.loc)}</a> : <span class="pending">–</span>}</td>
+              <td class="num" data-l="Last commit">{m.last_commit || <span class="pending">–</span>}</td>
             </tr>
           ))}
         </tbody>
       </table>
       <p class="empty" id="empty" hidden>No record matches these filters. <button type="button" class="linkbutton" id="reset2">Clear filters</button></p>
     </div>
-    <p class="small muted" style="margin-top:15px">{site.status} Year is the year of first publication of the record's first paper. Lines of R count code lines in R, R Markdown and Quarto files at the analysed commit.</p>
+    <p class="small muted" style="margin-top:15px">Year is the year of the record's first paper. Lines of R count code lines in R, R Markdown and Quarto files at the analysed commit.</p>
   </div>
 
   <script>
@@ -137,19 +148,19 @@ const hasValues = models.some((m) => m.has_values);
     $('reset').addEventListener('click', reset);
     $('reset2').addEventListener('click', reset);
 
-    document.querySelectorAll<HTMLButtonElement>('.sort').forEach((btn) => btn.addEventListener('click', () => {
-      const th = btn.closest('th')!;
-      const dir = th.getAttribute('aria-sort') === 'ascending' ? 'descending' : 'ascending';
-      document.querySelectorAll('#cat thead th').forEach((x) => x.setAttribute('aria-sort', 'none'));
-      th.setAttribute('aria-sort', dir);
-      const key = btn.dataset.key!, numeric = btn.dataset.type === 'num', sign = dir === 'ascending' ? 1 : -1;
-      const sorted = [...rows].sort((a, b) => {
+    function sortBy(key: string, dir: string) {
+      const numeric = key === 'year' || key === 'loc', sign = dir === 'ascending' ? 1 : -1;
+      document.querySelectorAll('#cat thead th').forEach((x) => x.setAttribute('aria-sort', x.querySelector(`.sort[data-key="${key}"]`) ? dir : 'none'));
+      tbody.append(...[...rows].sort((a, b) => {
         const x = a.dataset[key] || '', y = b.dataset[key] || '';
         if (!x && y) return 1; if (x && !y) return -1;   // empty values last in both directions
         return sign * (numeric ? Number(x) - Number(y) : x.localeCompare(y)) || a.dataset.label!.localeCompare(b.dataset.label!);
-      });
-      tbody.append(...sorted);
+      }));
+    }
+    document.querySelectorAll<HTMLButtonElement>('.sort').forEach((btn) => btn.addEventListener('click', () => {
+      sortBy(btn.dataset.key!, btn.closest('th')!.getAttribute('aria-sort') === 'ascending' ? 'descending' : 'ascending');
     }));
+    $('sortby').addEventListener('change', () => { const [k, d] = $('sortby').value.split(':'); sortBy(k, d); });
 
     const p = new URLSearchParams(location.search);
     if (p.has('q')) ctl.q.value = p.get('q')!;

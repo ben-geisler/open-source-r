@@ -48,6 +48,20 @@ def main():
     for r in rows:
         if r["complete"] == "no":
             lines.append(f"| {r['covidence_id']} | {r['folder']} | {r['papers_with_pdf']} / {r['papers_listed']} | {r['code'] or 'none'} |")
+    # papers still to obtain by hand, with the exact file name to use
+    pl = list(csv.DictReader(open(os.path.join(MAN, "paper_links.csv"), encoding="utf-8", newline="")))
+    todo = [l for l in pl if not l["file"] or l["pdf_version"] == "submittedVersion"]
+    lines += ["", "## Papers to obtain by hand", "",
+              "Save each PDF under the file name shown into `data/cache/browser_downloads/`, then run",
+              "`python -I scripts/08_place_browser_pdfs.py` and `python -I scripts/06_verify_acquired.py`.",
+              "The script checks the title on the first pages before filing a PDF. Rows without a DOI are",
+              "citations from screening notes that could not be identified; they need a person to find the paper first.", "",
+              "| Covidence # | Paper | Have now | Save as |", "|---|---|---|---|"]
+    for l in sorted(todo, key=lambda l: (int(l["covidence_id"]), int(l["paper_no"]))):
+        have = "preprint only" if l["file"] else ("nothing" if l["doi"] else "not identified")
+        name = "`osr__" + l["doi"].replace("/", "_") + ".pdf`" if l["doi"] else "(find the DOI first, then add it to paper_links.csv)"
+        cit = l["citation"].replace("|", "/")[:110]
+        lines.append(f"| {l['covidence_id']} | {cit} | {have} | {name} |")
     open(os.path.join(MAN, "status.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("\n".join(lines[:8]))
 

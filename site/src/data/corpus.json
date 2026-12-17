@@ -72,8 +72,12 @@
 "reason": "Bogdasayen/prostata-exploration is derived from mclements/prostata (record 2395); its one paper names only the upstream repository"
 }
 ],
-"value_status": {},
-"n_values": 0,
+"value_status": {
+"agreed": 4133,
+"adjudicated": 455,
+"unresolved": 10
+},
+"n_values": 4598,
 "similarity": [
 {
 "a": "159",

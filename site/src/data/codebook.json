@@ -33,7 +33,7 @@
 "lower_middle",
 "low"
 ],
-"rule": "Looked up from corr_country in the World Bank classification for the publication year."
+"rule": "Looked up from corr_country in the World Bank's current classification (fetched December 2026), not that of the publication year."
 },
 {
 "key": "sector",

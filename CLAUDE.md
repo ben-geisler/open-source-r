@@ -34,6 +34,9 @@ studies/<id>_<label>/  one folder per Covidence record
   papers/NN_Surname_Year/main.pdf, paper.json, supplement/
   repo/<owner>__<name>/       git clone (blob-less, full history)
   repo/zenodo_<id>/ cran_<pkg>_<ver>/ supplement_code/    code that is not on GitHub
+extraction/          codebook, instructions, tasks, values.csv, scripted/, pilot/, review/
+site/                Astro site; site/src/data is generated
+docs/                merges.md, pilot.md
 scripts/             numbered pipeline steps, run from the repo root
 ```
 
@@ -104,10 +107,45 @@ Europe PMC answer scripts with a bot check, so they are not a route.
 
 Eligibility is never decided by the pipeline. Doubts go to `queries.csv`.
 
-## Website (planned)
+## Extraction
 
-Static site built from `data/manifest/` and the extraction tables, deployed to
-GitHub Pages by a GitHub Actions workflow. Design: UiO design system; motion
-via the Emil Kowalski animation skills; design review with the impeccable
-skill; tests with Playwright. Only committed, non-copyrighted data may reach
-the site.
+- `extraction/codebook.yaml` is the contract. Change a rule there first, bump
+  the version, and say in the commit which fields are affected; values
+  extracted under an older rule must be re-extracted or flagged.
+- Extractors and adjudicators are subagents that read
+  `extraction/EXTRACTOR_INSTRUCTIONS.md` / `ADJUDICATOR_INSTRUCTIONS.md` and a
+  task file. One Haiku and one Sonnet extractor per task (see `docs/pilot.md`
+  for why), never two runs of the same model. Extractors must not see each
+  other's output; adjudicators must not see which model gave which answer
+  (the key is in `data/cache/adjudication_keys/`).
+- Never accept agent output without `12_check_extraction.py`. A quote that is
+  not in the source invalidates the value.
+- Raw extractor and adjudicator output (`extraction/raw/`,
+  `extraction/adjudication/`) is not committed: quotes there contain author
+  e-mail addresses. `15_merge_values.py` masks them in `values.csv`.
+- Framework records: paper fields describe the applied paper, code fields the
+  package. Do not present them as model-level results.
+- Charts: UiO green and light red cannot be told apart by red-green
+  colour-blind readers (checked with the dataviz validator). Use blue and
+  orange only, and encode anything else by shape, position or label.
+
+## Local environment
+
+- The owner runs other local projects. Before starting a server, check the
+  port is free; never stop a process you did not start, and identify your own
+  by process id, not by command line. (On 17 December 2026 a preview server
+  of the validateHE project on port 4329 was stopped by mistake this way and
+  had to be restarted.)
+- Astro allows one preview server per project; reuse the one on port 4321.
+
+## Website
+
+`site/` is an Astro static site built from `site/src/data/*.json`, which
+`scripts/30_build_site_data.py` writes from the manifests, the codebook, the
+extraction values and the scripted metrics. It follows the UiO design system
+in `site/design-system/uio` (application frame, palette, square corners) and
+the direction recorded in `.impeccable/surfaces/`. Motion is limited to the
+evidence unfold and UiO's own short transitions. Tests: `npx playwright test`
+in `site/`. Deployment: `.github/workflows/pages.yml`; publishing is the
+owner's decision, as are the licence and the use of UiO's logo on a public
+address. Only committed, non-copyrighted data may reach the site.

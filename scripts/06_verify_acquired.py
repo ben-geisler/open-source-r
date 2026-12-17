@@ -199,8 +199,8 @@ def main():
                     if l["status"] in ("todo", "", "have_pdf"):
                         l["status"] = "no_oa_pdf"
                 pj = os.path.join(d, "paper.json")
-                if os.path.exists(pj) and not l.get("pdf_version"):
-                    l["pdf_version"] = json.load(open(pj, encoding="utf-8")).get("pdf_version") or ""
+                if os.path.exists(pj):   # paper.json is updated when a better copy is filed
+                    l["pdf_version"] = json.load(open(pj, encoding="utf-8")).get("pdf_version") or l.get("pdf_version", "")
             elif l["status"] in ("todo", ""):
                 l["status"] = "no_oa_pdf" if l["doi"] else "unresolved"
             m = re.match(r"(\d+)_", os.path.basename(l.get("dir") or ""))

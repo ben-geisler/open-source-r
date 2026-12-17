@@ -29,7 +29,7 @@ export function word(v) {
   if (s in WORDS) return WORDS[s];
   const m = s.match(/^([IVX]+)_[a-z_]+$/);
   if (m && ICD[m[1]]) return ICD[m[1]];
-  if (/^[a-z]+(_[a-z0-9]+)+$/.test(s)) { const t = s.replace(/_/g, ' '); return t[0].toUpperCase() + t.slice(1); }
+  if (/^[a-z]+(_[a-z0-9]+)*$/.test(s)) { const t = s.replace(/_/g, ' '); return t[0].toUpperCase() + t.slice(1); }
   return s;
 }
 export function show(v) {
@@ -40,9 +40,12 @@ export function show(v) {
 }
 export function parts(s) { return String(s || '').split(';').map((x) => x.trim()).filter(Boolean); }
 export const STATUS = {
-  agreed: ['agreed', 'Two extractors agreed'], adjudicated: ['adjudicated', 'Adjudicated'], unresolved: ['unresolved', 'Unresolved'],
-  computed: ['computed', 'Computed by script'], reviewed: ['reviewed', 'Checked by a person'], single: ['adjudicated', 'One extractor only'],
+  agreed: ['agreed', 'Two AI extractors agreed'], adjudicated: ['adjudicated', 'Decided by AI adjudicator'], unresolved: ['unresolved', 'Unresolved, needs a person'],
+  computed: ['computed', 'Computed by script'], reviewed: ['reviewed', 'Checked by a person'], single: ['adjudicated', 'One AI extractor only'],
 };
 export function num(n) { return n === '' || n === undefined || n === null ? '' : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
 let counter = 0;
 export function nextId(prefix = 'v') { counter += 1; return `${prefix}-${counter}`; }
+// Short, familiar names for the catalogue table (full names are used everywhere else).
+const SHORT = { cohort_stm: 'Cohort Markov', individual_stm: 'Microsimulation', psm: 'Partitioned survival', des: 'Discrete-event', decision_tree: 'Decision tree' };
+export function short(v) { return SHORT[v] || word(v); }

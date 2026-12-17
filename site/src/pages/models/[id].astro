@@ -106,7 +106,7 @@ const paperKeys = codebook.fields.filter((f) => f.unit.includes('paper') && f.ro
           <section aria-labelledby={`h-${slug(e.name)}`}>
             <h2 id={`h-${slug(e.name)}`}>{e.name.replace(/^(Table|Figure) (S?\d+): /, '')}</h2>
             <div class="values">
-              {e.rows.map((r) => <Value label={r.label} field={r.f} v={r.v} cross={r.cross} link={r.v ? srcLink(r.unit, r.v.location) : null} />)}
+              {e.rows.map((r) => <Value label={r.label} field={r.f} v={r.v} cross={r.cross} link={r.v ? srcLink(r.unit, r.v.location) : null} anchor={`v-${r.f.key}-${r.unit}`} />)}
             </div>
           </section>
         ))}
@@ -157,5 +157,9 @@ const paperKeys = codebook.fields.filter((f) => f.unit.includes('paper') && f.ro
       const open = row.toggleAttribute('data-open');
       b.setAttribute('aria-expanded', String(open));
     }));
+    // A link from the catalogue names the value to show: open it and bring it into view.
+    const target = location.hash.startsWith('#v-') ? document.getElementById(location.hash.slice(1)) : null;
+    const head = target?.querySelector<HTMLButtonElement>('.vrow__head:not([disabled])');
+    if (target && head) { target.setAttribute('data-open', ''); head.setAttribute('aria-expanded', 'true'); target.scrollIntoView({ block: 'center' }); head.focus({ preventScroll: true }); }
   </script>
 </Base>

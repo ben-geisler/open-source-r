@@ -83,12 +83,18 @@ def main():
     json.dump({"version": cb["version"], "conventions": " ".join(cb.get("conventions", "").split()), "fields": fields},
               open(os.path.join(OUT, "codebook.json"), "w", encoding="utf-8"), indent=0, ensure_ascii=False)
 
+    income = rows(os.path.join(EXT, "scripted", "income_groups.csv"))
     vby = defaultdict(lambda: defaultdict(dict))        # cid -> (unit, unit_id) -> key -> value record
     for v in values:
         vby[v["covidence_id"]][(v["unit"], v["unit_id"])][v["key"]] = {
             "value": val(v["value"]), "quote": v.get("quote", ""), "location": v.get("location", ""),
             "note": v.get("note", ""), "status": v.get("status", "")}
 
+    for g in income:
+        if g["value"]:
+            vby[g["covidence_id"]][("paper", g["unit_id"])][g["key"]] = {
+                "value": g["value"], "quote": "", "location": "", "status": "computed",
+                "note": ("World Bank classification as of December 2026 for " + g["country"] + ". " + g["note"]).strip()}
     models, details = [], {}
     for r in sorted(recs, key=lambda r: int(r["covidence_id"])):
         cid = r["covidence_id"]

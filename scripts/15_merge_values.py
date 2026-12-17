@@ -102,6 +102,9 @@ def main():
                 only_one = not (isinstance(fs, dict) and "value" in fs and isinstance(fh, dict) and "value" in fh)
                 row.update(value=best["value"], quote=best.get("quote", ""), location=best.get("location", ""),
                            note=best.get("note", ""), status="single" if only_one else "unresolved", decided_by="none")
+        # the codebook writes "none" when nothing is declared; extractors sometimes wrote not_reported for the same thing
+        if key in ("declared_origin", "calibration") and str(row.get("value")).strip().lower() == "not_reported":
+            row["value"] = "none"
         out.append(row)
 
     cols = ["covidence_id", "task", "unit", "unit_id", "key", "value", "quote", "location", "note", "status", "decided_by", "h_value", "s_value"]

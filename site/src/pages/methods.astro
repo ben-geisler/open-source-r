@@ -13,7 +13,7 @@ for (const f of codebook.fields) {
   if (!g) { g = { name, fields: [] }; groups.push(g); }
   g.fields.push(f);
 }
-const ROUTE = { ai: 'Two AI extractors, then adjudication and human review', script: 'Computed by script', 'script+ai': 'Script and AI extractors, cross-checked', human: 'Done by a person' };
+const ROUTE = { ai: 'Two AI extractors, then AI adjudication; human review pending', script: 'Computed by script', 'script+ai': 'Script and AI extractors, cross-checked', human: 'Done by a person' };
 const vs = corpus.value_status || {};
 const nValues = corpus.n_values || 0;
 const pct = (n) => (nValues ? `${Math.round((100 * (n || 0)) / nValues)}%` : '');
@@ -55,9 +55,9 @@ const dual = corpus.pilot?.dual;
         <li><strong>Done by a person.</strong> Running the code and reproducing the published result are not automated and have not been done yet.</li>
       </ul>
       {nValues > 0 && (
-        <p>Of {nValues} extracted values, {pct(vs.agreed)} were agreed by both extractors, {pct(vs.adjudicated)} were decided by adjudication and {pct(vs.unresolved)} are unresolved and shown as such.</p>
+        <p>Of {nValues} extracted values, {pct(vs.agreed)} were agreed by both AI extractors, {pct(vs.adjudicated)} were decided by the AI adjudicator and {pct(vs.unresolved)} are unresolved and shown as such.</p>
       )}
-      <p>Human review is in progress. Until a value is marked as checked by a person, treat it as a careful first reading, not as a verified fact.</p>
+      <p>No value has been checked by a person yet. Until a value is marked as checked by a person, treat it as a careful first reading, not as a verified fact.</p>
 
       {pilot && (<>
         <h2 id="pilot">Why two different models</h2>
