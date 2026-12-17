@@ -7,14 +7,23 @@ and publish the resulting catalogue.
 
 HELED, University of Oslo. Work in progress; nothing here is final.
 
+- Catalogue website: <https://ben-geisler.github.io/open-source-r/>
+- Contact: Ben Geisler, <b.p.geisler@medisin.uio.no>, or open an issue.
+
+## People
+
+The review is led by Ben Geisler, working with Emily A. Burger. Two cohorts of
+MA interns have worked on it: Alice, Elena, Pietro and Virginia (cohort 1);
+Ayman, Filip, Lucy and Marina (cohort 2).
+
 ## Status
 
 | Phase | What | State |
 |---|---|---|
 | 1 | Identification and screening (Covidence review 757586) | 88 records included, 77 after merging duplicates; being completed alongside Phase 2 |
 | 2a | Acquisition: one folder per record with paper(s) and code | 72 of 77 complete, see [data/manifest/status.md](data/manifest/status.md) |
-| 2b | Extraction: 65 items | Scripted items computed; AI extraction done by two models and adjudicated; human review not started |
-| 3 | Website and manuscript | Site built locally (`site/`), not published |
+| 2b | Extraction: 65 items | Scripted items computed; AI extraction done by two models and adjudicated; human check of every value being started, see [internship/GUIDE.md](internship/GUIDE.md) |
+| 3 | Website and manuscript | Site published from `site/` by GitHub Actions; no value on it has been checked by a person yet |
 
 Registration (PROSPERO) and snowballing are part of Phase 2.
 
@@ -64,17 +73,19 @@ studies/
 extraction/            codebook, instructions, task files, values, scripted metrics, pilot, review workbooks
 site/                  the website (Astro)
 docs/                  merges.md (merged records and frameworks), pilot.md (extractor pilot)
+internship/            GUIDE.md: what the project is and how the extracted values are checked by people
 scripts/               numbered pipeline steps
 ```
 
 One record can have several papers (a model reused in several evaluations) and
 occasionally several repositories.
 
-Six of the 88 Covidence records were duplicates of another record (a paper and
-its own repository retrieved separately, or mirrors of the same package) and
-were merged, leaving 82 study folders. `data/manifest/merges.csv` lists every
+Eleven of the 88 Covidence records described a model or package that another
+record already covers (a paper and its own repository retrieved separately,
+mirrors of the same package, a package and the model built on it) and were
+merged, leaving 77 study folders. `data/manifest/merges.csv` lists every
 merged Covidence number, the record it was folded into and why, so the PRISMA
-flow can still be reconstructed.
+flow can still be reconstructed; [docs/merges.md](docs/merges.md) explains them.
 
 Open questions for the review team (eligibility doubts, broken or indirect
 links between paper and code, further merge candidates, files that could not
@@ -144,9 +155,27 @@ value, quote, location, status and what each extractor said),
 `extraction/scripted/`. Status is `agreed`, `adjudicated`, `unresolved` or
 `single`. No value has been checked by a person yet.
 
-Human review can be done in Excel (`extraction/review/review_batch_*.xlsx`,
-written by `scripts/16_export_review_workbook.py`) or on the site's Review
-page, which stores decisions in the browser and exports them as CSV.
+### Human check
+
+Every extracted value is checked by a person against its source, and the
+decision is right, wrong (with a corrected value and where it was found) or
+unsure. [internship/GUIDE.md](internship/GUIDE.md) is the full explanation
+given to the checkers: the project, what was merged and excluded, and their
+three tasks (check the values, find the missing papers, answer the open
+questions in `data/manifest/queries.csv`). Reviewers propose; corrections and
+inclusion decisions are taken by the review lead.
+
+The check can be done in a shared Excel workbook, where each record is claimed
+by one person and carries a status, or on the site's Review page, which stores
+decisions in the browser and exports them as CSV.
+
+```sh
+uv run --no-project --with pyyaml --with openpyxl python -I scripts/17_build_internship_package.py   # guide, workbook and record zip into internship/package/ (not committed)
+uv run --no-project --with openpyxl python -I scripts/18_import_review.py <verification.xlsx> [<website exports>]   # decisions back into extraction/review/decisions.csv
+```
+
+`scripts/16_export_review_workbook.py` writes the same check as separate
+workbooks, one per reviewer, for use without a shared drive.
 
 ```sh
 python -I scripts/10_prepare_text.py                                             # papers and supplements to page-marked text
@@ -173,10 +202,10 @@ cd site && npm ci && npx astro build && npx astro preview     # http://localhost
 npx playwright test                                           # desktop and phone
 ```
 
-`.github/workflows/pages.yml` builds and deploys to GitHub Pages on push to
-`main`. It has not run yet: the repository has no remote. Before publishing,
-set `repoUrl` and `indexable` in `site/src/site.config.mjs` and decide the
-licence.
+`.github/workflows/pages.yml` builds and deploys to GitHub Pages on every push
+to `main` that touches the site or its data. Search engines are asked not to
+index the site (`indexable: false` in `site/src/site.config.mjs`) until the
+values have been checked by people.
 
 ## Extraction items
 
@@ -188,5 +217,7 @@ planned route (script, AI extraction with human review, or human only).
 
 ## Licence
 
-To be decided before the repository is made public. Third-party papers and
-code keep their own licences and are not redistributed here.
+Not decided yet. Until a licence is added, no permission to reuse the contents
+of this repository is granted beyond what GitHub's terms allow (viewing and
+forking). Third-party papers and code keep their own licences and are not
+redistributed here.

@@ -67,9 +67,11 @@ const nav = [
           </div>
           <div>
             <h2>Contact</h2>
-            {site.repoUrl
-              ? <ul><li><a href={`${site.repoUrl}/issues`}>Report an error on GitHub</a></li></ul>
-              : <p>{site.contact}</p>}
+            <ul>
+              <li><a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></li>
+              <li><a href={`${site.repoUrl}/issues`}>Report an error on GitHub</a></li>
+              <li><a href={`${base}/methods/#people`}>Who made this</a></li>
+            </ul>
           </div>
           <div>
             <h2>Responsible unit</h2>

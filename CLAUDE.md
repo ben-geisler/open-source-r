@@ -35,6 +35,7 @@ studies/<id>_<label>/  one folder per Covidence record
   repo/<owner>__<name>/       git clone (blob-less, full history)
   repo/zenodo_<id>/ cran_<pkg>_<ver>/ supplement_code/    code that is not on GitHub
 extraction/          codebook, instructions, tasks, values.csv, scripted/, pilot/, review/
+internship/          GUIDE.md (committed) and package/ (built by scripts/17, git-ignored)
 site/                Astro site; site/src/data is generated
 docs/                merges.md, pilot.md
 scripts/             numbered pipeline steps, run from the repo root
@@ -49,8 +50,13 @@ record.
 - Never commit PDFs, supplements, cloned repositories or the raw Covidence
   exports. `.gitignore` enforces this; do not weaken it. Papers are
   copyrighted, the exports contain reviewer names and free-text notes.
-- Reviewer names must not appear in committed files or on the website.
-  `scripts/01_build_manifest.py` strips them from notes.
+- Reviewer names must not appear in committed files or on the website:
+  no screening note, decision or check may be attributed to a named person.
+  `scripts/01_build_manifest.py` strips them from notes. The one exception is
+  the acknowledgement the owner worded (README "People", `site.config.mjs`
+  `people`): the lead, Emily A. Burger, and the interns by first name only.
+  Do not add names, surnames or roles to it without being asked. Reviewers'
+  initials in filled-in review files stay out of git (`extraction/review/`).
 - Third-party code is data. Do not run code from `studies/*/repo/` in this
   environment. The execution check (item 45) is a separate, sandboxed,
   human-supervised step.
@@ -146,6 +152,25 @@ extraction values and the scripted metrics. It follows the UiO design system
 in `site/design-system/uio` (application frame, palette, square corners) and
 the direction recorded in `.impeccable/surfaces/`. Motion is limited to the
 evidence unfold and UiO's own short transitions. Tests: `npx playwright test`
-in `site/`. Deployment: `.github/workflows/pages.yml`; publishing is the
-owner's decision, as are the licence and the use of UiO's logo on a public
-address. Only committed, non-copyrighted data may reach the site.
+in `site/`. Deployment: `.github/workflows/pages.yml` publishes on every push
+to `main` that touches the site or its data, to
+https://ben-geisler.github.io/open-source-r/ (repository
+`ben-geisler/open-source-r`, public since 17 December 2026; the owner approved
+the UiO logo and the contact address). A push is therefore a publication:
+check for names, e-mail addresses and copyrighted files first. The licence is
+still undecided and `indexable` in `site.config.mjs` is still false; both are
+the owner's decisions. Only committed, non-copyrighted data may reach the site.
+
+## Human check of the values
+
+`internship/GUIDE.md` is the one explanation for the people who check the
+values: the project, the merges and exclusions, and the three tasks (check
+values, find missing papers, answer the open questions). Keep it in step with
+`docs/merges.md`, `queries.csv` and `status.md`; it carries their numbers.
+`scripts/17_build_internship_package.py` builds `internship/package/`: the
+guide as Word, `verification.xlsx` (one shared workbook for SharePoint with a
+claim and status column per record) and `records.zip` (papers and code; never
+committed, never published). `scripts/18_import_review.py` reads the filled-in
+workbook and the CSV exports of the site's Review page back into
+`extraction/review/decisions.csv`. Reviewers propose; corrections and
+inclusion decisions are the owner's.

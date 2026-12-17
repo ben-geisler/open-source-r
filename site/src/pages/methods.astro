@@ -57,7 +57,7 @@ const dual = corpus.pilot?.dual;
       {nValues > 0 && (
         <p>Of {nValues} extracted values, {pct(vs.agreed)} were agreed by both AI extractors, {pct(vs.adjudicated)} were decided by the AI adjudicator and {pct(vs.unresolved)} are unresolved and shown as such.</p>
       )}
-      <p>No value has been checked by a person yet. Until a value is marked as checked by a person, treat it as a careful first reading, not as a verified fact.</p>
+      <p>No value has been checked by a person yet. The check is under way: for every value a reviewer reads the quote in its source and records whether the value is right, wrong or unclear, and corrections are decided by the review lead. Until a value is marked as checked by a person, treat it as a careful first reading, not as a verified fact.</p>
 
       {pilot && (<>
         <h2 id="pilot">Why two different models</h2>
@@ -94,6 +94,10 @@ const dual = corpus.pilot?.dual;
     ))}
 
     <div class="prose">
+      <h2 id="people">Who made this</h2>
+      <p>The review is led by {site.people.lead} at the {site.unit}, working with {site.people.with.join(' and ')}. Two cohorts of MA interns have worked on the review: {site.people.cohorts.map(([name, who], i) => <>{i > 0 && '; '}{who.slice(0, -1).join(', ')} and {who.at(-1)} ({name.toLowerCase()})</>)}.</p>
+      <p>Corrections are welcome: write to <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a> or <a href={`${site.repoUrl}/issues`}>open an issue on GitHub</a>.</p>
+
       <h2 id="reuse">Reuse of the data</h2>
       <p>The licence for the catalogue data has not been decided yet. The papers and repositories described here keep their own licences; this site links to them and does not redistribute them. Quotes are short excerpts shown as evidence for a value.</p>
 

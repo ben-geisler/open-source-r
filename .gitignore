@@ -46,3 +46,6 @@ extraction/adjudication/
 
 # Review workbooks are generated (scripts/16) and come back filled in by reviewers
 extraction/review/
+
+# The internship package is built by scripts/17: the zip holds copyrighted papers and third-party code, the workbook comes back filled in
+internship/package/
