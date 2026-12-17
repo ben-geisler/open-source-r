@@ -4,8 +4,9 @@
 
 ## Question
 
-Is the cheaper model (Claude Haiku) good enough as an extractor, or is the
-mid-tier model (Claude Sonnet) needed?
+Is the cheaper model (Claude Haiku 5.5, `claude-haiku-5-5`) good enough as an
+extractor, or is the mid-tier model (Claude Sonnet 5.5, `claude-sonnet-5-5`)
+needed?
 
 ## Design
 
@@ -23,7 +24,7 @@ mid-tier model (Claude Sonnet) needed?
 - **Automatic check:** every quote was looked up in the source text or code
   (`scripts/12_check_extraction.py`).
 - **Reference standard:** for the 52 fields on which the four runs did not
-  all give the same value, the lead agent (Claude Fable) judged the distinct
+  all give the same value, the lead agent (Claude Fable 5.2, `claude-fable-5-2`) judged the distinct
   values against the codebook rule and, where needed, the source. The values
   were labelled A to D without showing which run or model had given them
   (`extraction/pilot/disagreements.csv`, `adjudication.csv`). Fields on which

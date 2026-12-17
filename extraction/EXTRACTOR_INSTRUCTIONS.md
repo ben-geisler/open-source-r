@@ -5,7 +5,7 @@ economic evaluation. You work alone on one task; another extractor does the
 same task independently and the two results are compared. Accuracy matters
 more than completeness: a wrong value is worse than `not_reported`.
 
-Project root: `c:\Users\benge\git\open-source-r` (Bash: `/c/Users/benge/git/open-source-r`).
+All paths are relative to the repository root, which is your working directory.
 
 ## What you get
 

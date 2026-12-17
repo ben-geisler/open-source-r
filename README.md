@@ -72,7 +72,12 @@ studies/
       zenodo_<id>/ ...     code archives that are not on GitHub
 extraction/            codebook, instructions, task files, values, scripted metrics, pilot, review workbooks
 site/                  the website (Astro)
-docs/                  merges.md (merged records and frameworks), pilot.md (extractor pilot)
+docs/                  how it was done:
+  acquisition.md         how papers and code are obtained; what is specific to this review or to UiO
+  extraction.md          the extraction tool and how to run it
+  extraction_run.md      the run of 17 December 2026 and its numbers
+  pilot.md               why one Haiku and one Sonnet extractor
+  merges.md              merged records and the framework class
 scripts/               numbered pipeline steps
 ```
 
@@ -120,6 +125,7 @@ python -I scripts/fetch_paper.py --doi <DOI> --dest studies/<folder>/papers/NN_A
 python -I scripts/06_verify_acquired.py        # check fetched files, update link tables
 python -I scripts/07_merge_records.py          # apply data/manifest/merges.csv
 python -I scripts/08_place_browser_pdfs.py     # file PDFs saved by hand with library access
+python -I scripts/09_make_acquire_briefs.py    # briefs for the agents that match papers and code
 python -I scripts/05_status.py                 # completeness report
 ```
 
@@ -127,6 +133,10 @@ Step 3 needs the Covidence full-text export (`data/raw/covidence_fulltext/`),
 which only review members can produce. Papers without an open-access copy are
 saved by a reviewer with library access as `osr__<DOI with / replaced by _>.pdf`
 into `data/cache/browser_downloads/` and filed by step 8.
+
+[docs/acquisition.md](docs/acquisition.md) describes every route in detail and
+says what is specific to this Covidence review or to the University of Oslo
+library and what works anywhere.
 
 ## Extraction
 
@@ -139,13 +149,14 @@ rule. A field is filled in one of three ways.
   tests, code size, complexity, naming, lint density, code similarity, author
   groups, link integrity, income groups. Nothing in the repositories is executed.
 - **Two AI extractors plus adjudication** (`scripts/10_` to `15_`): every task
-  in `extraction/tasks/` is answered independently by Claude Haiku and Claude
-  Sonnet following `extraction/EXTRACTOR_INSTRUCTIONS.md`. Every answer carries
+  in `extraction/tasks/` is answered independently by Claude Haiku 5.5 and Claude
+  Sonnet 5.5 following `extraction/EXTRACTOR_INSTRUCTIONS.md`. Every answer carries
   a verbatim quote and a location; `12_check_extraction.py` checks that each
   quote occurs in the source. Fields on which the two agree are accepted.
   Disputed fields go to an adjudicator session that sees the two answers as A
-  and B without knowing which model gave which. Why a mixed pair of models:
-  [docs/pilot.md](docs/pilot.md).
+  and B without knowing which model gave which. How the tool works and how to
+  run it: [docs/extraction.md](docs/extraction.md). Why a mixed pair of
+  models: [docs/pilot.md](docs/pilot.md).
 - **A person**: running the code and reproducing the published result. Not done yet.
 
 Results: `extraction/values.csv` (one row per record, unit and field, with
@@ -172,9 +183,6 @@ decisions in the browser and exports them as CSV.
 uv run --no-project --with pyyaml --with openpyxl python -I scripts/17_build_internship_package.py   # guide, workbook and record zip into internship/package/ (git-ignored)
 uv run --no-project --with openpyxl python -I scripts/18_import_review.py <verification.xlsx> [<website exports>]   # decisions back into extraction/review/decisions.csv
 ```
-
-`scripts/16_export_review_workbook.py` writes the same check as separate
-workbooks, one per reviewer, for use without a shared drive.
 
 ```sh
 python -I scripts/10_prepare_text.py                                             # papers and supplements to page-marked text

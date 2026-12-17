@@ -38,7 +38,7 @@ Desk use on a laptop, alongside the paper PDF and the repository on GitHub. Revi
 - Methods: sources searched, pipeline, codebook, pilot, how AI was used.
 - Review mode: reviewer decisions are stored in the browser and exported as a file; there is no server.
 - Only committed, non-copyrighted data reaches the site: no paper PDFs, no abstracts, no reviewer names.
-- Undecided: licence of the site and data; whether the site is public before the manuscript is accepted.
+- The site is public since 17 December 2026 and asks search engines not to index it until people have checked the values. Undecided: the licence of the site and data.
 
 ## Brand Commitments
 

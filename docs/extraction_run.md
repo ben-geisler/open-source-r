@@ -1,24 +1,27 @@
 # Extraction run of 17 December 2026
 
 Codebook v0.2. This note records what was run and what came out, for the
-methods section and for anyone repeating the run.
+methods section. How the tool works and how to run it again is in
+[extraction.md](extraction.md).
 
 ## What was run
 
 - **Units:** 104 papers and 74 code units from 77 records, in 89 tasks
   (a task is one record's first paper and code unit, or up to three further papers).
-- **Extractors:** every task was answered twice, once by Claude Haiku and once
-  by Claude Sonnet (the models that Claude Code's `haiku` and `sonnet` aliases
-  resolved to on that date; the exact model identifiers must be taken from
-  the session logs before they are reported), as subagents with file-reading
-  tools, each in a fresh context, following
-  `extraction/EXTRACTOR_INSTRUCTIONS.md`. 178 runs, none failed.
+- **Extractors:** every task was answered twice, once by Claude Haiku 5.5
+  (model identifier `claude-haiku-5-5`) and once by Claude Sonnet 5.5
+  (`claude-sonnet-5-5`), as subagents of Claude Code with file-reading tools,
+  each in a fresh context, following `extraction/EXTRACTOR_INSTRUCTIONS.md`.
+  178 runs, none failed. The identifiers were read from the logs of the 178
+  agent sessions: all 89 Haiku runs and all 89 Sonnet runs carry them. The run
+  was led by Claude Fable 5.2 (`claude-fable-5-2`), which wrote the scripts
+  and instructions and started the agents but extracted nothing itself.
 - **Check:** `scripts/12_check_extraction.py` looked every quote up in the
   source (paper text in layout and in reading order, supplements, code files).
 - **Comparison:** `scripts/14_compare_extractors.py`. A field is agreed when
   both values are the same after normalisation and at least one quote passed
   the check.
-- **Adjudication:** one Claude Sonnet session per task with disputed fields,
+- **Adjudication:** one Claude Sonnet 5.5 session (`claude-sonnet-5-5`, all 89 runs) per task with disputed fields,
   following `extraction/ADJUDICATOR_INSTRUCTIONS.md`. The two answers were
   labelled A and B by a hash, so the adjudicator could not tell which model
   had given which.
@@ -66,8 +69,8 @@ methods section and for anyone repeating the run.
 
 ## Human review
 
-`extraction/review/review_batch_<n>_of_4.xlsx` (regenerate with a different
-number of batches: `scripts/16_export_review_workbook.py <N>`), or the Review
-page of the site. Unresolved and adjudicated values are listed first within
-each record. A random sample of agreed values, double-extracted by people,
-is needed before accuracy figures are reported in the manuscript.
+Every value is to be checked by a person against its source, in a shared
+workbook or on the site's Review page; see "After the run" in
+[extraction.md](extraction.md). Unresolved and adjudicated values are listed
+first within each record. A random sample of agreed values, double-extracted
+by people, is needed before accuracy figures are reported in the manuscript.

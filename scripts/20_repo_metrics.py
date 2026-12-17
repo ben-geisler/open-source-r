@@ -227,7 +227,7 @@ def analyse(task):
                 cf = os.path.join(chunk_dir, f"{i:04d}_" + re.sub(r"[^A-Za-z0-9.]+", "_", os.path.basename(f)) + ".R")
                 open(cf, "w", encoding="utf-8").write("\n".join(ls) + "\n")
                 rlist.append(cf)
-    m["r_code_files"] = [p.replace("\\", "/") for p in rlist]
+    m["r_code_files"] = [os.path.relpath(p, ROOT).replace("\\", "/") for p in rlist]   # relative to the repository root; 21_r_metrics.R runs from there
     code_in_documents_only = not code_files and bool(doc_code)
     if code_in_documents_only:
         for _, t in doc_code:

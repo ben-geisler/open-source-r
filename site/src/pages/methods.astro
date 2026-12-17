@@ -51,7 +51,7 @@ const dual = corpus.pilot?.dual;
       <p>Each record is described by {codebook.fields.length} fields that follow the tables and figures planned for the article. A field is filled in one of three ways.</p>
       <ul>
         <li><strong>Computed by script.</strong> Counts and facts that need no judgement: dates, packages, licence, tests, code size, complexity, naming, similarity between code bases. Nothing in the repositories was executed.</li>
-        <li><strong>Extracted by two AI models independently.</strong> Each field was answered by Claude Haiku and by Claude Sonnet in separate sessions that could not see each other's work. Every answer had to come with a verbatim quote and its location, and a script checked that each quote occurs in the source. Where the two agreed, the value was accepted. Where they disagreed, a third session decided by going back to the source without knowing which model had given which answer.</li>
+        <li><strong>Extracted by two AI models independently.</strong> Each field was answered by Claude Haiku 5.5 and by Claude Sonnet 5.5 in separate sessions that could not see each other's work. Every answer had to come with a verbatim quote and its location, and a script checked that each quote occurs in the source. Where the two agreed, the value was accepted. Where they disagreed, a third session decided by going back to the source without knowing which model had given which answer.</li>
         <li><strong>Done by a person.</strong> Running the code and reproducing the published result are not automated and have not been done yet.</li>
       </ul>
       {nValues > 0 && (
@@ -62,7 +62,7 @@ const dual = corpus.pilot?.dual;
       {pilot && (<>
         <h2 id="pilot">Why two different models</h2>
         <p>Before the full run, six records were extracted four times each, twice by each model, and the disputed fields were judged against the sources without knowledge of which model had given which answer. Haiku was right on {pilot.haiku.all}% of fields and Sonnet on {pilot.sonnet.all}%. Two Haiku runs agreed on a wrong value in {dual.haiku.agree_wrong}% of fields; a Haiku and a Sonnet run did so in {dual.mixed_h1_s1.agree_wrong}%. Since only such shared errors pass unnoticed, the mixed pair was used.</p>
-        <p>The pilot covered six records and its reference answers were set by a third AI model, so these figures are an indication, not a validation.</p>
+        <p>The pilot covered six records and its reference answers were set by a third AI model (Claude Fable 5.2), so these figures are an indication, not a validation.</p>
       </>)}
 
       <h2 id="limits">What to keep in mind</h2>

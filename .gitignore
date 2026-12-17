@@ -49,3 +49,6 @@ extraction/review/
 
 # The internship material (guide, shared workbook, record zip) lives on the project's SharePoint; scripts/17 builds it here
 internship/
+
+# Lessons learned: kept on this machine at the owner's request
+docs/lessons.md

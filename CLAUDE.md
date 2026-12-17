@@ -6,12 +6,12 @@ Guidance for Claude Code sessions in this repository.
 
 A systematic review of open-source decision-analytic models for health economic
 evaluation written in R (HELED, University of Oslo; run with MA interns).
-Phase 1 (identification) produced 88 included Covidence records (82 study
-folders after merging duplicates, see `data/manifest/merges.csv`). Phase 2
+Phase 1 (identification) produced 88 included Covidence records (77 study
+folders after eleven merges, see `data/manifest/merges.csv` and `docs/merges.md`). Phase 2
 (extraction) applies a 65-item sheet to every paper and repository. Both phases
 go into one peer-reviewed manuscript; a possible second paper reviews the code
-for reproducibility with validateHE.org. A public website (GitHub Pages) will
-present the catalogue.
+for reproducibility with validateHE.org. A public website (GitHub Pages)
+presents the catalogue.
 
 The owner wants decisions run by them before anything that shapes the study
 (unit of analysis, inclusion, codebook wording, what is published). Propose,
@@ -37,7 +37,8 @@ studies/<id>_<label>/  one folder per Covidence record
 extraction/          codebook, instructions, tasks, values.csv, scripted/, pilot/, review/
 internship/          git-ignored: GUIDE.md, addressees.txt, package/ (built by scripts/17); shared via SharePoint
 site/                Astro site; site/src/data is generated
-docs/                merges.md, pilot.md
+docs/                acquisition.md, extraction.md, extraction_run.md, pilot.md, merges.md,
+                     acquisition_agent_instructions.md; lessons.md (git-ignored, local only)
 scripts/             numbered pipeline steps, run from the repo root
 ```
 
@@ -77,7 +78,7 @@ record.
 
 - Use cheap subagents (Haiku) for per-record legwork: reading notes, resolving
   citations, fetching files, first-pass extraction. Give them a written brief
-  and a JSON output contract (`data/cache/acquire/AGENT_INSTRUCTIONS.md` is the
+  and a JSON output contract (`docs/acquisition_agent_instructions.md` is the
   pattern), then verify their output with a script before merging it: file
   magic bytes, DOI resolves to the cited title, quotes found verbatim in the
   source. Never merge agent output unchecked.
@@ -95,6 +96,7 @@ python -I scripts/fetch_paper.py --doi ... --dest ...   # one open-access paper
 python -I scripts/06_verify_acquired.py       # verify agent output + files on disk, update link tables
 python -I scripts/07_merge_records.py         # apply merges.csv (moves folders, re-keys link tables)
 python -I scripts/08_place_browser_pdfs.py    # file PDFs saved through the browser (osr__<doi>.pdf)
+python -I scripts/09_make_acquire_briefs.py   # one brief per record for the acquisition agents (git-ignored)
 python -I scripts/05_status.py                # completeness per record -> data/manifest/status.md
 ```
 
@@ -113,8 +115,20 @@ Europe PMC answer scripts with a bot check, so they are not a route.
 
 Eligibility is never decided by the pipeline. Doubts go to `queries.csv`.
 
+`docs/acquisition.md` describes every route and says which parts are specific
+to this Covidence review or to the University of Oslo (the LibKey library
+number and the proxy sign-in) and which are general. The browser steps are in
+`scripts/browser/`. Keep that note in step when a route changes.
+
 ## Extraction
 
+- `docs/extraction.md` describes the tool and how to run it;
+  `docs/extraction_run.md` records the run of 17 December 2026 (models
+  `claude-haiku-5-5` and `claude-sonnet-5-5`, adjudicator `claude-sonnet-5-5`).
+  The scripts that start the agents are in `extraction/workflows/`. Write the
+  exact model identifiers into the run record when a run starts.
+- Scripts write paths relative to the repository root; no absolute path of
+  this machine belongs in a committed file or in instructions for agents.
 - `extraction/codebook.yaml` is the contract. Change a rule there first, bump
   the version, and say in the commit which fields are affected; values
   extracted under an older rule must be re-extracted or flagged.
@@ -134,6 +148,13 @@ Eligibility is never decided by the pipeline. Doubts go to `queries.csv`.
 - Charts: UiO green and light red cannot be told apart by red-green
   colour-blind readers (checked with the dataviz validator). Use blue and
   orange only, and encode anything else by shape, position or label.
+
+## Lessons
+
+`docs/lessons.md` records what worked and what did not in the first pass (16
+and 17 December 2026). The owner chose to keep it local: it is git-ignored and
+must not be committed or quoted on the site. Read it before planning a similar
+run, and add to it when something new is learned.
 
 ## Local environment
 

@@ -5,7 +5,7 @@ independently and disagreed on some of them. You decide each disputed field by
 going back to the source. You are the quality gate: do not split the
 difference and do not trust either answer.
 
-Project root: `c:\Users\benge\git\open-source-r` (Bash: `/c/Users/benge/git/open-source-r`).
+All paths are relative to the repository root, which is your working directory.
 
 ## What you get
 

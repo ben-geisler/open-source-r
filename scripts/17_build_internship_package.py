@@ -30,7 +30,9 @@ MAN = os.path.join(ROOT, "data", "manifest")
 EXT = os.path.join(ROOT, "extraction")
 OUT = os.path.join(ROOT, "internship", "package")
 SITE = "https://ben-geisler.github.io/open-source-r"
-LIBKEY = "https://libkey.io/libraries/269/"   # 269 = University of Oslo Library
+# Institution-specific: the library whose access the checkers use for paywalled papers.
+LIBRARY = "UiO"
+LIBKEY = "https://libkey.io/libraries/269/"   # 269 = University of Oslo Library; another institution uses its own LibKey id
 
 ORDER = {"unresolved": 0, "single": 1, "adjudicated": 2, "agreed": 3}
 HOW = {"agreed": "Agreed", "adjudicated": "Adjudicated", "unresolved": "Unresolved", "single": "One extractor only"}
@@ -219,7 +221,7 @@ def build_workbook():
         rs.conditional_formatting.add(span, FormulaRule(formula=[f'${S}2="{word}"'], fill=PatternFill("solid", bgColor=colour)))
 
     # ---- Papers to find
-    phead = ["Record", "Model", "Paper", "DOI", "What we have now", "Via the UiO library", "Publisher page", "Save as",
+    phead = ["Record", "Model", "Paper", "DOI", "What we have now", f"Via the {LIBRARY} library", "Publisher page", "Save as",
              "CLAIMED BY (initials)", "STATUS", "DOI you found", "Comment (where found, or what you tried)"]
     pin = ["CLAIMED BY (initials)", "STATUS", "DOI you found", "Comment (where found, or what you tried)"]
     ps = sheet(wb, "Papers to find", phead, [8, 20, 60, 28, 16, 12, 12, 40, 12, 12, 28, 50], pin)
@@ -230,7 +232,7 @@ def build_workbook():
             if x is not None:
                 put(ps, r, c, x)
         if l["doi"]:
-            put(ps, r, phead.index("Via the UiO library") + 1, "library", LIBKEY + l["doi"])
+            put(ps, r, phead.index(f"Via the {LIBRARY} library") + 1, "library", LIBKEY + l["doi"])
             put(ps, r, phead.index("Publisher page") + 1, "doi.org", "https://doi.org/" + l["doi"])
     finish(ps, phead, pin, "D2", {"STATUS": ["looking", "uploaded", "cannot get"]})
 

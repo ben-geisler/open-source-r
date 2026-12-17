@@ -24,7 +24,8 @@ def rows(path):
     if not os.path.exists(path):
         return []
     with open(path, encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f))
+        # a Windows checkout turns line breaks inside quoted fields into CRLF; keep the output the same everywhere
+        return [{k: v.replace("\r\n", "\n") if isinstance(v, str) else v for k, v in r.items()} for r in csv.DictReader(f)]
 
 
 def jload(path, default):
