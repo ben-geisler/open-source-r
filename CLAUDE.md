@@ -35,7 +35,7 @@ studies/<id>_<label>/  one folder per Covidence record
   repo/<owner>__<name>/       git clone (blob-less, full history)
   repo/zenodo_<id>/ cran_<pkg>_<ver>/ supplement_code/    code that is not on GitHub
 extraction/          codebook, instructions, tasks, values.csv, scripted/, pilot/, review/
-internship/          GUIDE.md (committed) and package/ (built by scripts/17, git-ignored)
+internship/          git-ignored: GUIDE.md, addressees.txt, package/ (built by scripts/17); shared via SharePoint
 site/                Astro site; site/src/data is generated
 docs/                merges.md, pilot.md
 scripts/             numbered pipeline steps, run from the repo root
@@ -166,13 +166,16 @@ the owner's decisions. Only committed, non-copyrighted data may reach the site.
 
 ## Human check of the values
 
-`internship/GUIDE.md` is the one explanation for the people who check the
-values: what happened since Phase 1 and 2, the merges and exclusions, and the
-three tasks (check values, find missing papers, answer the open questions).
-Its readers worked on Phase 1 or 2, so it does not explain the project. The
-committed file names nobody; the Word version greets the people listed in
-`internship/addressees.txt` (git-ignored, because who takes part in a phase
-is not published). Keep it in step with
+The whole `internship/` folder is git-ignored at the owner's request (17
+December 2026): the material is shared with the interns on SharePoint, so
+`GUIDE.md` exists only on this machine and as Word on SharePoint. An earlier
+version of the guide, without intern names, was in the public repository from
+commit 20bbc7b until it was untracked, and remains in that history. `internship/GUIDE.md` is the one explanation for the
+people who check the values: what happened since Phase 1 and 2, the merges and
+exclusions, and the three tasks (check values, find missing papers, answer the
+open questions). Its readers worked on Phase 1 or 2, so it does not explain
+the project. The Word version greets the people listed in
+`internship/addressees.txt`. Keep it in step with
 `docs/merges.md`, `queries.csv` and `status.md`; it carries their numbers.
 `scripts/17_build_internship_package.py` builds `internship/package/`: the
 guide as Word, `verification.xlsx` (one shared workbook for SharePoint with a

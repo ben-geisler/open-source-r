@@ -9,10 +9,10 @@
       papers_found/           where interns put the PDFs they obtain
       website_exports/        where interns put CSV exports of the site's Review page
 
-The package is not committed: the zip holds copyrighted papers and third-party
-code, and the workbook comes back filled in. internship/GUIDE.md is committed
-without names. internship/addressees.txt (one first name per line, git-ignored)
-holds who takes part in this phase; the Word guide greets them by name.
+Nothing under internship/ is committed: the material is shared on the project's
+SharePoint. The zip holds copyrighted papers and third-party code, and the
+workbook comes back filled in. internship/addressees.txt (one first name per
+line) holds who takes part in this phase; the Word guide greets them by name.
 
 Run:   uv run --no-project --with pyyaml --with openpyxl python -I scripts/17_build_internship_package.py [--no-zip]
 """

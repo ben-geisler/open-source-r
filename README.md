@@ -22,7 +22,7 @@ Ayman, Filip, Lucy and Marina (cohort 2).
 |---|---|---|
 | 1 | Identification and screening (Covidence review 757586) | 88 records included, 77 after merging duplicates; being completed alongside Phase 2 |
 | 2a | Acquisition: one folder per record with paper(s) and code | 72 of 77 complete, see [data/manifest/status.md](data/manifest/status.md) |
-| 2b | Extraction: 65 items | Scripted items computed; AI extraction done by two models and adjudicated; human check of every value being started, see [internship/GUIDE.md](internship/GUIDE.md) |
+| 2b | Extraction: 65 items | Scripted items computed; AI extraction done by two models and adjudicated; human check of every value being started (see Human check below) |
 | 3 | Website and manuscript | Site published from `site/` by GitHub Actions; no value on it has been checked by a person yet |
 
 Registration (PROSPERO) and snowballing are part of Phase 2.
@@ -73,7 +73,6 @@ studies/
 extraction/            codebook, instructions, task files, values, scripted metrics, pilot, review workbooks
 site/                  the website (Astro)
 docs/                  merges.md (merged records and frameworks), pilot.md (extractor pilot)
-internship/            GUIDE.md: what the project is and how the extracted values are checked by people
 scripts/               numbered pipeline steps
 ```
 
@@ -159,10 +158,10 @@ value, quote, location, status and what each extractor said),
 
 Every extracted value is checked by a person against its source, and the
 decision is right, wrong (with a corrected value and where it was found) or
-unsure. [internship/GUIDE.md](internship/GUIDE.md) is the full explanation
-given to the checkers: how the values were extracted, what was merged and
-excluded, and their three tasks (check the values, find the missing papers, answer the open
-questions in `data/manifest/queries.csv`). Reviewers propose; corrections and
+unsure. The checkers also find the papers that are still missing
+(`data/manifest/status.md`) and answer the open questions in
+`data/manifest/queries.csv`. Their guide, the shared workbook and the record
+files are kept on the project's SharePoint, not in this repository. Reviewers propose; corrections and
 inclusion decisions are taken by the review lead.
 
 The check can be done in a shared Excel workbook, where each record is claimed
@@ -170,7 +169,7 @@ by one person and carries a status, or on the site's Review page, which stores
 decisions in the browser and exports them as CSV.
 
 ```sh
-uv run --no-project --with pyyaml --with openpyxl python -I scripts/17_build_internship_package.py   # guide, workbook and record zip into internship/package/ (not committed)
+uv run --no-project --with pyyaml --with openpyxl python -I scripts/17_build_internship_package.py   # guide, workbook and record zip into internship/package/ (git-ignored)
 uv run --no-project --with openpyxl python -I scripts/18_import_review.py <verification.xlsx> [<website exports>]   # decisions back into extraction/review/decisions.csv
 ```
 
