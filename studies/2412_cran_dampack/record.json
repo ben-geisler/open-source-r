@@ -2,6 +2,7 @@
  "covidence_id": "2412",
  "folder": "2412_cran_dampack",
  "record_type": "repo",
+ "record_class": "framework",
  "study_label": "cran 2021",
  "title": "cran/dampack",
  "authors": "cran",

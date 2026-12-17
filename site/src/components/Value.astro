@@ -1,0 +1,36 @@
+---
+// One extracted or computed value. The row unfolds to show the evidence behind it.
+import { show, STATUS, nextId } from '../lib/format.mjs';
+
+const { label, field, v, cross, link } = Astro.props;
+const uid = nextId();
+const pending = field.route === 'human' ? 'To be done by a person' : field.route === 'script' ? 'Not computed for this record' : 'Not yet extracted';
+const st = v ? (STATUS[v.status] || ['none', v.status || 'Not reviewed']) : ['none', pending];
+const text = v ? show(v.value) : '';
+const long = text.length > 160;
+---
+<div class="vrow">
+  <button class="vrow__head" type="button" aria-expanded="false" aria-controls={uid} disabled={!v}>
+    <span class="vrow__label">{label}</span>
+    <span class="vrow__value">{v ? (long ? text.slice(0, 150) + ' …' : text) : <span class="pending">–</span>}</span>
+    <span class={`status status--${st[0]}`}>{st[1]}</span>
+    <span class="vrow__chev" aria-hidden="true"></span>
+  </button>
+  {v && (
+    <div class="vrow__panel" id={uid}>
+      <div>
+        <div class="evidence">
+          {v.quote && <blockquote>“{v.quote}”</blockquote>}
+          <dl>
+            {long && <><dt>Full value</dt><dd>{text}</dd></>}
+            {v.location && <><dt>Where</dt><dd>{link ? <a href={link} rel="noopener">{v.location}</a> : v.location}</dd></>}
+            <dt>How obtained</dt><dd>{st[1]}{field.route === 'script+ai' && v.status !== 'computed' ? ', with a script as cross-check' : ''}</dd>
+            {cross && <><dt>Script says</dt><dd>{show(cross.value)}{cross.note ? ` (${cross.note})` : ''}</dd></>}
+            {v.note && <><dt>Note</dt><dd>{v.note}</dd></>}
+            {field.rule && <><dt>Definition</dt><dd>{field.rule}</dd></>}
+          </dl>
+        </div>
+      </div>
+    </div>
+  )}
+</div>

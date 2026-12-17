@@ -2,6 +2,7 @@
  "covidence_id": "2185",
  "folder": "2185_HaleIII_2023",
  "record_type": "code_archive",
+ "record_class": "model",
  "study_label": "HaleIII 2023",
  "title": "Accompanying code for \"Hidden Markov Model Detection of Interpersonal Interaction dynamics in Predicting Patient Depression Improvement in Psychotherapy: Proof-of-Concept Study\"",
  "authors": "Hale III, William W.; Aarts, Emmeke",

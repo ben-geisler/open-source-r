@@ -2,6 +2,7 @@
  "covidence_id": "1667",
  "folder": "1667_Hawkins_2005",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Hawkins 2005",
  "title": "Cost-effectiveness analysis of treatments for chronic disease: Using R to incorporate time dependency of treatment response",
  "authors": "Hawkins, N; Sculpher, M; Epstein, D",

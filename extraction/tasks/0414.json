@@ -1,0 +1,46 @@
+{
+ "task": "0414",
+ "covidence_id": "414",
+ "folder": "studies/0414_Delea_2017",
+ "record_class": "model",
+ "title": "Cost-effectiveness of blinatumomab versus salvage chemotherapy in relapsed or refractory Philadelphia-chromosome-negative B-precursor acute lymphoblastic leukemia from a US payer perspective.",
+ "paper_units": [
+  {
+   "id": "01_Delea_2017",
+   "doi": "10.1080/13696998.2017.1344127",
+   "role": "primary",
+   "pdf_version": "",
+   "text": "data/cache/text/0414_Delea_2017/papers/01_Delea_2017/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": null,
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": []
+}

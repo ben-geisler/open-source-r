@@ -2,6 +2,7 @@
  "covidence_id": "414",
  "folder": "0414_Delea_2017",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Delea 2017",
  "title": "Cost-effectiveness of blinatumomab versus salvage chemotherapy in relapsed or refractory Philadelphia-chromosome-negative B-precursor acute lymphoblastic leukemia from a US payer perspective.",
  "authors": "Delea, Thomas E; Amdahl, Jordan; Boyko, Diana; Hagiwara, May; Zimmerman, Zachary F; Franklin, Janet L; Cong, Ze; Hechmati, Guy; Stein, Anthony",
@@ -15,23 +16,13 @@
  "tags": "",
  "covidence_reference_urls": "",
  "covidence_files": "Delea-2017-Cost-effectiveness of blinatumomab.pdf",
- "n_code_links": 2,
+ "n_code_links": 1,
  "n_paper_links": 1,
  "screening_notes": "A schematic of the B-GEM,\nwhich was programmed in Microsoft Excel, is presented in\nFigure 1. ; Include: \"Flexsurv, an R package for fully-parametric modeling of survival data22. \" page: 913; model is programmed in Excel, R is used to construct the EFS lines",
  "code_links": [
   {
    "covidence_id": "414",
    "role": "primary",
-   "host": "none",
-   "url": "",
-   "evidence": "agent:The economic evaluation uses the B-GEM, a partitioned survival model ... A schematic of the B-GEM, which was programmed in Microsoft Excel",
-   "status": "not_found",
-   "comment": "No code or model file is named in the article, and no repository, supplement or data-availability statement was found in the PDF (grep for code, software, supplement, appendix, github, available). The only software named is Microsoft Excel for the economic model. R (flexsurv, ref 22, Jackson C) was ",
-   "source_record": ""
-  },
-  {
-   "covidence_id": "414",
-   "role": "additional",
    "host": "none",
    "url": "",
    "evidence": "agent:The economic evaluation uses the B-GEM, a partitioned survival model ... A schematic of the B-GEM, which was programmed in Microsoft Excel",

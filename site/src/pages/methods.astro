@@ -1,0 +1,107 @@
+---
+import Base from '../layouts/Base.astro';
+import corpus from '../data/corpus.json';
+import codebook from '../data/codebook.json';
+import { site } from '../site.config.mjs';
+import { word } from '../lib/format.mjs';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const groups = [];
+for (const f of codebook.fields) {
+  const name = (f.exhibit || 'Other items').replace(/^(Table|Figure) (S?\d+): /, '');
+  let g = groups.find((x) => x.name === name);
+  if (!g) { g = { name, fields: [] }; groups.push(g); }
+  g.fields.push(f);
+}
+const ROUTE = { ai: 'Two AI extractors, then adjudication and human review', script: 'Computed by script', 'script+ai': 'Script and AI extractors, cross-checked', human: 'Done by a person' };
+const vs = corpus.value_status || {};
+const nValues = corpus.n_values || 0;
+const pct = (n) => (nValues ? `${Math.round((100 * (n || 0)) / nValues)}%` : '');
+const pilot = corpus.pilot?.per_model;
+const dual = corpus.pilot?.dual;
+---
+<Base title="Methods" description="How the catalogue was made: sources searched, how papers and code were matched, how values were extracted and checked, and what has not been done yet." current="methods">
+  <div class="band">
+    <div class="uio-app-wrapper">
+      <h1>How the catalogue was made, and how far to trust it</h1>
+      <p class="lede">{site.status}</p>
+    </div>
+  </div>
+
+  <div class="uio-app-wrapper section">
+    <div class="prose">
+      <h2 id="scope">What is included</h2>
+      <p>Decision-analytic models for health economic evaluation that are written in R and whose code is openly available, together with at least one peer-reviewed paper that used the code. A paper has to point to its code, and code has to belong to a paper.</p>
+      <p>The review identified {corpus.n_covidence} records. {corpus.merges.length} of them described a model or package that another record already covered and were merged, which leaves {corpus.n_records} records: {corpus.n_models} models and {corpus.n_frameworks} general-purpose packages, shown here as framework packages and kept out of model-level counts.</p>
+
+      <h2 id="sources">Sources searched</h2>
+    </div>
+    <table class="uio-table uio-table--zebra" style="margin-top:0">
+      <thead><tr><th>Source</th><th>Searched</th></tr></thead>
+      <tbody>{corpus.sources.map(([s, d]) => <tr><td>{s}</td><td>{d}</td></tr>)}</tbody>
+    </table>
+
+    <div class="prose">
+      <h2 id="matching">Matching papers and code</h2>
+      <p>Records came from two directions: journal articles from the literature databases, and repositories from GitHub and Zenodo. For each article the code location was taken from the paper's own statement; for each repository the papers were taken from the screening notes and the repository itself. {corpus.n_papers} papers are listed, of which {corpus.n_papers_with_text} could be read in full.</p>
+      <p>Every GitHub repository was copied at a fixed commit, shown on the record's page, so that each value can be traced to the code as it was on the day it was read.</p>
+      <p>{corpus.n_queries} questions about individual records are open, for example whether a record meets the inclusion rule or whether a paper really belongs to a repository. They are shown on the record pages and nothing has been excluded because of them.</p>
+
+      <h2 id="extraction">How values were obtained</h2>
+      <p>Each record is described by {codebook.fields.length} fields that follow the tables and figures planned for the article. A field is filled in one of three ways.</p>
+      <ul>
+        <li><strong>Computed by script.</strong> Counts and facts that need no judgement: dates, packages, licence, tests, code size, complexity, naming, similarity between code bases. Nothing in the repositories was executed.</li>
+        <li><strong>Extracted by two AI models independently.</strong> Each field was answered by Claude Haiku and by Claude Sonnet in separate sessions that could not see each other's work. Every answer had to come with a verbatim quote and its location, and a script checked that each quote occurs in the source. Where the two agreed, the value was accepted. Where they disagreed, a third session decided by going back to the source without knowing which model had given which answer.</li>
+        <li><strong>Done by a person.</strong> Running the code and reproducing the published result are not automated and have not been done yet.</li>
+      </ul>
+      {nValues > 0 && (
+        <p>Of {nValues} extracted values, {pct(vs.agreed)} were agreed by both extractors, {pct(vs.adjudicated)} were decided by adjudication and {pct(vs.unresolved)} are unresolved and shown as such.</p>
+      )}
+      <p>Human review is in progress. Until a value is marked as checked by a person, treat it as a careful first reading, not as a verified fact.</p>
+
+      {pilot && (<>
+        <h2 id="pilot">Why two different models</h2>
+        <p>Before the full run, six records were extracted four times each, twice by each model, and the disputed fields were judged against the sources without knowledge of which model had given which answer. Haiku was right on {pilot.haiku.all}% of fields and Sonnet on {pilot.sonnet.all}%. Two Haiku runs agreed on a wrong value in {dual.haiku.agree_wrong}% of fields; a Haiku and a Sonnet run did so in {dual.mixed_h1_s1.agree_wrong}%. Since only such shared errors pass unnoticed, the mixed pair was used.</p>
+        <p>The pilot covered six records and its reference answers were set by a third AI model, so these figures are an indication, not a validation.</p>
+      </>)}
+
+      <h2 id="limits">What to keep in mind</h2>
+      <ul>
+        <li>No value has been confirmed by running the code.</li>
+        <li>For framework packages the papers describe applications whose own model code is usually not in the package repository. Paper fields describe the paper; code fields describe the package.</li>
+        <li>Only one code location per record was analysed, the one marked as analysed on the record page.</li>
+        <li>Some papers were read as preprints or could not be obtained; this is noted on the record.</li>
+        <li>Counts of packages and coding habits come from pattern matching and can miss unusual code.</li>
+      </ul>
+
+      <h2 id="codebook">Definitions of every item</h2>
+      <p>Codebook version {codebook.version}. {codebook.conventions}</p>
+    </div>
+    {groups.map((g) => (
+      <details class="chart-table" style="max-width:1000px;border-top:1px solid var(--line);padding:14px 0;margin:0;font-size:18px">
+        <summary style="text-decoration:none;font-size:22px">{g.name} <span class="small muted">({g.fields.length} fields)</span></summary>
+        <table class="uio-table" style="margin:15px 0 5px;font-size:16px;width:100%">
+          <thead><tr><th style="width:22%">Field</th><th>Definition</th><th style="width:22%">How obtained</th></tr></thead>
+          <tbody>{g.fields.map((f) => (
+            <tr>
+              <td>{f.label}</td>
+              <td>{f.rule || '–'}{f.levels.length > 0 && <div class="muted" style="margin-top:6px">Answers: {f.levels.map(word).join(', ')}</div>}</td>
+              <td>{ROUTE[f.route]}</td>
+            </tr>))}
+          </tbody>
+        </table>
+      </details>
+    ))}
+
+    <div class="prose">
+      <h2 id="reuse">Reuse of the data</h2>
+      <p>The licence for the catalogue data has not been decided yet. The papers and repositories described here keep their own licences; this site links to them and does not redistribute them. Quotes are short excerpts shown as evidence for a value.</p>
+
+      <h2 id="privacy">Privacy</h2>
+      <p>The site sets no cookies and collects no personal data. The review page stores a reviewer's decisions in that browser only, until the reviewer exports or clears them.</p>
+
+      <h2 id="accessibility">Accessibility statement</h2>
+      <p>The site is built to meet WCAG 2.1 level AA: it can be used with a keyboard, every chart has a table view, and status is never shown by colour alone. It has not yet been tested with assistive technology or formally assessed. If something does not work for you, please tell us through the contact in the footer.</p>
+    </div>
+  </div>
+</Base>

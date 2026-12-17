@@ -1,10 +1,10 @@
 # Acquisition status
 
-- Records: 82
-- Complete (at least one paper PDF and code on disk): 77
+- Records: 77
+- Complete (at least one paper PDF and code on disk): 72
 - Without any paper PDF: 2
 - Without code: 3
-- Papers listed: 115, with PDF: 109, of which preprint only: 10
+- Papers listed: 108, with PDF: 104, of which preprint only: 3
 
 ## Incomplete records
 

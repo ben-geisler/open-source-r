@@ -2,6 +2,7 @@
  "covidence_id": "2377",
  "folder": "2377_Roche_descem",
  "record_type": "repo",
+ "record_class": "framework",
  "study_label": "Roche 2021",
  "title": "Roche/descem",
  "authors": "Roche",
@@ -11,11 +12,11 @@
  "pmid": "",
  "record_url": "https://github.com/Roche/descem",
  "zenodo_record": "",
- "merged_covidence_ids": "",
+ "merged_covidence_ids": "2372",
  "tags": "",
  "covidence_reference_urls": "",
  "covidence_files": "",
- "n_code_links": 1,
+ "n_code_links": 2,
  "n_paper_links": 1,
  "screening_notes": "University of Bristol Technology Assessment Group (NIHR Evidence Synthesis Programme, Project NIHR 165943). (2025). Natalizumab (Originator and Biosimilar) for Treating Highly Active Relapsing–Remitting Multiple Sclerosis After Disease-Modifying Therapy: A Multiple Technology Appraisal. NIHR Journals Library / NCBI Bookshelf (NBK624036). (Companion ISPOR presentation: Discrete event simulation and treatment sequencing cost-effectiveness model in second line highly active relapsing-remitting multiple sclerosis for a NICE Multiple Technology Appraisal).",
  "code_links": [
@@ -28,6 +29,16 @@
    "status": "downloaded",
    "comment": "record is itself the repository",
    "source_record": ""
+  },
+  {
+   "covidence_id": "2377",
+   "role": "merged",
+   "host": "github",
+   "url": "https://github.com/Roche/Global-HTA-Evidence-Open",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": "2372"
   }
  ],
  "paper_links": [
@@ -41,12 +52,12 @@
    "status": "have_pdf",
    "dir": "studies/2377_Roche_descem/papers/01_LopezManzano_2026",
    "file": "studies/2377_Roche_descem/papers/01_LopezManzano_2026/main.pdf",
-   "comment": "The screening note's citation (University of Bristol TAG, NIHR project 165943, 2025, 'A Multiple Technology Appraisal', NCBI Bookshelf NBK624036) does not match what NBK624036 is: the NCBI search snippet titles that record as the 2026 HTA 'systematic review and economic model' (same as record 2372).",
+   "comment": "The fetch script returned no_oa_pdf, but the DOI has oa_status diamond. A CC BY 4.0 publisher's PDF (version of record, 319 pages, NIHR Journals Library report) was downloaded from the University of Bristol Research Portal: https://research-information.bris.ac.uk/ws/files/495202065/3051743.pdf . pap",
    "paper_type": "economic_evaluation",
    "pdf_version": "publishedVersion",
    "paper_names_repo": "yes",
    "repo_names_paper": "no",
-   "source_record": ""
+   "source_record": "2372"
   }
  ]
 }

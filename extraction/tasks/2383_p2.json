@@ -1,0 +1,62 @@
+{
+ "task": "2383_p2",
+ "covidence_id": "2383",
+ "folder": "studies/2383_hesim_dev_hesim",
+ "record_class": "framework",
+ "title": "hesim-dev/hesim",
+ "paper_units": [
+  {
+   "id": "02_Xu_2026",
+   "doi": "10.1007/s40273-025-01578-w",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2383_hesim_dev_hesim/papers/02_Xu_2026/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "03_Zafari_2026",
+   "doi": "10.1001/jamanetworkopen.2026.27335",
+   "role": "uses_code",
+   "pdf_version": "submittedVersion",
+   "text": "data/cache/text/2383_hesim_dev_hesim/papers/03_Zafari_2026/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "04_Chen_2025",
+   "doi": "10.1007/s40273-024-01457-w",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2383_hesim_dev_hesim/papers/04_Chen_2025/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": null,
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": []
+}

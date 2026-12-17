@@ -2,6 +2,7 @@
  "covidence_id": "214",
  "folder": "0214_Green_2023",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Green 2023",
  "title": "Health Economic Evaluation Using Markov Models in R for Microsoft Excel Users: A Tutorial.",
  "authors": "Green, Nathan; Lamrock, Felicity; Naylor, Nichola; Williams, Jack; Briggs, Andrew",

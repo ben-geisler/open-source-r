@@ -2,6 +2,7 @@
  "covidence_id": "2385",
  "folder": "2385_pierucci_heemod",
  "record_type": "repo",
+ "record_class": "framework",
  "study_label": "pierucci 2015",
  "title": "pierucci/heemod",
  "authors": "pierucci",
@@ -31,7 +32,7 @@
   },
   {
    "covidence_id": "2385",
-   "role": "primary",
+   "role": "merged",
    "host": "github",
    "url": "https://github.com/aphp/heemod",
    "evidence": "record",
@@ -41,7 +42,7 @@
   },
   {
    "covidence_id": "2385",
-   "role": "primary",
+   "role": "merged",
    "host": "github",
    "url": "https://github.com/cran/heemod",
    "evidence": "record",

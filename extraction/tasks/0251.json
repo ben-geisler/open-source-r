@@ -1,0 +1,84 @@
+{
+ "task": "0251",
+ "covidence_id": "251",
+ "folder": "studies/0251_Candio_2022",
+ "record_class": "model",
+ "title": "Modelling decay in effectiveness for evaluation of behaviour change interventions: a tutorial for public health economists.",
+ "paper_units": [
+  {
+   "id": "01_Candio_2022",
+   "doi": "10.1007/s10198-021-01417-7",
+   "role": "primary",
+   "pdf_version": "",
+   "text": "data/cache/text/0251_Candio_2022/papers/01_Candio_2022/main.txt",
+   "supplement_texts": [
+    "data/cache/text/0251_Candio_2022/papers/01_Candio_2022/supplement/02__10198_2021_1417_MOESM1_ESM (1).pdf.txt"
+   ]
+  }
+ ],
+ "repo_unit": {
+  "id": "supplement_code",
+  "primary": "studies/0251_Candio_2022/repo/supplement_code",
+  "other_dirs": [],
+  "document_texts": [
+   "data/cache/text/0251_Candio_2022/repo/supplement_code/02__10198_2021_1417_MOESM1_ESM (1).pdf.txt",
+   "data/cache/text/0251_Candio_2022/repo/supplement_code/10198_2021_1417_MOESM1_ESM.docx.txt"
+  ]
+ },
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": [
+  "model_type",
+  "time_dependency",
+  "n_health_states",
+  "cycle_length",
+  "cycle_correction",
+  "survival_inputs",
+  "calibration",
+  "psa",
+  "psa_iterations",
+  "seed_set",
+  "dsa",
+  "scenario_analysis",
+  "voi",
+  "runtime",
+  "readme_purpose",
+  "readme_install",
+  "readme_run",
+  "readme_inputs",
+  "readme_outputs",
+  "readme_citation",
+  "input_data",
+  "declared_origin",
+  "template_origin",
+  "structure",
+  "paradigm",
+  "parameters",
+  "style_framework"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "task": "0104",
+ "covidence_id": "104",
+ "folder": "studies/0104_Xie_2024",
+ "record_class": "model",
+ "title": "Simplified Methods for Modelling Dependent Parameters in Health Economic Evaluations: A Tutorial.",
+ "paper_units": [
+  {
+   "id": "01_Xie_2024",
+   "doi": "10.1007/s40258-024-00874-4",
+   "role": "primary",
+   "pdf_version": "",
+   "text": "data/cache/text/0104_Xie_2024/papers/01_Xie_2024/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": {
+  "id": "supplement_code",
+  "primary": "studies/0104_Xie_2024/repo/supplement_code",
+  "other_dirs": [],
+  "document_texts": [
+   "data/cache/text/0104_Xie_2024/repo/supplement_code/40258_2024_874_MOESM1_ESM.docx.txt"
+  ]
+ },
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": [
+  "model_type",
+  "time_dependency",
+  "n_health_states",
+  "cycle_length",
+  "cycle_correction",
+  "survival_inputs",
+  "calibration",
+  "psa",
+  "psa_iterations",
+  "seed_set",
+  "dsa",
+  "scenario_analysis",
+  "voi",
+  "runtime",
+  "readme_purpose",
+  "readme_install",
+  "readme_run",
+  "readme_inputs",
+  "readme_outputs",
+  "readme_citation",
+  "input_data",
+  "declared_origin",
+  "template_origin",
+  "structure",
+  "paradigm",
+  "parameters",
+  "style_framework"
+ ]
+}

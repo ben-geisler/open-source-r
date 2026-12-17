@@ -1,0 +1,82 @@
+{
+ "task": "0096",
+ "covidence_id": "96",
+ "folder": "studies/0096_Haug_2024",
+ "record_class": "model",
+ "title": "Markov modeling for cost-effectiveness using federated health data network.",
+ "paper_units": [
+  {
+   "id": "01_Haug_2024",
+   "doi": "10.1093/jamia/ocae044",
+   "role": "primary",
+   "pdf_version": "",
+   "text": "data/cache/text/0096_Haug_2024/papers/01_Haug_2024/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": {
+  "id": "HealthInformaticsUT__HeartFailureTrajectoryCostStudy",
+  "primary": "studies/0096_Haug_2024/repo/HealthInformaticsUT__HeartFailureTrajectoryCostStudy",
+  "other_dirs": [
+   "studies/0096_Haug_2024/repo/HealthInformaticsUT__Cohort2Trajectory",
+   "studies/0096_Haug_2024/repo/HealthInformaticsUT__TrajectoryMarkovAnalysis"
+  ],
+  "document_texts": []
+ },
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": [
+  "model_type",
+  "time_dependency",
+  "n_health_states",
+  "cycle_length",
+  "cycle_correction",
+  "survival_inputs",
+  "calibration",
+  "psa",
+  "psa_iterations",
+  "seed_set",
+  "dsa",
+  "scenario_analysis",
+  "voi",
+  "runtime",
+  "readme_purpose",
+  "readme_install",
+  "readme_run",
+  "readme_inputs",
+  "readme_outputs",
+  "readme_citation",
+  "input_data",
+  "declared_origin",
+  "template_origin",
+  "structure",
+  "paradigm",
+  "parameters",
+  "style_framework"
+ ]
+}

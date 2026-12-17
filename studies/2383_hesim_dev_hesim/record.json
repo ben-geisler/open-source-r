@@ -2,6 +2,7 @@
  "covidence_id": "2383",
  "folder": "2383_hesim_dev_hesim",
  "record_type": "repo",
+ "record_class": "framework",
  "study_label": "hesim-dev 2016",
  "title": "hesim-dev/hesim",
  "authors": "hesim-dev",
@@ -31,7 +32,7 @@
   },
   {
    "covidence_id": "2383",
-   "role": "primary",
+   "role": "merged",
    "host": "github",
    "url": "https://github.com/cran/hesim",
    "evidence": "record",

@@ -33,7 +33,6 @@ covidence_id,role,host,url,evidence,status,comment,source_record
 383,primary,zenodo,https://doi.org/10.5281/zenodo.1212328,covidence_ref+fulltext,downloaded,,
 387,primary,github,https://github.com/DARTH-git/Microsimulation-tutorial,fulltext+note,downloaded,,
 414,primary,none,,"agent:The economic evaluation uses the B-GEM, a partitioned survival model ... A schematic of the B-GEM, which was programmed in Microsoft Excel",not_found,"No code or model file is named in the article, and no repository, supplement or data-availability statement was found in the PDF (grep for code, software, supplement, appendix, github, available). The only software named is Microsoft Excel for the economic model. R (flexsurv, ref 22, Jackson C) was ",
-414,additional,none,,"agent:The economic evaluation uses the B-GEM, a partitioned survival model ... A schematic of the B-GEM, which was programmed in Microsoft Excel",not_found,"No code or model file is named in the article, and no repository, supplement or data-availability statement was found in the PDF (grep for code, software, supplement, appendix, github, available). The only software named is Microsoft Excel for the economic model. R (flexsurv, ref 22, Jackson C) was ",
 428,primary,website,https://www.gla.ac.uk/media/Media_425726_smxx.zip,agent:the R commands for the illustration later in the article are available from www.gla.ac.uk/hehta/reports/cwilliams,downloaded,"Landing page https://www.gla.ac.uk/schools/healthwellbeing/research/hehta/cwilliams links the zip (HTTP 200, verified as a zip archive). The zip is an author-hosted tutorial bundle (updated 2019), not the MDM supplement. Files are unchanged; the zip was unpacked with unzip (no code was run). The tut",
 428,additional,supplement,https://journals.sagepub.com/doi/suppl/10.1177/0272989X16651869,agent:Supplementary material for this article is available on the Medical Decision Making Web site at http://journals.sagepub.com/home/mdm,blocked,The journal article and supplement pages return HTTP 403 to scripted requests (https://journals.sagepub.com/doi/10.1177/0272989X16651869 and https://journals.sagepub.com/doi/suppl/10.1177/0272989X16651869). The journal supplement could therefore not be checked. A human should open it in a browser to,
 644,primary,github,https://github.com/sophiaaguiar/vsrmodel,covidence_ref+fulltext,downloaded,,
@@ -63,29 +62,28 @@ covidence_id,role,host,url,evidence,status,comment,source_record
 2315,primary,github,https://github.com/ronhandels/IPECAD,agent:An individual patient-level version of the open-source model was developed to fit the purpose of this study.,downloaded,"Repository linked from the screening note (www.ipecad.org redirects to https://ipecadgroup.wordpress.com). The paper says it chose the IPECAD framework 'for its open-source availability', but the individual patient-level version used for this study is not described or identified in the repo. The rep",
 2338,primary,institutional,https://purl.stanford.edu/rf973hg5932,"agent:All analyses were programmed in R version 3.5.1, with input data and statistical code for replication and extension of our analysis published at https://sdr.sta",downloaded,"Downloaded from the Stanford Digital Repository object druid:rf973hg5932 via https://stacks.stanford.edu/file/druid:rf973hg5932/Archive.zip. The SDR JSON (https://purl.stanford.edu/rf973hg5932.json) lists this as the only file, and the MD5 matched. The SearchWorks page (https://searchworks.stanford.",
 2344,primary,github,https://github.com/callta/mri-screening-prostate,note+fulltext,downloaded,note points at a .jl file - check language,
-2370,primary,github,https://github.com/mclements/microsimulation,record,downloaded,record is itself the repository,
-2372,primary,github,https://github.com/Roche/Global-HTA-Evidence-Open,record,downloaded,record is itself the repository,
 2377,primary,github,https://github.com/Roche/descem,record,downloaded,record is itself the repository,
+2377,merged,github,https://github.com/Roche/Global-HTA-Evidence-Open,record,downloaded,record is itself the repository,2372
 2378,primary,github,https://github.com/ready4-dev/mimic,record,downloaded,record is itself the repository,
 2382,primary,github,https://github.com/Pechli-Lab/PLGG-Health-economic-model,record,downloaded,record is itself the repository,
 2383,primary,github,https://github.com/hesim-dev/hesim,record,downloaded,record is itself the repository,
-2383,primary,github,https://github.com/cran/hesim,record,downloaded,record is itself the repository,2405
+2383,merged,github,https://github.com/cran/hesim,record,downloaded,record is itself the repository,2405
 2385,primary,github,https://github.com/pierucci/heemod,record,downloaded,record is itself the repository,
-2385,primary,github,https://github.com/aphp/heemod,record,downloaded,record is itself the repository,2400
-2385,primary,github,https://github.com/cran/heemod,record,downloaded,record is itself the repository,2404
+2385,merged,github,https://github.com/aphp/heemod,record,downloaded,record is itself the repository,2400
+2385,merged,github,https://github.com/cran/heemod,record,downloaded,record is itself the repository,2404
 2387,primary,github,https://github.com/jihoon-jay/Microsimulation,record,downloaded,record is itself the repository,
 2391,primary,github,https://github.com/n8thangreen/VANTDET,record,downloaded,record is itself the repository,
 2393,primary,github,https://github.com/rowaniskandar/PBA,record,downloaded,record is itself the repository,
-2394,primary,github,https://github.com/HealthInformaticsUT/TrajectoryMarkovAnalysis,record,downloaded,record is itself the repository,
 2395,primary,github,https://github.com/mclements/prostata,record,downloaded,record is itself the repository,
+2395,merged,github,https://github.com/mclements/microsimulation,record,downloaded,record is itself the repository,2370
+2395,merged,github,https://github.com/Bogdasayen/prostata-exploration,record,downloaded,record is itself the repository,2399
 2398,primary,github,https://github.com/NiklausMeier/HB_CE_individualized-treatment-rules,record,downloaded,record is itself the repository,
-2399,primary,github,https://github.com/Bogdasayen/prostata-exploration,record,downloaded,record is itself the repository,
 2401,primary,github,https://github.com/PolicyAnalysisInc/heRoMod,record,downloaded,record is itself the repository,
 2407,primary,github,https://github.com/giabaio/BCEA,record,downloaded,record is itself the repository,
 2412,primary,github,https://github.com/cran/dampack,record,downloaded,record is itself the repository,
 2415,primary,github,https://github.com/ajsims1704/rdecision,record,downloaded,record is itself the repository,
 2416,primary,github,https://github.com/petedodd/HEdtree,record,downloaded,record is itself the repository,
-2417,primary,github,https://github.com/n8thangreen/HEdtree-dev,record,downloaded,record is itself the repository,
+2416,merged,github,https://github.com/n8thangreen/HEdtree-dev,record,downloaded,record is itself the repository,2417
 2429,primary,github,https://github.com/annaheath/EVSI,record,downloaded,record is itself the repository,
 2430,primary,github,https://github.com/AnGabrio/missingHE,record,downloaded,record is itself the repository,
 2440,primary,github,https://github.com/feralaes/cdx2cea,record,downloaded,record is itself the repository,

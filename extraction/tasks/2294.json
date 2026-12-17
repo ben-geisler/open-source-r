@@ -1,0 +1,48 @@
+{
+ "task": "2294",
+ "covidence_id": "2294",
+ "folder": "studies/2294_WenYe_2025",
+ "record_class": "model",
+ "title": "Cost-Effectiveness of Primary Prevention of Stroke in Type 2 Diabetes in the United States: A Microsimulation Analysis",
+ "paper_units": [
+  {
+   "id": "01_WenYe_2025",
+   "doi": "10.1007/s11606-025-10067-x",
+   "role": "primary",
+   "pdf_version": "",
+   "text": "data/cache/text/2294_WenYe_2025/papers/01_WenYe_2025/main.txt",
+   "supplement_texts": [
+    "data/cache/text/2294_WenYe_2025/papers/01_WenYe_2025/supplement/UserManual_MichiganModel_for_Diabetes_ver3.2_20240905.pdf.txt"
+   ]
+  }
+ ],
+ "repo_unit": null,
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": []
+}

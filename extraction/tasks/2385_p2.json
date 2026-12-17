@@ -1,0 +1,62 @@
+{
+ "task": "2385_p2",
+ "covidence_id": "2385",
+ "folder": "studies/2385_pierucci_heemod",
+ "record_class": "framework",
+ "title": "pierucci/heemod",
+ "paper_units": [
+  {
+   "id": "02_Mafirakureva_2021",
+   "doi": "10.1111/jvh.13422",
+   "role": "uses_code",
+   "pdf_version": "acceptedVersion",
+   "text": "data/cache/text/2385_pierucci_heemod/papers/02_Mafirakureva_2021/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "03_Shi_2021",
+   "doi": "10.21037/atm-21-4178",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2385_pierucci_heemod/papers/03_Shi_2021/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "04_Sugiura_2020",
+   "doi": "10.1186/s12913-020-05839-6",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2385_pierucci_heemod/papers/04_Sugiura_2020/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": null,
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": []
+}

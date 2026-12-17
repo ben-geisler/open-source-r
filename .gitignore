@@ -31,3 +31,15 @@ Thumbs.db
 # impeccable hook cache
 .impeccable/hook.cache.json
 .impeccable/config.local.json
+
+# Site build and test output
+site/test-results/
+site/playwright-report/
+site/.astro/
+# Extraction working files that reveal which extractor gave which answer are kept out of review
+extraction/pilot/_groups.json
+
+# Raw extractor and adjudicator output quotes author e-mail addresses from the papers; the merged, scrubbed table (extraction/values.csv) is committed instead
+extraction/raw/
+extraction/pilot/raw/
+extraction/adjudication/

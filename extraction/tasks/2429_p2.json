@@ -1,0 +1,54 @@
+{
+ "task": "2429_p2",
+ "covidence_id": "2429",
+ "folder": "studies/2429_annaheath_EVSI",
+ "record_class": "framework",
+ "title": "annaheath/EVSI",
+ "paper_units": [
+  {
+   "id": "02_Heath_2018",
+   "doi": "10.1016/j.jval.2018.05.004",
+   "role": "uses_code",
+   "pdf_version": "submittedVersion",
+   "text": "data/cache/text/2429_annaheath_EVSI/papers/02_Heath_2018/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "03_Heath_2019",
+   "doi": "10.1177/0272989x19837983",
+   "role": "uses_code",
+   "pdf_version": "submittedVersion",
+   "text": "data/cache/text/2429_annaheath_EVSI/papers/03_Heath_2019/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": null,
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": []
+}

@@ -1,0 +1,85 @@
+---
+import '../styles/tokens.css';
+import '../styles/uio.css';
+import '../styles/app.css';
+import { site } from '../site.config.mjs';
+
+interface Props { title: string; description?: string; current?: string }
+const { title, description = site.description, current = '' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const nav = [
+  { href: `${base}/`, label: 'Catalogue', key: 'catalogue' },
+  { href: `${base}/explore/`, label: 'Explore', key: 'explore' },
+  { href: `${base}/methods/`, label: 'Methods', key: 'methods' },
+  { href: `${base}/review/`, label: 'Review', key: 'review' },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === site.name ? title : `${title} | ${site.name}`}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={site.indexable ? 'index,follow' : 'noindex,nofollow'} />
+  </head>
+  <body>
+    <header>
+      <a class="uio-skip-link" href="#app-main">Skip to main content</a>
+      <div class="uio-app-header__identity uio-on-dark">
+        <div class="uio-app-wrapper">
+          <a class="uio-app-header__logo" href="https://www.uio.no/english/"><img src={`${base}/uio/uio-logo-name-en-neg.svg`} alt="uio.no" /></a>
+        </div>
+      </div>
+      <div class="uio-app-header__core">
+        <div class="uio-app-wrapper">
+          <div class="uio-app-header__name"><a href={`${base}/`}>{site.name}</a></div>
+          <button class="uio-app-header__menu-toggle" aria-expanded="false" aria-controls="app-menu"><span class="uio-sr-only">Menu</span></button>
+          <nav class="uio-app-header__menu app-nav" id="app-menu" aria-label="Sections">
+            {nav.map((n) => <a href={n.href} aria-current={n.key === current ? 'page' : undefined}>{n.label}</a>)}
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-main" tabindex="-1">
+      <slot />
+    </main>
+
+    <footer class="uio-app-footer uio-on-dark">
+      <div class="uio-app-wrapper">
+        <div class="uio-app-footer__name">{site.name}</div>
+        <div class="uio-app-footer__grid">
+          <div>
+            <h2>Terms</h2>
+            <ul>
+              <li><a href={`${base}/methods/#privacy`}>Privacy</a></li>
+              <li><a href={`${base}/methods/#accessibility`}>Accessibility statement</a></li>
+              <li><a href={`${base}/methods/#reuse`}>Reuse of the data</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Help</h2>
+            <ul>
+              <li><a href={`${base}/methods/`}>How the catalogue was made</a></li>
+              <li><a href={`${base}/methods/#codebook`}>Definitions of every item</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Contact</h2>
+            {site.repoUrl
+              ? <ul><li><a href={`${site.repoUrl}/issues`}>Report an error on GitHub</a></li></ul>
+              : <p>{site.contact}</p>}
+          </div>
+          <div>
+            <h2>Responsible unit</h2>
+            <ul><li><a href={site.unitUrl}>{site.unit}</a></li></ul>
+          </div>
+        </div>
+        <img class="uio-app-footer__logo" src={`${base}/uio/uio-logo-full-en-neg.svg`} alt="University of Oslo" />
+      </div>
+    </footer>
+    <script is:inline src={`${base}/uio/uio.js`}></script>
+    <script is:inline>window.UiO && window.UiO.init(document);</script>
+  </body>
+</html>

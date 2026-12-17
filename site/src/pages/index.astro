@@ -1,0 +1,160 @@
+---
+import Base from '../layouts/Base.astro';
+import models from '../data/models.json';
+import corpus from '../data/corpus.json';
+import { site } from '../site.config.mjs';
+import { word, parts, num } from '../lib/format.mjs';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const uniq = (key) => [...new Set(models.flatMap((m) => parts(m[key])))].filter((v) => !['not_reported', 'not_applicable', 'unclear'].includes(v)).sort((a, b) => word(a).localeCompare(word(b)));
+const types = uniq('model_type');
+const diseases = uniq('disease');
+const pkgs = [...new Set(models.flatMap((m) => m.he_packages))].sort();
+const licences = ['permissive', 'copyleft', 'creative_commons', 'none'];
+const hasValues = models.some((m) => m.has_values);
+---
+<Base title={site.name} current="catalogue">
+  <div class="band">
+    <div class="uio-app-wrapper">
+      <h1 class="wide">{corpus.n_records} open-source R models for health economic evaluation, with the evidence behind every value</h1>
+      <form class="filters" role="search" aria-label="Filter the catalogue" onsubmit="return false">
+        <div>
+          <label for="q">Search title, author, repository or package</label>
+          <input class="field" id="q" type="search" placeholder="e.g. microsimulation, Tanzania, heemod" autocomplete="off" />
+        </div>
+        <div>
+          <label for="f-type">Model type</label>
+          <select class="field" id="f-type"><option value="">All types</option>{types.map((t) => <option value={t}>{word(t)}</option>)}</select>
+        </div>
+        <div>
+          <label for="f-disease">Disease area</label>
+          <select class="field" id="f-disease"><option value="">All areas</option>{diseases.map((t) => <option value={t}>{word(t)}</option>)}</select>
+        </div>
+        <div>
+          <label for="f-pkg">Health-economics package</label>
+          <select class="field" id="f-pkg"><option value="">Any package</option>{pkgs.map((t) => <option value={t}>{t}</option>)}</select>
+        </div>
+        <div>
+          <label for="f-lic">Licence</label>
+          <select class="field" id="f-lic"><option value="">Any licence</option>{licences.map((t) => <option value={t}>{t === 'none' ? 'No licence' : word(t)}</option>)}</select>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="uio-app-wrapper section">
+    <div class="result-line">
+      <p id="count" aria-live="polite" style="margin:0"><strong>{models.length}</strong> of {models.length} records: {corpus.n_models} models and {corpus.n_frameworks} framework packages</p>
+      <p style="margin:0">
+        <label><input type="checkbox" id="f-fw" checked /> Include framework packages</label>
+        <button type="button" class="linkbutton" id="reset" hidden style="margin-left:25px">Clear filters</button>
+      </p>
+    </div>
+    {!hasValues && <p class="small muted">Model type, disease area and setting are being extracted and will appear here once two independent extractions have been compared.</p>}
+
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Catalogue of models">
+      <table class="cat" id="cat">
+        <thead>
+          <tr>
+            <th aria-sort="none"><button class="sort" data-key="label" data-type="text">Model</button></th>
+            <th aria-sort="descending" class="num"><button class="sort" data-key="year" data-type="num">Year</button></th>
+            <th aria-sort="none"><button class="sort" data-key="type" data-type="text">Model type</button></th>
+            <th aria-sort="none"><button class="sort" data-key="disease" data-type="text">Disease area</button></th>
+            <th aria-sort="none"><button class="sort" data-key="setting" data-type="text">Setting</button></th>
+            <th aria-sort="none"><button class="sort" data-key="host" data-type="text">Code</button></th>
+            <th aria-sort="none"><button class="sort" data-key="license" data-type="text">Licence</button></th>
+            <th aria-sort="none" class="num"><button class="sort" data-key="loc" data-type="num">Lines of R</button></th>
+            <th aria-sort="none" class="num"><button class="sort" data-key="updated" data-type="text">Last commit</button></th>
+          </tr>
+        </thead>
+        <tbody>
+          {[...models].sort((a, b) => Number(b.year) - Number(a.year) || a.label.localeCompare(b.label)).map((m) => (
+            <tr
+              data-label={m.label.toLowerCase()} data-year={m.year || 0} data-type={word(parts(m.model_type)[0] || '').toLowerCase()}
+              data-disease={word(m.disease).toLowerCase()} data-setting={(m.setting || '').toLowerCase()} data-host={m.host}
+              data-license={m.license} data-loc={m.loc || 0} data-updated={m.last_commit}
+              data-types={parts(m.model_type).join('|')} data-diseases={parts(m.disease).join('|')} data-pkgs={m.he_packages.join('|')} data-cls={m.cls}
+              data-text={[m.label, m.title, m.repo, m.journal, m.setting, m.he_packages.join(' '), parts(m.model_type).map(word).join(' '), word(m.disease), parts(m.intervention).map(word).join(' ')].join(' ').toLowerCase()}
+            >
+              <td class="model">
+                <a href={`${base}/models/${m.id}/`}>{m.label}</a>
+                {m.cls === 'framework' && <span class="tag tag--framework">Framework package</span>}
+                <span class="t">{m.title}</span>
+              </td>
+              <td class="num">{m.year}</td>
+              <td>{m.model_type ? parts(m.model_type).map(word).join(', ') : <span class="pending" title="Not yet extracted">–</span>}</td>
+              <td>{m.disease ? word(m.disease) : <span class="pending" title="Not yet extracted">–</span>}</td>
+              <td>{m.setting && !['not_applicable', 'not_reported'].includes(m.setting) ? m.setting : <span class="pending">–</span>}</td>
+              <td>{m.code_url ? <a href={m.code_url} rel="noopener">{word(m.host)}</a> : (m.host ? word(m.host) : <span class="pending">None found</span>)}</td>
+              <td>{m.license ? (m.license === 'none' ? 'No licence' : word(m.license)) : <span class="pending">–</span>}</td>
+              <td class="num">{num(m.loc) || <span class="pending">–</span>}</td>
+              <td class="num">{m.last_commit || <span class="pending">–</span>}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="empty" id="empty" hidden>No record matches these filters. <button type="button" class="linkbutton" id="reset2">Clear filters</button></p>
+    </div>
+    <p class="small muted" style="margin-top:15px">{site.status} Year is the year of first publication of the record's first paper. Lines of R count code lines in R, R Markdown and Quarto files at the analysed commit.</p>
+  </div>
+
+  <script>
+    const tbody = document.querySelector('#cat tbody') as HTMLElement;
+    const rows = [...tbody.querySelectorAll('tr')] as HTMLElement[];
+    const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+    const total = rows.length;
+    const ctl = { q: $('q'), type: $('f-type'), disease: $('f-disease'), pkg: $('f-pkg'), lic: $('f-lic'), fw: $('f-fw') };
+
+    function apply() {
+      const q = ctl.q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0, models = 0;
+      for (const r of rows) {
+        const d = r.dataset;
+        const ok = q.every((w) => d.text!.includes(w))
+          && (!ctl.type.value || d.types!.split('|').includes(ctl.type.value))
+          && (!ctl.disease.value || d.diseases!.split('|').includes(ctl.disease.value))
+          && (!ctl.pkg.value || d.pkgs!.split('|').includes(ctl.pkg.value))
+          && (!ctl.lic.value || d.license === ctl.lic.value)
+          && (ctl.fw.checked || d.cls !== 'framework');
+        r.hidden = !ok;
+        if (ok) { shown++; if (d.cls === 'model') models++; }
+      }
+      const filtered = q.length > 0 || !!ctl.type.value || !!ctl.disease.value || !!ctl.pkg.value || !!ctl.lic.value || !ctl.fw.checked;
+      $('count').innerHTML = `<strong>${shown}</strong> of ${total} records: ${models} models and ${shown - models} framework packages`;
+      $('reset').hidden = !filtered;
+      $('empty').hidden = shown > 0;
+      const p = new URLSearchParams();
+      if (ctl.q.value) p.set('q', ctl.q.value);
+      for (const k of ['type', 'disease', 'pkg', 'lic'] as const) if (ctl[k].value) p.set(k, ctl[k].value);
+      if (!ctl.fw.checked) p.set('fw', '0');
+      history.replaceState(null, '', p.toString() ? `?${p}` : location.pathname);
+    }
+    function reset() {
+      ctl.q.value = ''; ctl.type.value = ''; ctl.disease.value = ''; ctl.pkg.value = ''; ctl.lic.value = ''; ctl.fw.checked = true;
+      apply(); ctl.q.focus();
+    }
+    Object.values(ctl).forEach((el) => el.addEventListener('input', apply));
+    $('reset').addEventListener('click', reset);
+    $('reset2').addEventListener('click', reset);
+
+    document.querySelectorAll<HTMLButtonElement>('.sort').forEach((btn) => btn.addEventListener('click', () => {
+      const th = btn.closest('th')!;
+      const dir = th.getAttribute('aria-sort') === 'ascending' ? 'descending' : 'ascending';
+      document.querySelectorAll('#cat thead th').forEach((x) => x.setAttribute('aria-sort', 'none'));
+      th.setAttribute('aria-sort', dir);
+      const key = btn.dataset.key!, numeric = btn.dataset.type === 'num', sign = dir === 'ascending' ? 1 : -1;
+      const sorted = [...rows].sort((a, b) => {
+        const x = a.dataset[key] || '', y = b.dataset[key] || '';
+        if (!x && y) return 1; if (x && !y) return -1;   // empty values last in both directions
+        return sign * (numeric ? Number(x) - Number(y) : x.localeCompare(y)) || a.dataset.label!.localeCompare(b.dataset.label!);
+      });
+      tbody.append(...sorted);
+    }));
+
+    const p = new URLSearchParams(location.search);
+    if (p.has('q')) ctl.q.value = p.get('q')!;
+    for (const k of ['type', 'disease', 'pkg', 'lic'] as const) if (p.has(k)) ctl[k].value = p.get(k)!;
+    if (p.get('fw') === '0') ctl.fw.checked = false;
+    if ([...p.keys()].length) apply();
+  </script>
+</Base>

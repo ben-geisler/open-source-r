@@ -5,3 +5,8 @@ merged_id,into_id,reason
 2400,2385,heemod: AP-HP copy of the package whose original repository is record 2385
 2404,2385,heemod: read-only CRAN mirror of the package in record 2385
 2405,2383,hesim: read-only CRAN mirror of the package in record 2383
+2394,96,record 2394 (TrajectoryMarkovAnalysis package) has the same single paper as record 96 (Haug 2024) and is the package that study's code uses
+2372,2377,both Roche repositories are linked to the same NIHR HTA report (10.3310/GJHT1811); the report names descem (record 2377) by URL
+2417,2416,HEdtree-dev is a development copy of HEdtree (record 2416) and cites the same papers
+2370,2395,mclements/microsimulation is the simulation framework underneath the prostata model (record 2395); the two share their papers
+2399,2395,Bogdasayen/prostata-exploration is derived from mclements/prostata (record 2395); its one paper names only the upstream repository

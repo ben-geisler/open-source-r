@@ -1,0 +1,33 @@
+---
+// Horizontal bar chart for counts: one hue, every bar labelled with its value, table view included.
+// items: [{ label, value, href? }]; unit: what one count is ("code units").
+const { items, unit = 'records', total = null, caption = '', id } = Astro.props;
+const rowH = 34, labelW = 250, valueW = 70, plotW = 560;
+const max = Math.max(1, ...items.map((d) => d.value));
+const H = items.length * rowH + 10;
+const W = labelW + plotW + valueW;
+const scale = (v) => (v / max) * plotW;
+---
+<figure class="figure" id={id}>
+  <div class="chart-scroll">
+    <svg viewBox={`0 0 ${W} ${H}`} style={`min-width:520px;max-width:${W}px`} role="img" aria-label={caption}>
+      <line x1={labelW} y1="0" x2={labelW} y2={H - 6} stroke="var(--rule)" stroke-width="1" />
+      {items.map((d, i) => (
+        <g transform={`translate(0 ${i * rowH + 4})`} data-tip={`${d.label}: ${d.value} ${unit}${total ? ` of ${total}` : ''}`} tabindex="0">
+          <rect x="0" y="0" width={W} height={rowH - 2} fill="transparent" />
+          <text x={labelW - 12} y={rowH / 2 - 1} text-anchor="end" dominant-baseline="middle" font-size="16">{d.label}</text>
+          <rect x={labelW} y="4" width={Math.max(scale(d.value), 1)} height={rowH - 10} fill="var(--blue)" />
+          <text x={labelW + scale(d.value) + 8} y={rowH / 2 - 1} dominant-baseline="middle" font-size="16" class="num">{d.value}</text>
+        </g>
+      ))}
+    </svg>
+  </div>
+  <figcaption>{caption}</figcaption>
+  <details class="chart-table">
+    <summary>Show as table</summary>
+    <table class="uio-table" style="margin:15px 0 0;font-size:16px">
+      <thead><tr><th>Category</th><th>Number of {unit}</th></tr></thead>
+      <tbody>{items.map((d) => <tr><td>{d.label}</td><td class="num">{d.value}</td></tr>)}</tbody>
+    </table>
+  </details>
+</figure>

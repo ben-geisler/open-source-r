@@ -2,6 +2,7 @@
  "covidence_id": "43",
  "folder": "0043_Degeling_2025",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Degeling 2025",
  "title": "Discrete Event Simulation in R using the 'Simmer' Package for Health Economic Modelling: A Tutorial and Illustration in Colon Cancer.",
  "authors": "Degeling, Koen; Karnon, Jonathan; van de Ven, Michiel; Brennan, Alan; Koffijberg, Hendrik",

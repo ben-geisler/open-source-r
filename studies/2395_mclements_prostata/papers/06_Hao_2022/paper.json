@@ -1,0 +1,32 @@
+{
+ "doi": "10.1016/j.eururo.2021.12.021",
+ "title": "Cost-Effectiveness of the Stockholm3 Test and Magnetic Resonance Imaging in Prostate Cancer Screening: A Microsimulation Study",
+ "year": 2022,
+ "journal": "European Urology",
+ "authors": [
+  "Shuang Hao",
+  "Emelie Heintz",
+  "Ellinor Östensson",
+  "Andrea Discacciati",
+  "Fredrik Jäderling",
+  "Henrik Grönberg",
+  "Martin Eklund",
+  "Tobias Nordström",
+  "Mark Clements"
+ ],
+ "type": "article",
+ "openalex_id": "https://openalex.org/W4210449131",
+ "oa_status": "hybrid",
+ "pmid": "https://pubmed.ncbi.nlm.nih.gov/35094896",
+ "pmcid": null,
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
+ "pdf_attempts": [
+  {
+   "url": "https://www.medrxiv.org/content/medrxiv/early/2021/04/06/2021.03.31.21254617.full.pdf",
+   "result": "pdf",
+   "bytes": 412930
+  }
+ ],
+ "status": "have_pdf"
+}

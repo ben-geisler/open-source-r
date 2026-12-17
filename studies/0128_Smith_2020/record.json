@@ -2,6 +2,7 @@
  "covidence_id": "128",
  "folder": "0128_Smith_2020",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Smith 2020",
  "title": "Making health economic models Shiny: A tutorial.",
  "authors": "Smith, Robert; Schneider, Paul",

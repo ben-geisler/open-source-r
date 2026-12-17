@@ -2,6 +2,7 @@
  "covidence_id": "28",
  "folder": "0028_Lin_2026",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Lin 2026",
  "title": "Beyond the States: Developing a Discrete Event Simulation Model Using R.",
  "authors": "Lin, Ziyi; Briggs, Andrew",

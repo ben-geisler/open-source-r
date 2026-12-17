@@ -1,0 +1,213 @@
+---
+import Base from '../layouts/Base.astro';
+import Bars from '../components/Bars.astro';
+import models from '../data/models.json';
+import corpus from '../data/corpus.json';
+import { word, parts } from '../lib/format.mjs';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const withCode = models.filter((m) => m.has_code);
+const hasValues = models.some((m) => m.has_values);
+const count = (list) => { const c = new Map(); for (const x of list) c.set(x, (c.get(x) || 0) + 1); return [...c.entries()].sort((a, b) => b[1] - a[1]); };
+const SKIP = ['not_reported', 'not_applicable', 'unclear', ''];
+
+// ---- 1. Reuse checklist: records x items
+const ITEMS = [
+  ['Licence', (m) => m.license && m.license !== 'none'],
+  ['README', (m) => (m.readme === '' ? null : m.readme >= 4)],
+  ['All inputs', (m) => (m.input_data ? m.input_data === 'all' : null)],
+  ['Versions', (m) => m.versions && m.versions !== 'none'],
+  ['Environment', (m) => m.env.length > 0],
+  ['Tests', (m) => m.tests.some((t) => t === 'testthat' || t === 'tinytest')],
+  ['CI', (m) => m.tests.some((t) => t === 'github_actions' || t === 'other_ci')],
+  ['Docs', (m) => m.docs.length > 0],
+  ['Archive DOI', (m) => m.archive.length > 0],
+  ['Seed set', (m) => m.seed === 'yes'],
+];
+const grid = withCode.map((m) => { const cells = ITEMS.map(([, f]) => f(m)); return { m, cells, score: cells.filter((c) => c === true).length }; })
+  .sort((a, b) => b.score - a.score || a.m.label.localeCompare(b.m.label));
+const G = { label: 230, col: 84, row: 20, head: 34 };
+const gridW = G.label + ITEMS.length * G.col + 50, gridH = G.head + grid.length * G.row + 6;
+const colTotals = ITEMS.map((_, j) => grid.filter((g) => g.cells[j] === true).length);
+
+// ---- 2. Repository lifespans
+const t = (s) => (s ? Date.parse(s) : NaN);
+const life = withCode.filter((m) => m.created && m.last_commit).map((m) => ({ m, a: t(m.created), b: t(m.last_commit), p: t(m.published) }))
+  .sort((x, y) => (x.p || x.a) - (y.p || y.a));
+const t0 = Date.parse('2012-01-01'), t1 = Date.parse('2027-06-30');
+const L = { label: 230, plot: 760, row: 18, head: 30 };
+const lx = (v) => L.label + ((v - t0) / (t1 - t0)) * L.plot;
+const years = [2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026];
+const lifeH = L.head + life.length * L.row + 10;
+const stale = life.filter((d) => d.p && d.b < d.p + 30 * 864e5).length;
+
+// ---- 3. Bars
+const pkgBars = count(withCode.flatMap((m) => m.he_packages)).map(([label, value]) => ({ label, value }));
+const antiBars = count(withCode.flatMap((m) => m.anti)).map(([k, value]) => ({ label: word(k), value }));
+const typeBars = count(models.filter((m) => m.cls === 'model').flatMap((m) => parts(m.model_type)).filter((x) => !SKIP.includes(x))).map(([k, value]) => ({ label: word(k), value }));
+const diseaseBars = count(models.filter((m) => m.cls === 'model').map((m) => m.disease).filter((x) => !SKIP.includes(x))).map(([k, value]) => ({ label: word(k), value }));
+
+// ---- 4. Shared code: arcs between records
+const pairs = corpus.similarity.filter((s) => s.c >= 0.1).sort((a, b) => b.c - a.c);
+const order = [];
+for (const s of pairs) for (const k of [s.a, s.b]) if (!order.includes(k)) order.push(k);
+const A = { label: 250, row: 26, pad: 20 };
+const ay = (k) => A.pad + order.indexOf(k) * A.row;
+const maxSpan = Math.max(1, ...pairs.map((s) => Math.abs(ay(s.a) - ay(s.b))));
+const arcW = A.label + 40 + maxSpan / 2 + 90, arcH = A.pad * 2 + order.length * A.row;
+---
+<Base title="Explore" description="Charts of the corpus: what makes repositories reusable, how long they stay active, which packages they use and which share code." current="explore">
+  <div class="band">
+    <div class="uio-app-wrapper">
+      <h1>What the {corpus.n_code_units} code bases have in common, and where they differ</h1>
+      <p class="lede">Every chart is drawn from the same data as the catalogue and can be opened as a table.</p>
+    </div>
+  </div>
+
+  <div class="uio-app-wrapper section">
+    <section aria-labelledby="h-reuse">
+      <h2 id="h-reuse">How ready each repository is to be reused</h2>
+      <p class="prose">Ten things a new user looks for, one column each. {colTotals[0]} of {grid.length} code bases carry a licence; {colTotals[5]} have tests.{!hasValues && ' README quality and input data are still being extracted and show as dots.'}</p>
+      <ul class="legend">
+        <li><span class="swatch" style="background:var(--blue)"></span>Present</li>
+        <li><span class="swatch" style="border:1px solid var(--rule);box-sizing:border-box"></span>Absent</li>
+        <li><span class="swatch" style="display:grid;place-items:center;font-size:18px;line-height:1">·</span>Not yet assessed</li>
+      </ul>
+      <figure class="figure">
+        <div class="chart-scroll">
+          <svg viewBox={`0 0 ${gridW} ${gridH}`} style={`min-width:900px;max-width:${gridW}px`} role="img" aria-label="Matrix of code bases by ten reuse items">
+            {ITEMS.map(([name], j) => <text x={G.label + j * G.col + G.col / 2} y="14" text-anchor="middle" font-size="14" font-weight="700">{name}</text>)}
+            <line x1="0" y1={G.head - 8} x2={gridW} y2={G.head - 8} stroke="var(--dark)" stroke-width="2" />
+            {grid.map((g, i) => (
+              <g transform={`translate(0 ${G.head + i * G.row})`}>
+                <a href={`${base}/models/${g.m.id}/`}><text x="0" y={G.row / 2} dominant-baseline="middle" font-size="14">{g.m.label.length > 28 ? g.m.label.slice(0, 27) + '…' : g.m.label}</text></a>
+                {g.cells.map((c, j) => c === null
+                  ? <text x={G.label + j * G.col + G.col / 2} y={G.row / 2} text-anchor="middle" dominant-baseline="middle" font-size="16" fill="var(--ink-muted)" data-tip={`${g.m.label}: ${ITEMS[j][0]} not yet assessed`}>·</text>
+                  : <rect x={G.label + j * G.col + G.col / 2 - 7} y={G.row / 2 - 7} width="14" height="14" fill={c ? 'var(--blue)' : 'none'} stroke={c ? 'var(--blue)' : 'var(--rule)'} stroke-width="1"
+                      data-tip={`${g.m.label}: ${ITEMS[j][0]} ${c ? 'present' : 'absent'}`} />)}
+                <text x={G.label + ITEMS.length * G.col + 12} y={G.row / 2} dominant-baseline="middle" font-size="14" class="num">{g.score}</text>
+              </g>
+            ))}
+          </svg>
+        </div>
+        <figcaption>One row per code base, ordered by the number of items present (right-hand column). README: at least four of six elements. Versions: R or package versions declared. Environment: renv lockfile, DESCRIPTION or Docker. CI: continuous integration. Select a name to open the record.</figcaption>
+        <details class="chart-table">
+          <summary>Show as table</summary>
+          <div class="chart-scroll"><table class="uio-table" style="margin:15px 0 0;font-size:14px">
+            <thead><tr><th>Code base</th>{ITEMS.map(([n]) => <th>{n}</th>)}<th>Present</th></tr></thead>
+            <tbody>{grid.map((g) => <tr><td>{g.m.label}</td>{g.cells.map((c) => <td>{c === null ? 'not assessed' : c ? 'yes' : 'no'}</td>)}<td class="num">{g.score}</td></tr>)}</tbody>
+          </table></div>
+        </details>
+      </figure>
+    </section>
+
+    <section aria-labelledby="h-life">
+      <h2 id="h-life">How long repositories stay active</h2>
+      <p class="prose">Each line runs from the day a repository was created to its last commit. The diamond marks the first paper. {stale} of {life.filter((d) => d.p).length} repositories saw no commit later than a month after publication.</p>
+      <ul class="legend">
+        <li><svg width="34" height="14" aria-hidden="true"><line x1="0" y1="7" x2="34" y2="7" stroke="var(--blue)" stroke-width="3" /></svg>Created to last commit</li>
+        <li><svg width="14" height="14" aria-hidden="true"><path d="M7 0 14 7 7 14 0 7Z" fill="var(--orange)" stroke="var(--ink)" stroke-width="1" /></svg>First paper published</li>
+      </ul>
+      <figure class="figure">
+        <div class="chart-scroll">
+          <svg viewBox={`0 0 ${L.label + L.plot + 30} ${lifeH}`} style={`min-width:900px;max-width:${L.label + L.plot + 30}px`} role="img" aria-label="Range chart of repository activity against publication date">
+            {years.map((y) => (<g>
+              <line x1={lx(Date.parse(`${y}-01-01`))} y1={L.head - 8} x2={lx(Date.parse(`${y}-01-01`))} y2={lifeH} stroke="var(--line)" stroke-width="1" />
+              <text x={lx(Date.parse(`${y}-01-01`))} y="14" text-anchor="middle" font-size="14">{y}</text>
+            </g>))}
+            {life.map((d, i) => (
+              <g transform={`translate(0 ${L.head + i * L.row})`} data-tip={`${d.m.label}: created ${d.m.created}, last commit ${d.m.last_commit}${d.m.published ? `, first paper ${d.m.published}` : ''}`}>
+                <rect x="0" y="0" width={L.label + L.plot + 30} height={L.row} fill="transparent" />
+                <a href={`${base}/models/${d.m.id}/`}><text x="0" y={L.row / 2} dominant-baseline="middle" font-size="14">{d.m.label.length > 28 ? d.m.label.slice(0, 27) + '…' : d.m.label}</text></a>
+                <line x1={lx(Math.max(d.a, t0))} y1={L.row / 2} x2={Math.max(lx(d.b), lx(Math.max(d.a, t0)) + 3)} y2={L.row / 2} stroke="var(--blue)" stroke-width="3" />
+                {d.p && d.p >= t0 && <path d={`M${lx(d.p)} ${L.row / 2 - 6} l6 6 -6 6 -6 -6Z`} fill="var(--orange)" stroke="var(--ink)" stroke-width="1" />}
+              </g>
+            ))}
+          </svg>
+        </div>
+        <figcaption>GitHub repositories only, ordered by publication date. Creation date is from GitHub; the last commit is the newest one at the commit analysed in December 2026.</figcaption>
+        <details class="chart-table">
+          <summary>Show as table</summary>
+          <table class="uio-table" style="margin:15px 0 0;font-size:14px">
+            <thead><tr><th>Code base</th><th>Created</th><th>First paper</th><th>Last commit</th><th>Commits after publication</th></tr></thead>
+            <tbody>{life.map((d) => <tr><td>{d.m.label}</td><td class="num">{d.m.created}</td><td class="num">{d.m.published}</td><td class="num">{d.m.last_commit}</td><td class="num">{d.m.commits_after}</td></tr>)}</tbody>
+          </table>
+        </details>
+      </figure>
+    </section>
+
+    {hasValues && typeBars.length > 0 && (
+      <section aria-labelledby="h-types">
+        <h2 id="h-types">What kinds of model are shared</h2>
+        <Bars items={typeBars} unit="models" total={corpus.n_models} caption="Model type as implemented in the code, or as described in the paper where no code could be read. A hybrid model counts under each of its types. Framework packages are left out." />
+        {diseaseBars.length > 0 && <Bars items={diseaseBars} unit="models" total={corpus.n_models} caption="Disease area by ICD-10 chapter of the condition evaluated in the record's first paper. Tutorials with a hypothetical example are left out." />}
+      </section>
+    )}
+
+    <section aria-labelledby="h-pkg">
+      <h2 id="h-pkg">Which health-economics packages the code uses</h2>
+      <Bars items={pkgBars} unit="code bases" total={withCode.length} caption="Packages loaded or called in the code, from a fixed list of nine health-economics packages. A code base can use several." />
+    </section>
+
+    <section aria-labelledby="h-anti">
+      <h2 id="h-anti">Habits that get in the way of running someone else's code</h2>
+      <Bars items={antiBars} unit="code bases" total={withCode.length} caption="Code bases with at least one occurrence outside comments. Absolute paths are quoted paths starting at a drive, a home folder or a network share." />
+    </section>
+
+    <section aria-labelledby="h-shared">
+      <h2 id="h-shared">Which code bases share code</h2>
+      <p class="prose">An arc joins two code bases when at least a tenth of the smaller one also appears in the other, after comments, numbers and strings are removed. Thicker arcs mean a larger share.</p>
+      <figure class="figure">
+        <div class="chart-scroll">
+          <svg viewBox={`0 0 ${arcW} ${arcH}`} style={`min-width:560px;max-width:${arcW}px`} role="img" aria-label="Arc diagram of code shared between code bases">
+            {pairs.map((s) => { const y1 = ay(s.a), y2 = ay(s.b), r = Math.abs(y2 - y1) / 2; return (
+              <path d={`M${A.label + 30} ${Math.min(y1, y2)} A ${r} ${r} 0 0 1 ${A.label + 30} ${Math.max(y1, y2)}`} fill="none" stroke="var(--blue)" stroke-opacity="0.75" stroke-width={1 + s.c * 9}
+                data-tip={`${corpus.labels[s.a]} and ${corpus.labels[s.b]}: ${Math.round(s.c * 100)}% of the smaller code base is shared`} />); })}
+            {order.map((k) => (
+              <g transform={`translate(0 ${ay(k)})`}>
+                <a href={`${base}/models/${k}/`}><text x={A.label} y="0" text-anchor="end" dominant-baseline="middle" font-size="15">{corpus.labels[k]}</text></a>
+                <rect x={A.label + 24} y="-6" width="12" height="12" fill="var(--dark)" />
+              </g>
+            ))}
+          </svg>
+        </div>
+        <figcaption>{pairs.length} pairs among {order.length} code bases. Code is compared as overlapping runs of six tokens; shared boilerplate such as common plotting calls contributes to small shares.</figcaption>
+        <details class="chart-table">
+          <summary>Show as table</summary>
+          <table class="uio-table" style="margin:15px 0 0;font-size:16px">
+            <thead><tr><th>Code base</th><th>Code base</th><th>Share of the smaller one</th></tr></thead>
+            <tbody>{pairs.map((s) => <tr><td>{corpus.labels[s.a]}</td><td>{corpus.labels[s.b]}</td><td class="num">{Math.round(s.c * 100)}%</td></tr>)}</tbody>
+          </table>
+        </details>
+      </figure>
+    </section>
+
+    <section aria-labelledby="h-groups">
+      <h2 id="h-groups">Groups behind more than one record</h2>
+      <p class="prose">Records are grouped when their first papers share at least one author. The largest groups are the teams behind the DARTH tutorials and the Excel-to-R tutorials.</p>
+      <ul class="plain-list prose" style="max-width:900px">
+        {corpus.author_groups.map((g) => (
+          <li><strong>{g.records.length} records</strong>
+            <div>{g.records.map((r, i) => <>{i > 0 && ', '}<a href={`${base}/models/${r}/`}>{corpus.labels[r]}</a></>)}</div>
+            {corpus.recurring_authors.some((a) => a.records.some((r) => g.records.includes(r))) &&
+              <div class="small muted">Shared authors include {corpus.recurring_authors.filter((a) => a.records.some((r) => g.records.includes(r))).slice(0, 6).map((a) => a.name).join(', ')}</div>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  <div id="tip" role="status" hidden style="position:fixed;z-index:5;max-width:320px;padding:8px 12px;background:var(--dark);color:var(--on-dark);font-size:14px;pointer-events:none"></div>
+  <script>
+    const tip = document.getElementById('tip')!;
+    const show = (el: Element, x: number, y: number) => {
+      tip.textContent = el.getAttribute('data-tip'); tip.hidden = false;
+      const w = tip.offsetWidth, h = tip.offsetHeight;
+      tip.style.left = `${Math.min(window.innerWidth - w - 8, Math.max(8, x + 14))}px`;
+      tip.style.top = `${y + h + 24 > window.innerHeight ? y - h - 12 : y + 16}px`;
+    };
+    document.addEventListener('pointermove', (e) => { const el = (e.target as Element).closest?.('[data-tip]'); if (el) show(el, e.clientX, e.clientY); else tip.hidden = true; });
+    document.addEventListener('focusin', (e) => { const el = (e.target as Element).closest?.('[data-tip]'); if (el) { const r = el.getBoundingClientRect(); show(el, r.left, r.bottom); } });
+    document.addEventListener('focusout', () => { tip.hidden = true; });
+  </script>
+</Base>

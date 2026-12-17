@@ -2,6 +2,7 @@
  "covidence_id": "30",
  "folder": "0030_Peeters_2026",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Peeters 2026",
  "title": "Developing, updating and validating DepMod 2.0: an R-based decision-analytic model for the cost-effectiveness of depression interventions.",
  "authors": "Peeters, Stijn B; Thielen, Frederick W; Wijnen, Ben F M",

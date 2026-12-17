@@ -1,0 +1,85 @@
+{
+ "per_extractor": {
+  "h1": {
+   "paper": 96.5,
+   "repo": 96.3,
+   "all": 96.4,
+   "n": 306
+  },
+  "h2": {
+   "paper": 95.1,
+   "repo": 96.9,
+   "all": 96.1,
+   "n": 306
+  },
+  "s1": {
+   "paper": 99.3,
+   "repo": 99.4,
+   "all": 99.3,
+   "n": 306
+  },
+  "s2": {
+   "paper": 98.6,
+   "repo": 98.1,
+   "all": 98.4,
+   "n": 306
+  }
+ },
+ "per_model": {
+  "haiku": {
+   "paper": 95.8,
+   "repo": 96.6,
+   "all": 96.2
+  },
+  "sonnet": {
+   "paper": 99.0,
+   "repo": 98.8,
+   "all": 98.9
+  }
+ },
+ "agreement": {
+  "h1-h2": 90.5,
+  "h1-s1": 88.2,
+  "h1-s2": 87.3,
+  "h2-s1": 87.9,
+  "h2-s2": 85.6,
+  "s1-s2": 92.5
+ },
+ "checks": {
+  "h1": {
+   "ok": 99.3,
+   "note_only": 0.3,
+   "bad_value": 0.3
+  },
+  "h2": {
+   "ok": 99.7,
+   "note_only": 0.3
+  },
+  "s1": {
+   "ok": 98.0,
+   "note_only": 2.0
+  },
+  "s2": {
+   "ok": 96.7,
+   "note_only": 3.3
+  }
+ },
+ "unadjudicated_answers": 0,
+ "dual": {
+  "haiku": {
+   "agree_correct": 88.2,
+   "disagree_or_missing": 9.5,
+   "agree_wrong": 2.3
+  },
+  "sonnet": {
+   "agree_correct": 92.2,
+   "disagree_or_missing": 7.5,
+   "agree_wrong": 0.3
+  },
+  "mixed_h1_s1": {
+   "agree_correct": 87.9,
+   "disagree_or_missing": 11.8,
+   "agree_wrong": 0.3
+  }
+ }
+}

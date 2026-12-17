@@ -1,0 +1,187 @@
+---
+import Base from '../layouts/Base.astro';
+import models from '../data/models.json';
+import codebook from '../data/codebook.json';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const list = [...models].sort((a, b) => Number(a.id) - Number(b.id));
+const defs = Object.fromEntries(codebook.fields.map((f) => [f.key, { label: f.label, rule: f.rule, levels: f.levels, type: f.type }]));
+---
+<Base title="Review" description="Check extracted values against their evidence. Decisions are stored in this browser and exported as a file." current="review">
+  <div class="band band--green">
+    <div class="uio-app-wrapper">
+      <h1>Check the extracted values against their evidence</h1>
+      <p class="lede">For each value, read the quote, open the source if you need to, and say whether the value is right. Your decisions stay in this browser until you export them.</p>
+      <div class="filters filters--3">
+        <div>
+          <label for="rec">Record</label>
+          <select class="field" id="rec">
+            <option value="">Choose a record</option>
+            {list.map((m) => <option value={m.id} disabled={!m.has_values}>{m.id} · {m.label}{m.has_values ? '' : ' (nothing extracted yet)'}</option>)}
+          </select>
+        </div>
+        <div>
+          <label for="who">Your initials</label>
+          <input class="field" id="who" type="text" maxlength="8" autocomplete="off" />
+        </div>
+        <div>
+          <label for="show">Show</label>
+          <select class="field" id="show">
+            <option value="all">All values</option>
+            <option value="todo">Not yet checked by me</option>
+            <option value="flag">Adjudicated or unresolved</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="review-bar uio-on-dark">
+    <div class="uio-app-wrapper">
+      <span id="progress" aria-live="polite">No record chosen</span>
+      <span>
+        <button type="button" class="btn btn--light" id="export">Export my decisions (CSV)</button>
+        <button type="button" class="linkbutton" id="clear" style="margin-left:20px">Clear decisions for this record</button>
+      </span>
+    </div>
+  </div>
+
+  <div class="uio-app-wrapper section">
+    <div id="out">
+      <div class="prose" style="margin-top:35px">
+        <h2 style="margin-top:0">How to review</h2>
+        <ul>
+          <li>Choose a record and enter your initials, so that exported decisions can be told apart.</li>
+          <li><strong>Right</strong>: the value follows from the quote and the definition. <strong>Wrong</strong>: give the value you would enter. <strong>Unsure</strong>: say what is unclear.</li>
+          <li>Start with the values marked adjudicated or unresolved; that is where the two extractors disagreed.</li>
+          <li>Export when you are done and send the file to the review lead. Nothing is uploaded.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script define:vars={{ base, defs }}>
+    window.__review = { base, defs };
+  </script>
+  <script>
+    type Dec = { decision: string; corrected: string; comment: string; reviewer: string; at: string; value: string };
+    const { base, defs } = (window as any).__review as { base: string; defs: Record<string, { label: string; rule: string; levels: string[]; type: string }> };
+    const KEY = 'osr-review-v1';
+    const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+    const store: Record<string, Dec> = JSON.parse(localStorage.getItem(KEY) || '{}');
+    const save = () => localStorage.setItem(KEY, JSON.stringify(store));
+    const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+    const fmt = (v: unknown) => (Array.isArray(v) ? v.join(', ') : typeof v === 'boolean' ? (v ? 'yes' : 'no') : String(v ?? ''));
+    const STATUS: Record<string, string> = { agreed: 'Two extractors agreed', adjudicated: 'Adjudicated', unresolved: 'Unresolved', single: 'One extractor only' };
+    let current: any = null;
+    $('who').value = localStorage.getItem(KEY + '-who') || '';
+    $('who').addEventListener('input', () => localStorage.setItem(KEY + '-who', $('who').value.trim()));
+
+    function link(u: any, loc: string) {
+      if (u.unit === 'repo' && u.repo && u.commit) {
+        const m = loc.match(/^(.+?):(\d+)/);
+        if (m && !/\.(docx|pdf)/.test(m[1])) return `https://github.com/${u.repo}/blob/${u.commit}/${m[1].split('/').map(encodeURIComponent).join('/')}#L${m[2]}`;
+      }
+      return u.unit === 'paper' && u.doi ? `https://doi.org/${u.doi}` : '';
+    }
+
+    function render() {
+      const out = $('out');
+      if (!current) return;
+      const mode = $('show').value;
+      let total = 0, done = 0, html = '';
+      for (const u of current.units) {
+        let rows = '';
+        for (const [key, f] of Object.entries<any>(u.fields)) {
+          if (f.status === 'computed') continue;
+          const id = `${current.id}|${u.unit}|${u.unit_id}|${key}`;
+          const d = store[id];
+          total++; if (d) done++;
+          if (mode === 'todo' && d) continue;
+          if (mode === 'flag' && !['adjudicated', 'unresolved', 'single'].includes(f.status)) continue;
+          const def = defs[key] || { label: key, rule: '', levels: [], type: 'text' };
+          const href = f.location ? link(u, f.location) : '';
+          rows += `<div class="rv" data-id="${esc(id)}" data-value="${esc(fmt(f.value))}">
+            <div>
+              <h4>${esc(def.label)}</h4>
+              <p class="val">${esc(fmt(f.value))}</p>
+              ${f.quote ? `<blockquote>“${esc(f.quote)}”</blockquote>` : ''}
+              <p class="small" style="margin:0 0 6px"><span class="status status--${f.status === 'single' ? 'adjudicated' : esc(f.status)}">${esc(STATUS[f.status] || f.status)}</span>
+                ${f.location ? ` · ${href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(f.location)}</a>` : esc(f.location)}` : ''}</p>
+              ${f.note ? `<p class="small" style="margin:0 0 6px">${esc(f.note)}</p>` : ''}
+              <details class="small muted"><summary>Definition</summary><p style="margin:6px 0 0">${esc(def.rule)}${def.levels.length ? ` Answers: ${esc(def.levels.join(', '))}.` : ''}</p></details>
+            </div>
+            <div>
+              <div class="choice" role="group" aria-label="Decision for ${esc(def.label)}">
+                ${['right', 'wrong', 'unsure'].map((c) => `<button type="button" data-choice="${c}" aria-pressed="${d?.decision === c}">${c[0].toUpperCase() + c.slice(1)}</button>`).join('')}
+              </div>
+              <input type="text" data-f="corrected" aria-label="Corrected value for ${esc(def.label)}" placeholder="Corrected value" value="${esc(d?.corrected || '')}" ${d?.decision === 'wrong' ? '' : 'hidden'} />
+              <textarea data-f="comment" rows="2" aria-label="Comment on ${esc(def.label)}" placeholder="Comment (optional)" ${d ? '' : 'hidden'}>${esc(d?.comment || '')}</textarea>
+            </div>
+          </div>`;
+        }
+        if (rows) html += `<h2 style="margin-top:35px">${esc(u.name)}</h2>${rows}`;
+      }
+      out.innerHTML = html || '<p class="empty">Nothing to show with this filter.</p>';
+      $('progress').textContent = `${current.id} · ${current.label}: ${done} of ${total} values checked by you`;
+    }
+
+    async function load(id: string) {
+      if (!id) return;
+      $('progress').textContent = 'Loading…';
+      try {
+        const r = await fetch(`${base}/data/${id}.json`);
+        if (!r.ok) throw new Error(String(r.status));
+        current = await r.json();
+        history.replaceState(null, '', `?record=${id}`);
+        render();
+      } catch {
+        $('out').innerHTML = '<p class="empty">This record could not be loaded. Check your connection and choose it again.</p>';
+        $('progress').textContent = 'Could not load the record';
+      }
+    }
+
+    $('rec').addEventListener('change', () => load($('rec').value));
+    $('show').addEventListener('change', render);
+    $('out').addEventListener('click', (e) => {
+      const b = (e.target as Element).closest<HTMLButtonElement>('button[data-choice]');
+      if (!b) return;
+      const row = b.closest<HTMLElement>('.rv')!;
+      const id = row.dataset.id!;
+      const same = store[id]?.decision === b.dataset.choice;
+      if (same) delete store[id];
+      else store[id] = { decision: b.dataset.choice!, corrected: store[id]?.corrected || '', comment: store[id]?.comment || '', reviewer: $('who').value.trim(), at: new Date().toISOString(), value: row.dataset.value! };
+      save();
+      row.querySelectorAll('button[data-choice]').forEach((x) => x.setAttribute('aria-pressed', String(!same && x === b)));
+      (row.querySelector('[data-f="corrected"]') as HTMLElement).hidden = same || b.dataset.choice !== 'wrong';
+      (row.querySelector('[data-f="comment"]') as HTMLElement).hidden = same;
+      const n = Object.keys(store).filter((k) => k.startsWith(current.id + '|')).length;
+      $('progress').textContent = $('progress').textContent!.replace(/: \d+ of/, `: ${n} of`);
+    });
+    $('out').addEventListener('input', (e) => {
+      const el = e.target as HTMLInputElement;
+      const row = el.closest<HTMLElement>('.rv');
+      if (!row || !el.dataset.f || !store[row.dataset.id!]) return;
+      (store[row.dataset.id!] as any)[el.dataset.f] = el.value;
+      save();
+    });
+    $('clear').addEventListener('click', () => {
+      if (!current) return;
+      for (const k of Object.keys(store)) if (k.startsWith(current.id + '|')) delete store[k];
+      save(); render();
+    });
+    $('export').addEventListener('click', () => {
+      const q = (s: unknown) => `"${String(s ?? '').replace(/"/g, '""')}"`;
+      const lines = ['record,unit,unit_id,key,extracted_value,decision,corrected_value,comment,reviewer,decided_at'];
+      for (const [id, d] of Object.entries(store)) lines.push([...id.split('|'), d.value, d.decision, d.corrected, d.comment, d.reviewer, d.at].map(q).join(','));
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv' }));
+      a.download = `review_${($('who').value.trim() || 'reviewer')}_${new Date().toISOString().slice(0, 10)}.csv`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+
+    const pre = new URLSearchParams(location.search).get('record');
+    if (pre) { $('rec').value = pre; if ($('rec').value === pre) load(pre); }
+  </script>
+</Base>

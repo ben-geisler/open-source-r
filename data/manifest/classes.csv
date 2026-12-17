@@ -1,0 +1,11 @@
+covidence_id,record_class,reason
+2377,framework,Roche/descem: discrete-event simulation package (merged with the Roche Global-HTA-Evidence-Open collection)
+2383,framework,hesim: general-purpose modelling package
+2385,framework,heemod: general-purpose Markov modelling package
+2401,framework,heRoMod: modelling engine behind the HERO web application
+2407,framework,BCEA: post-processing of cost-effectiveness results
+2412,framework,dampack: decision-analytic modelling utilities
+2415,framework,rdecision: decision-tree and Markov modelling package
+2416,framework,HEdtree: decision-tree helper package
+2429,framework,EVSI: value-of-information package
+2430,framework,missingHE: missing-data methods for trial-based evaluations

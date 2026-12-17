@@ -21,8 +21,8 @@
  "oa_status": "hybrid",
  "pmid": "https://pubmed.ncbi.nlm.nih.gov/40665795",
  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/12375846",
- "pdf_source": null,
- "pdf_version": null,
+ "pdf_source": "publisher site via institutional access (browser)",
+ "pdf_version": "publishedVersion",
  "pdf_attempts": [
   {
    "url": "https://europepmc.org/backend/ptpmcrender.fcgi?accid=12375846&blobtype=pdf",
@@ -33,5 +33,5 @@
    "result": "error:HTTP Error 403: Forbidden"
   }
  ],
- "status": "no_oa_pdf"
+ "status": "have_pdf"
 }

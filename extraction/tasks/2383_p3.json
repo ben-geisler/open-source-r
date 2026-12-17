@@ -1,0 +1,46 @@
+{
+ "task": "2383_p3",
+ "covidence_id": "2383",
+ "folder": "studies/2383_hesim_dev_hesim",
+ "record_class": "framework",
+ "title": "hesim-dev/hesim",
+ "paper_units": [
+  {
+   "id": "05_Zhang_2026",
+   "doi": "10.1371/journal.pone.0341154",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2383_hesim_dev_hesim/papers/05_Zhang_2026/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": null,
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": []
+}

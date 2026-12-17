@@ -1,0 +1,81 @@
+{
+ "task": "0028",
+ "covidence_id": "28",
+ "folder": "studies/0028_Lin_2026",
+ "record_class": "model",
+ "title": "Beyond the States: Developing a Discrete Event Simulation Model Using R.",
+ "paper_units": [
+  {
+   "id": "01_Lin_2026",
+   "doi": "10.1007/s40273-025-01560-6",
+   "role": "primary",
+   "pdf_version": "",
+   "text": "data/cache/text/0028_Lin_2026/papers/01_Lin_2026/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": {
+  "id": "LSHTM-GHECO__SCVPM-DES",
+  "primary": "studies/0028_Lin_2026/repo/LSHTM-GHECO__SCVPM-DES",
+  "other_dirs": [
+   "studies/0028_Lin_2026/repo/yiqiaoxin__CVDmodel"
+  ],
+  "document_texts": []
+ },
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": [
+  "model_type",
+  "time_dependency",
+  "n_health_states",
+  "cycle_length",
+  "cycle_correction",
+  "survival_inputs",
+  "calibration",
+  "psa",
+  "psa_iterations",
+  "seed_set",
+  "dsa",
+  "scenario_analysis",
+  "voi",
+  "runtime",
+  "readme_purpose",
+  "readme_install",
+  "readme_run",
+  "readme_inputs",
+  "readme_outputs",
+  "readme_citation",
+  "input_data",
+  "declared_origin",
+  "template_origin",
+  "structure",
+  "paradigm",
+  "parameters",
+  "style_framework"
+ ]
+}

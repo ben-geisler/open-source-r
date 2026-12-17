@@ -1,0 +1,643 @@
+{
+"n_covidence": 88,
+"n_records": 77,
+"n_models": 67,
+"n_frameworks": 10,
+"n_papers": 114,
+"n_papers_with_text": 104,
+"n_code_units": 74,
+"n_queries": 24,
+"queries_by_kind": {
+"eligibility": 8,
+"link": 7,
+"unit_of_analysis": 1,
+"missing_file": 4,
+"code_form": 3,
+"merge_candidate": 1
+},
+"merges": [
+{
+"merged_id": "2442",
+"into_id": "735",
+"reason": "record 2442 is the GitHub repository of the paper in record 735"
+},
+{
+"merged_id": "2379",
+"into_id": "2292",
+"reason": "record 2379 is the GitHub repository of the paper in record 2292"
+},
+{
+"merged_id": "2390",
+"into_id": "159",
+"reason": "record 2390 is the GitHub repository of the paper in record 159"
+},
+{
+"merged_id": "2400",
+"into_id": "2385",
+"reason": "heemod: AP-HP copy of the package whose original repository is record 2385"
+},
+{
+"merged_id": "2404",
+"into_id": "2385",
+"reason": "heemod: read-only CRAN mirror of the package in record 2385"
+},
+{
+"merged_id": "2405",
+"into_id": "2383",
+"reason": "hesim: read-only CRAN mirror of the package in record 2383"
+},
+{
+"merged_id": "2394",
+"into_id": "96",
+"reason": "record 2394 (TrajectoryMarkovAnalysis package) has the same single paper as record 96 (Haug 2024) and is the package that study's code uses"
+},
+{
+"merged_id": "2372",
+"into_id": "2377",
+"reason": "both Roche repositories are linked to the same NIHR HTA report (10.3310/GJHT1811); the report names descem (record 2377) by URL"
+},
+{
+"merged_id": "2417",
+"into_id": "2416",
+"reason": "HEdtree-dev is a development copy of HEdtree (record 2416) and cites the same papers"
+},
+{
+"merged_id": "2370",
+"into_id": "2395",
+"reason": "mclements/microsimulation is the simulation framework underneath the prostata model (record 2395); the two share their papers"
+},
+{
+"merged_id": "2399",
+"into_id": "2395",
+"reason": "Bogdasayen/prostata-exploration is derived from mclements/prostata (record 2395); its one paper names only the upstream repository"
+}
+],
+"value_status": {},
+"n_values": 0,
+"similarity": [
+{
+"a": "159",
+"b": "2398",
+"j": 1.0,
+"c": 1.0
+},
+{
+"a": "218",
+"b": "221",
+"j": 0.6062,
+"c": 0.917
+},
+{
+"a": "2385",
+"b": "2401",
+"j": 0.3558,
+"c": 0.6609
+},
+{
+"a": "134",
+"b": "214",
+"j": 0.2529,
+"c": 0.5222
+},
+{
+"a": "221",
+"b": "2412",
+"j": 0.199,
+"c": 0.4366
+},
+{
+"a": "218",
+"b": "2412",
+"j": 0.1668,
+"c": 0.306
+},
+{
+"a": "428",
+"b": "862",
+"j": 0.1233,
+"c": 0.2333
+},
+{
+"a": "218",
+"b": "2187",
+"j": 0.0676,
+"c": 0.2273
+},
+{
+"a": "221",
+"b": "2187",
+"j": 0.0839,
+"c": 0.2175
+},
+{
+"a": "387",
+"b": "2387",
+"j": 0.0565,
+"c": 0.209
+},
+{
+"a": "134",
+"b": "221",
+"j": 0.0389,
+"c": 0.1745
+},
+{
+"a": "218",
+"b": "2440",
+"j": 0.0693,
+"c": 0.1699
+},
+{
+"a": "134",
+"b": "218",
+"j": 0.0263,
+"c": 0.1599
+},
+{
+"a": "2187",
+"b": "2412",
+"j": 0.0372,
+"c": 0.1417
+},
+{
+"a": "221",
+"b": "2440",
+"j": 0.0691,
+"c": 0.1378
+},
+{
+"a": "306",
+"b": "2302",
+"j": 0.0101,
+"c": 0.1301
+},
+{
+"a": "128",
+"b": "2302",
+"j": 0.0084,
+"c": 0.1054
+},
+{
+"a": "387",
+"b": "2302",
+"j": 0.0107,
+"c": 0.097
+},
+{
+"a": "218",
+"b": "306",
+"j": 0.0136,
+"c": 0.0953
+},
+{
+"a": "662",
+"b": "2412",
+"j": 0.0405,
+"c": 0.0941
+},
+{
+"a": "221",
+"b": "662",
+"j": 0.0266,
+"c": 0.0856
+},
+{
+"a": "221",
+"b": "2302",
+"j": 0.023,
+"c": 0.0856
+},
+{
+"a": "2412",
+"b": "2440",
+"j": 0.03,
+"c": 0.0829
+},
+{
+"a": "387",
+"b": "2382",
+"j": 0.0215,
+"c": 0.0808
+},
+{
+"a": "306",
+"b": "2440",
+"j": 0.0172,
+"c": 0.0805
+}
+],
+"labels": {
+"9": "Schouw 2026",
+"28": "Lin 2026",
+"30": "Peeters 2026",
+"43": "Degeling 2025",
+"48": "Zhou 2025",
+"70": "Mustaffa 2025",
+"96": "Haug 2024",
+"104": "Xie 2024",
+"128": "Smith 2020",
+"134": "Kouame 2025",
+"149": "You 2024",
+"159": "Meier 2024",
+"161": "Reason 2024",
+"167": "Wright 2023",
+"173": "Lin 2023",
+"176": "Shah 2023",
+"210": "Naylor 2023",
+"214": "Green 2023",
+"218": "Alarid‐Escudero 2023a",
+"221": "Alarid‐Escudero 2023b",
+"251": "Candio 2022",
+"271": "Wilson 2021",
+"306": "Krijkamp 2020",
+"324": "Ramos 2020",
+"344": "Snowsill 2019",
+"357": "Sadatsafavi 2019",
+"383": "Hirst 2018",
+"387": "Krijkamp 2018",
+"414": "Delea 2017",
+"428": "Williams 2017",
+"644": "Borges 2026",
+"662": "Briody 2026",
+"681": "Changalucha 2026",
+"735": "Chen 2025a",
+"758": "You 2025",
+"806": "Green 2025",
+"840": "Lim 2025",
+"862": "Chen 2025b",
+"895": "Kelemen 2024",
+"1018": "Emes 2023",
+"1181": "Seo 2021",
+"1667": "Hawkins 2005",
+"1903": "Mocellin 2026",
+"2185": "Hale 2023",
+"2187": "Bilancia 2025",
+"2231": "Shi 2023",
+"2239": "Tian 2024",
+"2292": "Handels 2026",
+"2294": "Ye 2025",
+"2298": "Soeteman 2020",
+"2302": "Dijk 2022",
+"2315": "Handels 2023",
+"2338": "Weyant 2021",
+"2344": "Callender 2025",
+"2377": "descem",
+"2378": "mimic",
+"2382": "PLGG-Health-economic-model",
+"2383": "hesim",
+"2385": "heemod",
+"2387": "Microsimulation",
+"2391": "VANTDET",
+"2393": "PBA",
+"2395": "prostata",
+"2398": "HB_CE_individualized-treatment-rules",
+"2401": "heRoMod",
+"2407": "BCEA",
+"2412": "dampack",
+"2415": "rdecision",
+"2416": "HEdtree",
+"2429": "EVSI",
+"2430": "missingHE",
+"2440": "cdx2cea",
+"2443": "CEA_of_TDXd_",
+"2444": "cea_gwnipt",
+"2445": "PartSA_repHTA",
+"2446": "AF-rhythmcontrol",
+"2448": "cost-effectiveness-analysis"
+},
+"author_groups": [
+{
+"group": "G01",
+"records": [
+"104",
+"218",
+"221",
+"306",
+"387",
+"2298",
+"2302",
+"2382",
+"2440",
+"2443"
+]
+},
+{
+"group": "G02",
+"records": [
+"210",
+"214",
+"383",
+"428",
+"806",
+"1018",
+"2391",
+"2407",
+"2429"
+]
+},
+{
+"group": "G03",
+"records": [
+"43",
+"2378"
+]
+},
+{
+"group": "G04",
+"records": [
+"149",
+"758"
+]
+},
+{
+"group": "G05",
+"records": [
+"159",
+"2398"
+]
+},
+{
+"group": "G06",
+"records": [
+"173",
+"662"
+]
+},
+{
+"group": "G07",
+"records": [
+"862",
+"2395"
+]
+},
+{
+"group": "G08",
+"records": [
+"2292",
+"2315"
+]
+}
+],
+"recurring_authors": [
+{
+"name": "Fernando Alarid‐Escudero",
+"n": 6,
+"records": [
+"218",
+"221",
+"306",
+"387",
+"2440",
+"2443"
+]
+},
+{
+"name": "Eline Krijkamp",
+"n": 5,
+"records": [
+"218",
+"221",
+"306",
+"387",
+"2302"
+]
+},
+{
+"name": "Hawre J. Jalal",
+"n": 5,
+"records": [
+"218",
+"221",
+"306",
+"387",
+"2298"
+]
+},
+{
+"name": "M. G. Myriam Hunink",
+"n": 5,
+"records": [
+"218",
+"221",
+"306",
+"387",
+"2302"
+]
+},
+{
+"name": "Nathan Green",
+"n": 5,
+"records": [
+"210",
+"214",
+"806",
+"2391",
+"2407"
+]
+},
+{
+"name": "Petros Pechlivanoglou",
+"n": 5,
+"records": [
+"218",
+"221",
+"306",
+"387",
+"2382"
+]
+},
+{
+"name": "Eva A. Enns",
+"n": 4,
+"records": [
+"218",
+"221",
+"306",
+"387"
+]
+},
+{
+"name": "Alan Yang",
+"n": 3,
+"records": [
+"218",
+"221",
+"306"
+]
+},
+{
+"name": "Andrew H. Briggs",
+"n": 3,
+"records": [
+"210",
+"214",
+"428"
+]
+},
+{
+"name": "Gianluca Baio",
+"n": 3,
+"records": [
+"383",
+"2407",
+"2429"
+]
+},
+{
+"name": "Nichola R. Naylor",
+"n": 3,
+"records": [
+"210",
+"214",
+"1018"
+]
+},
+{
+"name": "Anna Heath",
+"n": 2,
+"records": [
+"2407",
+"2429"
+]
+},
+{
+"name": "Caicong You",
+"n": 2,
+"records": [
+"149",
+"758"
+]
+},
+{
+"name": "Felicity Lamrock",
+"n": 2,
+"records": [
+"210",
+"214"
+]
+},
+{
+"name": "James F. O’Mahony",
+"n": 2,
+"records": [
+"173",
+"662"
+]
+}
+],
+"sources": [
+[
+"MEDLINE (Ovid)",
+"27 April 2026"
+],
+[
+"Embase (Ovid)",
+"27 April 2026"
+],
+[
+"Web of Science (all databases except MEDLINE)",
+"20 April 2026"
+],
+[
+"GitHub (API script)",
+"20 April 2026"
+],
+[
+"Zenodo",
+"1 March 2026, rerun 17 May 2026"
+],
+[
+"OpenAIRE",
+"14 April 2026"
+],
+[
+"OSF",
+"5 May 2026 (no relevant hits)"
+]
+],
+"pilot": {
+"per_extractor": {
+"h1": {
+"paper": 96.5,
+"repo": 96.3,
+"all": 96.4,
+"n": 306
+},
+"h2": {
+"paper": 95.1,
+"repo": 96.9,
+"all": 96.1,
+"n": 306
+},
+"s1": {
+"paper": 99.3,
+"repo": 99.4,
+"all": 99.3,
+"n": 306
+},
+"s2": {
+"paper": 98.6,
+"repo": 98.1,
+"all": 98.4,
+"n": 306
+}
+},
+"per_model": {
+"haiku": {
+"paper": 95.8,
+"repo": 96.6,
+"all": 96.2
+},
+"sonnet": {
+"paper": 99.0,
+"repo": 98.8,
+"all": 98.9
+}
+},
+"agreement": {
+"h1-h2": 90.5,
+"h1-s1": 88.2,
+"h1-s2": 87.3,
+"h2-s1": 87.9,
+"h2-s2": 85.6,
+"s1-s2": 92.5
+},
+"checks": {
+"h1": {
+"ok": 99.3,
+"note_only": 0.3,
+"bad_value": 0.3
+},
+"h2": {
+"ok": 99.7,
+"note_only": 0.3
+},
+"s1": {
+"ok": 98.0,
+"note_only": 2.0
+},
+"s2": {
+"ok": 96.7,
+"note_only": 3.3
+}
+},
+"unadjudicated_answers": 0,
+"dual": {
+"haiku": {
+"agree_correct": 88.2,
+"disagree_or_missing": 9.5,
+"agree_wrong": 2.3
+},
+"sonnet": {
+"agree_correct": 92.2,
+"disagree_or_missing": 7.5,
+"agree_wrong": 0.3
+},
+"mixed_h1_s1": {
+"agree_correct": 87.9,
+"disagree_or_missing": 11.8,
+"agree_wrong": 0.3
+}
+}
+}
+}

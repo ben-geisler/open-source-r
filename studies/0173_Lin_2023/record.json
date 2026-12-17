@@ -2,6 +2,7 @@
  "covidence_id": "173",
  "folder": "0173_Lin_2023",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Lin 2023",
  "title": "A Simple Cost-Effectiveness Model of Screening: An Open-Source Teaching and Research Tool Coded in R.",
  "authors": "Lin, Yi-Shu; O'Mahony, James F; van Rosmalen, Joost",

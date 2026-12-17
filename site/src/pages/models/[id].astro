@@ -1,0 +1,161 @@
+---
+import Base from '../../layouts/Base.astro';
+import Value from '../../components/Value.astro';
+import details from '../../data/details.json';
+import codebook from '../../data/codebook.json';
+import corpus from '../../data/corpus.json';
+import { word, show } from '../../lib/format.mjs';
+
+export function getStaticPaths() {
+  return Object.keys(details).map((id) => ({ params: { id } }));
+}
+const { id } = Astro.params;
+const d = details[id];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const p1 = d.papers[0];
+const prim = d.code.find((c) => c.role === 'primary') || d.code[0];
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+// Group the codebook by exhibit, in item order.
+const exhibits = [];
+for (const f of codebook.fields) {
+  const name = f.exhibit || 'Other items';
+  let e = exhibits.find((x) => x.name === name);
+  if (!e) { e = { name, rows: [] }; exhibits.push(e); }
+  const both = f.unit.includes('paper') && f.unit.includes('repo');
+  for (const unit of f.unit) {
+    const src = unit === 'paper' ? (p1?.fields || {}) : unit === 'repo' ? d.repo_fields : {};
+    const ai = src[f.key];
+    const comp = d.computed[f.key];
+    e.rows.push({ f, unit, label: f.label + (both ? (unit === 'paper' ? ' (paper)' : ' (code)') : ''), v: ai || comp || null, cross: ai && comp ? comp : null });
+  }
+}
+const srcLink = (unit, loc) => {
+  if (!loc) return null;
+  if (unit === 'repo' && prim?.repo && prim.commit) {
+    const m = loc.match(/^(.+?):(\d+)/);
+    if (m && !m[1].includes('.docx') && !m[1].includes('.pdf')) return `https://github.com/${prim.repo}/blob/${prim.commit}/${m[1].split('/').map(encodeURIComponent).join('/')}#L${m[2]}`;
+  }
+  if (unit === 'paper' && p1?.doi) return `https://doi.org/${p1.doi}`;
+  return null;
+};
+const extraPapers = d.papers.slice(1);
+const paperKeys = codebook.fields.filter((f) => f.unit.includes('paper') && f.route !== 'script');
+---
+<Base title={d.label} description={d.title} current="catalogue">
+  <div class="band band--tone">
+    <div class="uio-app-wrapper">
+      <p class="crumb"><a href={`${base}/`}>Catalogue</a> / Record {d.id}</p>
+      <h1>{d.label}</h1>
+      <p class="lede">{d.title}</p>
+      <ul class="meta">
+        <li>{d.cls === 'framework' ? 'Framework package' : 'Model'}</li>
+        {p1?.journal && <li>{p1.journal}{p1.year ? `, ${p1.year}` : ''}</li>}
+        <li>{d.papers.length} {d.papers.length === 1 ? 'paper' : 'papers'}</li>
+        {prim?.url && <li><a href={prim.url} rel="noopener">{prim.repo || word(prim.host)}</a></li>}
+        {d.merged.length > 0 && <li>Includes Covidence records {d.merged.join(', ')}</li>}
+      </ul>
+    </div>
+  </div>
+
+  <div class="uio-app-wrapper section">
+    <div class="cols">
+      <div>
+        {d.queries.length > 0 && (
+          <section aria-labelledby="h-queries">
+            <h2 id="h-queries">Open questions about this record</h2>
+            {d.queries.map((q) => <div class="query"><strong>{q.query}</strong>{q.evidence}</div>)}
+          </section>
+        )}
+
+        <section aria-labelledby="h-papers">
+          <h2 id="h-papers">Papers</h2>
+          <ul class="plain-list prose" style="max-width:900px">
+            {d.papers.map((p) => (
+              <li>
+                {p.doi ? <a href={`https://doi.org/${p.doi}`} rel="noopener">{p.title}</a> : p.title}
+                <div class="small muted">
+                  {[p.first_author && `${p.first_author}${Number(p.n_authors) > 1 ? ' et al.' : ''}`, p.journal, p.year].filter(Boolean).join(' · ')}
+                  {p.role === 'primary' ? ' · paper of this record' : p.role === 'uses_code' ? ' · uses this code' : ''}
+                  {!p.have_text && ' · full text not obtained'}
+                  {p.version === 'submittedVersion' && ' · read as preprint'}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section aria-labelledby="h-code">
+          <h2 id="h-code">Code</h2>
+          {d.code.length === 0 && <p>No code location was found for this record.</p>}
+          <ul class="plain-list prose" style="max-width:900px">
+            {d.code.map((c) => (
+              <li>
+                {c.url ? <a href={c.url} rel="noopener">{c.repo || c.url.replace(/^https?:\/\//, '')}</a> : <span>{word(c.host)}</span>}
+                <div class="small muted">
+                  {[word(c.host), c.role === 'primary' ? 'analysed' : c.role, c.status === 'downloaded' ? null : c.status.replace(/_/g, ' ')].filter(Boolean).join(' · ')}
+                  {c.commit && <> · commit <a href={`https://github.com/${c.repo}/tree/${c.commit}`} rel="noopener"><code>{c.commit.slice(0, 10)}</code></a>, read {c.accessed}</>}
+                </div>
+                {c.comment && <div class="small">{c.comment}</div>}
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {exhibits.map((e) => (
+          <section aria-labelledby={`h-${slug(e.name)}`}>
+            <h2 id={`h-${slug(e.name)}`}>{e.name.replace(/^(Table|Figure) (S?\d+): /, '')}</h2>
+            <div class="values">
+              {e.rows.map((r) => <Value label={r.label} field={r.f} v={r.v} cross={r.cross} link={r.v ? srcLink(r.unit, r.v.location) : null} />)}
+            </div>
+          </section>
+        ))}
+
+        {extraPapers.length > 0 && (
+          <section aria-labelledby="h-more">
+            <h2 id="h-more">Other papers that used this code</h2>
+            {extraPapers.map((p) => (
+              <details class="chart-table" style="margin-bottom:20px">
+                <summary>{p.first_author} {p.year}: {p.title}</summary>
+                {Object.keys(p.fields).length === 0
+                  ? <p class="small muted" style="margin-top:10px">{p.have_text ? 'Not yet extracted.' : 'Full text not obtained, so nothing was extracted.'}</p>
+                  : <div class="values" style="margin-top:15px">{paperKeys.map((f) => <Value label={f.label} field={f} v={p.fields[f.key] || null} cross={null} link={p.doi ? `https://doi.org/${p.doi}` : null} />)}</div>}
+              </details>
+            ))}
+          </section>
+        )}
+
+        {d.similar.length > 0 && (
+          <section aria-labelledby="h-similar">
+            <h2 id="h-similar">Records with similar code</h2>
+            <ul class="plain-list prose">
+              {d.similar.map((s) => (
+                <li><a href={`${base}/models/${s.other}/`}>{corpus.labels[s.other]}</a>
+                  <span class="small muted"> · {Math.round(s.containment * 100)}% of the smaller code base is shared</span></li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <ol>
+          {d.queries.length > 0 && <li><a href="#h-queries">Open questions</a></li>}
+          <li><a href="#h-papers">Papers</a></li>
+          <li><a href="#h-code">Code</a></li>
+          {exhibits.map((e) => <li><a href={`#h-${slug(e.name)}`}>{e.name.replace(/^(Table|Figure) (S?\d+): /, '')}</a></li>)}
+        </ol>
+        <p style="margin-top:20px"><a href={`${base}/review/?record=${d.id}`}>Review this record</a></p>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll<HTMLButtonElement>('.vrow__head:not([disabled])').forEach((b) => b.addEventListener('click', () => {
+      const row = b.closest('.vrow')!;
+      const open = row.toggleAttribute('data-open');
+      b.setAttribute('aria-expanded', String(open));
+    }));
+  </script>
+</Base>

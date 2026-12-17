@@ -1,0 +1,62 @@
+{
+ "task": "2430_p2",
+ "covidence_id": "2430",
+ "folder": "studies/2430_AnGabrio_missingHE",
+ "record_class": "framework",
+ "title": "AnGabrio/missingHE",
+ "paper_units": [
+  {
+   "id": "04_Gabrio_2020",
+   "doi": "10.1111/rssa.12522",
+   "role": "uses_code",
+   "pdf_version": "submittedVersion",
+   "text": "data/cache/text/2430_AnGabrio_missingHE/papers/04_Gabrio_2020/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "05_Hassiotis_2014",
+   "doi": "10.1186/s12888-014-0219-6",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2430_AnGabrio_missingHE/papers/05_Hassiotis_2014/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "06_Bailey_2016",
+   "doi": "10.3310/hta20910",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2430_AnGabrio_missingHE/papers/06_Bailey_2016/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": null,
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": []
+}

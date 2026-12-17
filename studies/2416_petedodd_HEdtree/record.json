@@ -2,6 +2,7 @@
  "covidence_id": "2416",
  "folder": "2416_petedodd_HEdtree",
  "record_type": "repo",
+ "record_class": "framework",
  "study_label": "petedodd 2017",
  "title": "petedodd/HEdtree",
  "authors": "petedodd",
@@ -11,11 +12,11 @@
  "pmid": "",
  "record_url": "https://github.com/petedodd/HEdtree",
  "zenodo_record": "",
- "merged_covidence_ids": "",
+ "merged_covidence_ids": "2417",
  "tags": "",
  "covidence_reference_urls": "",
  "covidence_files": "",
- "n_code_links": 1,
+ "n_code_links": 2,
  "n_paper_links": 3,
  "screening_notes": "“Xpert Ultra stool testing to diagnose tuberculosis in children in Ethiopia and Indonesia.” BMJ Open, 2022. DOI: 10.1136/bmjopen-2021-058388. “Cost-effectiveness of integrating paediatric tuberculosis services into child healthcare services in Africa.” BMJ Global Health, 2024. DOI: 10.1136/bmjgh-2024-016416. “Cost-effectiveness of community-based household tuberculosis contact management for children in Cameroon and Uganda.”",
  "code_links": [
@@ -28,6 +29,16 @@
    "status": "downloaded",
    "comment": "record is itself the repository",
    "source_record": ""
+  },
+  {
+   "covidence_id": "2416",
+   "role": "merged",
+   "host": "github",
+   "url": "https://github.com/n8thangreen/HEdtree-dev",
+   "evidence": "record",
+   "status": "downloaded",
+   "comment": "record is itself the repository",
+   "source_record": "2417"
   }
  ],
  "paper_links": [
@@ -46,7 +57,7 @@
    "pdf_version": "publishedVersion",
    "paper_names_repo": "yes",
    "repo_names_paper": "no",
-   "source_record": ""
+   "source_record": "2417"
   },
   {
    "covidence_id": "2416",
@@ -63,7 +74,7 @@
    "pdf_version": "publishedVersion",
    "paper_names_repo": "yes",
    "repo_names_paper": "no",
-   "source_record": ""
+   "source_record": "2417"
   },
   {
    "covidence_id": "2416",

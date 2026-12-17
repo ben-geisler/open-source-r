@@ -95,6 +95,8 @@ def main():
             if l["covidence_id"] == src_id:
                 l["source_record"] = l.get("source_record") or src_id
                 l["covidence_id"] = dst_id
+                if l["role"] == "primary":
+                    l["role"] = "merged"  # the surviving record keeps exactly one primary code location
         for l in plinks:
             if l["covidence_id"] == src_id:
                 l["source_record"] = l.get("source_record") or src_id
@@ -110,7 +112,7 @@ def main():
 
     # de-duplicate
     seen, cl = set(), []
-    for l in clinks:
+    for l in sorted(clinks, key=lambda l: bool(l.get("source_record"))):
         key = (l["covidence_id"], (l["url"] or l["comment"]).lower().rstrip("/"))
         if key in seen:
             continue

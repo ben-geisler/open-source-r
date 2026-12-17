@@ -53,28 +53,23 @@ covidence_id,folder,record_type,papers_listed,papers_with_pdf,papers_missing_pdf
 2315,2315_HandelsRon_2023,paper,1,1,0,0,1,ronhandels__IPECAD,yes
 2338,2338_ChristopherWeyant_2021,paper,1,1,0,0,1,stanford_rf973hg5932,yes
 2344,2344_ThomasCallender_2025,paper,1,1,0,0,1,callta__mri-screening-prostate,yes
-2370,2370_mclements_microsimulation,repo,3,3,0,1,1,mclements__microsimulation,yes
-2372,2372_Roche_Global_HTA_Evidence_Open,repo,1,1,0,0,1,Roche__Global-HTA-Evidence-Open,yes
-2377,2377_Roche_descem,repo,1,1,0,0,1,Roche__descem,yes
-2378,2378_ready4_dev_mimic,repo,1,1,0,1,1,ready4-dev__mimic,yes
+2377,2377_Roche_descem,repo,1,1,0,0,2,Roche__Global-HTA-Evidence-Open; Roche__descem,yes
+2378,2378_ready4_dev_mimic,repo,1,1,0,0,1,ready4-dev__mimic,yes
 2382,2382_Pechli_Lab_PLGG_Health_economic_model,repo,1,1,0,0,1,Pechli-Lab__PLGG-Health-economic-model,yes
-2383,2383_hesim_dev_hesim,repo,5,5,0,1,2,cran__hesim; hesim-dev__hesim,yes
-2385,2385_pierucci_heemod,repo,10,9,1,1,3,aphp__heemod; cran__heemod; pierucci__heemod,yes
+2383,2383_hesim_dev_hesim,repo,5,5,0,0,2,cran__hesim; hesim-dev__hesim,yes
+2385,2385_pierucci_heemod,repo,10,10,0,0,3,aphp__heemod; cran__heemod; pierucci__heemod,yes
 2387,2387_jihoon_jay_Microsimulation,repo,1,1,0,0,1,jihoon-jay__Microsimulation,yes
 2391,2391_n8thangreen_VANTDET,repo,1,0,1,0,1,n8thangreen__VANTDET,no
 2393,2393_rowaniskandar_PBA,repo,1,1,0,0,1,rowaniskandar__PBA,yes
-2394,2394_HealthInformaticsUT_TrajectoryMarkovAnalysis,repo,1,1,0,0,1,HealthInformaticsUT__TrajectoryMarkovAnalysis,yes
-2395,2395_mclements_prostata,repo,5,4,1,0,1,mclements__prostata,yes
+2395,2395_mclements_prostata,repo,6,6,0,0,3,Bogdasayen__prostata-exploration; mclements__microsimulation; mclements__prostata,yes
 2398,2398_NiklausMeier_HB_CE_individualized_treatment_rules,repo,1,1,0,0,1,NiklausMeier__HB_CE_individualized-treatment-rules,yes
-2399,2399_Bogdasayen_prostata_exploration,repo,1,1,0,0,1,Bogdasayen__prostata-exploration,yes
 2401,2401_PolicyAnalysisInc_heRoMod,repo,1,1,0,0,1,PolicyAnalysisInc__heRoMod,yes
 2407,2407_giabaio_BCEA,repo,2,1,1,0,1,giabaio__BCEA,yes
 2412,2412_cran_dampack,repo,5,4,1,1,1,cran__dampack,yes
 2415,2415_ajsims1704_rdecision,repo,2,2,0,0,1,ajsims1704__rdecision,yes
-2416,2416_petedodd_HEdtree,repo,3,3,0,1,1,petedodd__HEdtree,yes
-2417,2417_n8thangreen_HEdtree_dev,repo,2,2,0,0,1,n8thangreen__HEdtree-dev,yes
-2429,2429_annaheath_EVSI,repo,3,3,0,3,1,annaheath__EVSI,yes
-2430,2430_AnGabrio_missingHE,repo,4,4,0,1,1,AnGabrio__missingHE,yes
+2416,2416_petedodd_HEdtree,repo,3,3,0,0,2,n8thangreen__HEdtree-dev; petedodd__HEdtree,yes
+2429,2429_annaheath_EVSI,repo,3,3,0,2,1,annaheath__EVSI,yes
+2430,2430_AnGabrio_missingHE,repo,4,4,0,0,1,AnGabrio__missingHE,yes
 2440,2440_feralaes_cdx2cea,repo,1,1,0,0,1,feralaes__cdx2cea,yes
 2443,2443_MrJimb0_CEA_of_TDXd,repo,1,1,0,0,1,MrJimb0__CEA_of_TDXd_,yes
 2444,2444_lisannevps_cea_gwnipt,repo,1,1,0,0,1,lisannevps__cea_gwnipt,yes

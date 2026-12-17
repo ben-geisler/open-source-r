@@ -2,6 +2,7 @@
  "covidence_id": "96",
  "folder": "0096_Haug_2024",
  "record_type": "paper",
+ "record_class": "model",
  "study_label": "Haug 2024",
  "title": "Markov modeling for cost-effectiveness using federated health data network.",
  "authors": "Haug, Markus; Oja, Marek; Pajusalu, Maarja; Mooses, Kerli; Reisberg, Sulev; Vilo, Jaak; Gimenez, Antonio Fernandez; Falconer, Thomas; Danilovic, Ana; Maljkovic, Filip; Dawoud, Dalia; Kolde, Raivo",
@@ -11,7 +12,7 @@
  "pmid": "38472144",
  "record_url": "",
  "zenodo_record": "",
- "merged_covidence_ids": "",
+ "merged_covidence_ids": "2394",
  "tags": "snowboarding 🏂",
  "covidence_reference_urls": "",
  "covidence_files": "Haug-2024-Markov modeling for cost-effectivene.pdf",
@@ -62,11 +63,11 @@
    "dir": "studies/0096_Haug_2024/papers/01_Haug_2024",
    "file": "studies/0096_Haug_2024/papers/01_Haug_2024/main.pdf",
    "comment": "",
-   "paper_type": "",
+   "paper_type": "economic_evaluation",
    "pdf_version": "",
-   "paper_names_repo": "",
-   "repo_names_paper": "",
-   "source_record": ""
+   "paper_names_repo": "not_checked",
+   "repo_names_paper": "yes",
+   "source_record": "2394"
   }
  ]
 }

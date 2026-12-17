@@ -1,0 +1,62 @@
+{
+ "task": "2395_p2",
+ "covidence_id": "2395",
+ "folder": "studies/2395_mclements_prostata",
+ "record_class": "model",
+ "title": "mclements/prostata",
+ "paper_units": [
+  {
+   "id": "02_Muchadeyi_2025",
+   "doi": "10.1002/ijc.35513",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2395_mclements_prostata/papers/02_Muchadeyi_2025/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "03_Dixon_2026",
+   "doi": "10.1007/s10198-026-01969-6",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2395_mclements_prostata/papers/03_Dixon_2026/main.txt",
+   "supplement_texts": []
+  },
+  {
+   "id": "04_Hao_2021",
+   "doi": "10.1016/j.jval.2021.06.001",
+   "role": "uses_code",
+   "pdf_version": "publishedVersion",
+   "text": "data/cache/text/2395_mclements_prostata/papers/04_Hao_2021/main.txt",
+   "supplement_texts": []
+  }
+ ],
+ "repo_unit": null,
+ "paper_fields": [
+  "corr_country",
+  "sector",
+  "sectors_all",
+  "funding",
+  "disciplines",
+  "disease_area",
+  "intervention_type",
+  "setting_country",
+  "analysis_type",
+  "perspective",
+  "outcome_measure",
+  "time_horizon_type",
+  "time_horizon",
+  "n_strategies",
+  "cheers_cited",
+  "model_type",
+  "n_health_states",
+  "cycle_length",
+  "calibration",
+  "dsa",
+  "scenario_analysis",
+  "runtime",
+  "declared_origin",
+  "code_location_stated",
+  "code_host"
+ ],
+ "repo_fields": []
+}

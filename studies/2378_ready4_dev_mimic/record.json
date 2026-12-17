@@ -2,6 +2,7 @@
  "covidence_id": "2378",
  "folder": "2378_ready4_dev_mimic",
  "record_type": "repo",
+ "record_class": "model",
  "study_label": "ready4-dev 2025",
  "title": "ready4-dev/mimic",
  "authors": "ready4-dev",

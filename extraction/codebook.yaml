@@ -1,0 +1,717 @@
+# Codebook for the 65 extraction items (data/raw/extraction_items.xlsx)
+# DRAFT v0.2, 17 December 2026: for sign-off by the review lead.
+# v0.2 tightens the rules that the pilot (extraction/pilot/) showed to be ambiguous; see docs/pilot.md.
+#
+# One entry per FIELD. An item of the sheet can have several fields (item 1 has
+# country and income group). `item` is the number in the sheet.
+#
+# unit    paper  = answered once per paper (from the paper and its supplements)
+#         repo   = answered once per code unit (the record's primary code location)
+#         record = answered once per study folder
+# route   ai       = extracted by two independent AI extractors, adjudicated, reviewed by a human
+#         script   = computed; no judgement
+#         script+ai = computed, and also asked of the AI extractors as a cross-check
+#         human    = done by a person only
+# type    single | multi | integer | number | text | boolean
+#
+# Values that are always allowed in AI fields, in addition to the listed levels:
+#   not_reported    the source was searched and does not say
+#   not_applicable  the question does not apply to this unit (give the reason in `note`)
+#   unclear         the source says something that cannot be mapped to a level (explain in `note`)
+# Every AI value needs a verbatim quote and a location, except not_reported /
+# not_applicable and "none"/"no" answers, which need a `note` saying where the
+# extractor looked.
+
+version: 0.2
+
+conventions: >
+  Code inside an `if (FALSE) { ... }` block counts as present in the repository
+  (it is a common way to keep run-by-hand analyses); say so in `note`.
+  Commented-out code does not count. Vignettes and examples count for a
+  framework package, tests do not. Text values are written as short as
+  possible: a URL, a number with unit, a name; never a whole sentence.
+
+fields:
+
+# ------------------------------------------------------------------ Table 1: provenance
+- key: corr_country
+  item: 1
+  label: Country of the corresponding author
+  unit: paper
+  route: ai
+  type: text
+  rule: >
+    Country of the corresponding author's first-listed affiliation, in English
+    (e.g. "United Kingdom", "China", "Netherlands"). If no corresponding author
+    is marked, use the first author. Two corresponding authors in different
+    countries: take the first one listed and name the other in `note`.
+
+- key: corr_income_group
+  item: 1
+  label: World Bank income group of that country
+  unit: paper
+  route: script
+  type: single
+  levels: [high, upper_middle, lower_middle, low]
+  rule: Looked up from corr_country in the World Bank classification for the publication year.
+
+- key: sector
+  item: 2
+  label: Sector of the corresponding author's institution
+  unit: paper
+  route: ai
+  type: single
+  levels: [academia, government_or_hta, industry, consultancy, nonprofit]
+  rule: >
+    academia = university, university hospital, academic research institute.
+    government_or_hta = ministry, public health agency, HTA body, public payer.
+    industry = manufacturer of drugs, devices or diagnostics.
+    consultancy = commercial research or consulting firm, contract research organisation.
+    nonprofit = NGO, foundation, international organisation.
+    Judge from the affiliation as printed; do not use outside knowledge.
+
+- key: sectors_all
+  item: 2
+  label: All sectors among the author affiliations
+  unit: paper
+  route: ai
+  type: multi
+  levels: [academia, government_or_hta, industry, consultancy, nonprofit]
+  rule: Every sector that at least one author affiliation belongs to. Same definitions as `sector`.
+
+- key: funding
+  item: 3
+  label: Funding source
+  unit: paper
+  route: ai
+  type: multi
+  levels: [public, industry, foundation, none]
+  rule: >
+    From the funding statement (also acknowledgements and disclosures).
+    public = government, research council, EU, NIH/NIHR, public university funds.
+    industry = a company funded the study (not merely employed an author).
+    foundation = charity, philanthropic or patient organisation.
+    none = the paper states that no funding was received.
+    No funding statement at all = not_reported. Several sources: list all.
+    A company that only employs or pays the salary of an author is not
+    industry funding. Public hospitals and universities are public whatever
+    their name (an "NHS Foundation Trust" is not a foundation).
+
+- key: n_authors
+  item: 4
+  label: Number of authors
+  unit: paper
+  route: script
+  type: integer
+  rule: From bibliographic metadata (OpenAlex/Crossref), checked against the Covidence export.
+
+- key: disciplines
+  item: 4
+  label: Disciplines represented in the author team, where discernible
+  unit: paper
+  route: ai
+  type: multi
+  levels: [health_economics, clinical_medicine, epidemiology_public_health, statistics, computer_science, pharmacy, other]
+  rule: >
+    Only from department, institute or degree information printed in the paper
+    (e.g. "Department of Health Economics", "School of Pharmacy", "Biostatistics
+    Unit", "Department of Oncology"). Do not infer from author names or from
+    the topic. Nothing discernible = not_reported.
+
+- key: recurring_group
+  item: 5
+  label: Group behind two or more included models
+  unit: record
+  route: script
+  type: text
+  rule: Authors (ORCID or OpenAlex author id) and institutions that appear in two or more records; reported as a cluster id.
+
+- key: repo_created
+  item: 6
+  label: Repository created (date)
+  unit: repo
+  route: script
+  type: text
+  rule: GitHub API created_at; for non-GitHub code the archive's publication date.
+
+- key: repo_last_commit
+  item: 6
+  label: Last commit (date)
+  unit: repo
+  route: script
+  type: text
+  rule: Date of the newest commit on the default branch at the pinned snapshot.
+
+- key: commits_after_publication
+  item: 6
+  label: Commits after the paper was published
+  unit: repo
+  route: script
+  type: integer
+  rule: Commits dated after the publication date of the record's earliest paper.
+
+- key: contributors
+  item: 7
+  label: Number of contributors
+  unit: repo
+  route: script
+  type: integer
+  rule: Distinct commit authors (git shortlog), and GitHub contributors where available.
+
+- key: stars
+  item: 7
+  label: GitHub stars
+  unit: repo
+  route: script
+  type: integer
+
+- key: forks
+  item: 7
+  label: GitHub forks
+  unit: repo
+  route: script
+  type: integer
+
+# ------------------------------------------------------------------ Table 2: decision problem
+- key: disease_area
+  item: 8
+  label: Disease area (ICD-10 chapter)
+  unit: paper
+  route: ai
+  type: single
+  levels: [I_infectious, II_neoplasms, III_blood_immune, IV_endocrine_metabolic, V_mental_behavioural,
+           VI_nervous, VII_eye, VIII_ear, IX_circulatory, X_respiratory, XI_digestive, XII_skin,
+           XIII_musculoskeletal, XIV_genitourinary, XV_pregnancy_childbirth, XVI_perinatal,
+           XVII_congenital, XVIII_symptoms_signs, XIX_injury_poisoning, XX_external_causes,
+           XXI_health_services, XXII_special_purposes]
+  rule: >
+    Chapter of the condition the evaluated intervention targets. Also give the
+    condition in plain words in `note` (e.g. "schizophrenia"). COVID-19 =
+    XXII_special_purposes (U07). Screening or vaccination: the chapter of the
+    disease prevented or detected. A paper with a purely hypothetical example
+    ("sick-sicker model") = not_applicable.
+
+- key: intervention_type
+  item: 9
+  label: Type of intervention evaluated
+  unit: paper
+  route: ai
+  type: multi
+  levels: [drug, vaccine, screening, diagnostic, device, public_health, service]
+  rule: >
+    Classify what the decision maker chooses between. A test that guides
+    which treatment a patient gets = diagnostic only (not also drug).
+    drug = pharmaceuticals including biologics, gene and cell therapies.
+    screening = testing people without symptoms. diagnostic = testing people
+    with symptoms or guiding treatment (including companion and genetic tests).
+    device = medical devices and surgical implants; a surgical procedure
+    without a device focus = service. public_health = population-level
+    prevention or behaviour change. service = how care is organised or
+    delivered (programmes, pathways, staffing, laboratory services, surgery).
+    Hypothetical example only = not_applicable.
+
+- key: setting_country
+  item: 10
+  label: Country of the decision
+  unit: paper
+  route: ai
+  type: text
+  rule: >
+    The jurisdiction whose costs and decision makers the analysis addresses.
+    Several countries: list them separated by "; ". A region or "global" is
+    written as stated. Hypothetical example with no setting = not_applicable.
+
+- key: setting_income_group
+  item: 10
+  label: Income group of the decision country
+  unit: paper
+  route: script
+  type: single
+  levels: [high, upper_middle, lower_middle, low, several]
+
+- key: analysis_type
+  item: 11
+  label: Type of economic analysis
+  unit: paper
+  route: ai
+  type: multi
+  levels: [cost_utility, cost_effectiveness, cost_benefit, other]
+  rule: >
+    Classify by the outcome actually used, not by the label in the title.
+    cost_utility = outcomes in QALYs or DALYs. cost_effectiveness = natural
+    units or life years. cost_benefit = outcomes valued in money (including
+    net monetary benefit only when benefits other than health are monetised).
+    other = cost-minimisation, cost-consequence, budget impact, value of
+    information as the main analysis: name it in `note`.
+    A methods paper whose example reports cost per QALY = cost_utility.
+
+- key: perspective
+  item: 12
+  label: Perspective
+  unit: paper
+  route: ai
+  type: single
+  levels: [health_care_payer, societal, both]
+  rule: >
+    health_care_payer = health system, payer, provider, hospital or
+    "health care sector". societal = includes costs outside health care
+    (productivity, informal care, patient costs). both = results reported
+    from both. Use the authors' statement. If there is none: for an applied
+    evaluation whose cost categories make it evident, answer and write
+    "inferred" in `note`; for a tutorial or hypothetical example answer
+    not_reported.
+
+- key: outcome_measure
+  item: 13
+  label: Health outcome measure
+  unit: paper
+  route: ai
+  type: multi
+  levels: [qaly, daly, life_years, natural_units]
+  rule: >
+    Every outcome used in an incremental cost-effectiveness result.
+    natural_units = cases detected, infections averted, deaths averted,
+    response rates and similar: name the unit in `note`.
+
+- key: time_horizon_type
+  item: 14
+  label: Time horizon, lifetime or fixed
+  unit: paper
+  route: ai
+  type: single
+  levels: [lifetime, fixed]
+  rule: >
+    lifetime = the authors call it lifetime, or the cohort is followed until
+    death or to an age of 90 or more. fixed = any shorter stated horizon.
+    Base case only.
+
+- key: time_horizon
+  item: 14
+  label: Time horizon as stated
+  unit: paper
+  route: ai
+  type: text
+  rule: >
+    The base-case horizon as a number with unit ("10 years", "52 weeks",
+    "75 years"). For a lifetime horizon give the duration or end age if the
+    paper states one ("75 years", "to age 100"), otherwise write "lifetime".
+
+- key: n_strategies
+  item: 15
+  label: Number of strategies compared
+  unit: paper
+  route: ai
+  type: integer
+  rule: >
+    Count of mutually exclusive strategies in the base-case comparison,
+    including the reference (usual care, no intervention). "A versus B" = 2.
+
+- key: cheers_cited
+  item: 16
+  label: CHEERS reporting standard cited
+  unit: paper
+  route: ai
+  type: single
+  levels: [cheers_2022, cheers_2013_only, "no"]
+  rule: >
+    cheers_2022 = the paper cites or says it follows CHEERS 2022 (Husereau
+    2022). cheers_2013_only = only the 2013 statement. Search the text and the
+    reference list for "CHEERS" and "Consolidated Health Economic Evaluation
+    Reporting Standards".
+
+# ------------------------------------------------------------------ Table 3: model architecture and analyses
+- key: model_type
+  item: 17
+  label: Model type
+  unit: [paper, repo]
+  route: ai
+  type: multi
+  levels: [decision_tree, cohort_stm, individual_stm, psm, des, transmission, hybrid, other]
+  rule: >
+    cohort_stm = cohort state-transition (Markov) model, including
+    semi-Markov cohort models. individual_stm = individual-level
+    state-transition model in discrete time (microsimulation).
+    psm = partitioned survival model. des = discrete-event simulation
+    (time-to-event, event queue). transmission = dynamic model in which the
+    force of infection depends on prevalence (compartmental or agent-based).
+    hybrid = two types joined in one model (tree followed by Markov): list
+    both types and add hybrid. other = name it in `note`.
+    Paper unit: what the authors call the model in the methods text. A
+    decision tree that only appears in a figure of the strategies does not
+    make the model a tree or a hybrid. Repo unit: what the code implements
+    (judge from the code, not from the README alone). A framework package:
+    every model type the package offers.
+
+- key: time_dependency
+  item: 18
+  label: How time dependency is implemented
+  unit: repo
+  route: ai
+  type: multi
+  levels: [tunnel_states, time_varying_arrays, none]
+  rule: >
+    Only for state-transition models; trees, DES and PSMs = not_applicable.
+    tunnel_states = states duplicated to track time since entry.
+    time_varying_arrays = transition probabilities indexed by cycle or age
+    (3-D arrays, per-cycle matrices, age-specific mortality lookups; in
+    heemod: probabilities that depend on model_time or markov_cycle).
+    In heemod, state_time / state_time_limit are tunnel states.
+    none = one constant transition matrix. Quote the line that shows it.
+
+- key: n_health_states
+  item: 19
+  label: Number of health states
+  unit: [paper, repo]
+  route: ai
+  type: integer
+  rule: >
+    For state-transition and partitioned survival models: number of mutually
+    exclusive states including death, without tunnel copies. Decision trees
+    = not_applicable. A DES or microsimulation with an explicit set of
+    health states: count the base set; without one: not_applicable. A
+    framework package = not_applicable. Paper: as described in the text or a
+    figure caption (a figure that is only an image and no stated count =
+    not_reported). Repo: as defined in code (length of the state-name vector).
+
+- key: cycle_length
+  item: 20
+  label: Cycle length
+  unit: [paper, repo]
+  route: ai
+  type: text
+  rule: >
+    A number with unit, using day, week, month or year ("1 month", "1 year",
+    "7 days"; write "1 day" for 24 hours). Continuous-time models (DES,
+    event-time microsimulation), trees and framework packages = not_applicable.
+
+- key: cycle_correction
+  item: 21
+  label: Within-cycle correction
+  unit: repo
+  route: ai
+  type: single
+  levels: [half_cycle, simpsons, life_table, other, none]
+  rule: >
+    Search the code for half-cycle, "hcc", "wcc", Simpson, life-table.
+    life_table = the life-table method (heemod: method = "life-table").
+    other = another method, named in `note`. none = discrete-time model with
+    no correction in code (heemod: method = "beginning" or "end").
+    Continuous-time models and trees = not_applicable.
+
+- key: survival_inputs
+  item: 22
+  label: How survival or time-to-event inputs enter the model
+  unit: repo
+  route: ai
+  type: multi
+  levels: [fitted_in_code, hard_coded_parameters, read_from_file, none]
+  rule: >
+    fitted_in_code = parametric curves are fitted to data inside the
+    repository (flexsurv, survHE, survival::survreg, own likelihood).
+    hard_coded_parameters = distribution parameters or rates typed into the
+    code. read_from_file = parameters or curves read from csv/xlsx/rds.
+    none = the model has no parametric survival or time-to-event
+    distributions; constant transition probabilities or rates do not count
+    as survival inputs. Name the packages in `note`.
+
+- key: calibration
+  item: 23
+  label: Calibration
+  unit: [paper, repo]
+  route: ai
+  type: text
+  rule: >
+    The calibration method in a few words ("Bayesian calibration with
+    IMIS", "Nelder-Mead to incidence targets", "manual tuning"), or "none"
+    when the source does not calibrate. Fitting a survival curve to trial
+    data is not calibration. Calibration = adjusting model parameters so that
+    model outputs match external targets.
+
+- key: psa
+  item: 24
+  label: Probabilistic sensitivity analysis
+  unit: repo
+  route: script+ai
+  type: single
+  levels: ["yes", "no"]
+  rule: Code samples parameters from distributions and reruns the model. Quote the sampling or loop line.
+
+- key: psa_iterations
+  item: 24
+  label: Number of PSA iterations
+  unit: repo
+  route: script+ai
+  type: integer
+  rule: The value set in code for the base analysis. psa = no, or a framework package where the user supplies the number, gives not_applicable.
+
+- key: seed_set
+  item: 24
+  label: Random seed set
+  unit: repo
+  route: script+ai
+  type: single
+  levels: ["yes", "no"]
+  rule: set.seed() or an equivalent appears in the analysis code (not only in tests or vignettes of dependencies).
+
+- key: dsa
+  item: 25
+  label: Deterministic sensitivity analysis
+  unit: [paper, repo]
+  route: ai
+  type: single
+  levels: ["yes", "no"]
+  rule: One-way (univariate), two-way or multi-way variation of named parameters over fixed values or ranges (tornado diagrams, threshold analysis). It counts even when each run is itself probabilistic.
+
+- key: scenario_analysis
+  item: 25
+  label: Scenario analysis
+  unit: [paper, repo]
+  route: ai
+  type: single
+  levels: ["yes", "no"]
+  rule: Named alternative scenarios (structural assumptions, populations, price scenarios, alternative time horizons or discount rates) apart from DSA and PSA. Swapping the distributions used in the PSA is not a scenario.
+
+- key: voi
+  item: 26
+  label: Value of information analysis
+  unit: repo
+  route: script+ai
+  type: multi
+  levels: [evpi, evppi, evsi, none]
+  rule: The measure is computed in the code (not merely available in a loaded package).
+
+- key: runtime
+  item: 27
+  label: Run time
+  unit: [paper, repo]
+  route: ai
+  type: text
+  rule: >
+    Any reported computing time with its context ("PSA with 1,000 iterations:
+    6 hours on a 16-core machine"). Not reported = not_reported. The measured
+    time from the execution check (item 45) is recorded separately.
+
+# ------------------------------------------------------------------ Table 4: software and dependencies
+- {key: packages, item: 28, label: Packages used, unit: repo, route: script, type: multi,
+   rule: "All packages loaded or called (library, require, pkg::, DESCRIPTION Imports/Depends, renv.lock)."}
+- {key: he_packages, item: 29, label: Health-economics packages, unit: repo, route: script, type: multi,
+   levels: [heemod, hesim, dampack, darthtools, BCEA, survHE, flexsurv, voi, simmer],
+   rule: "Subset of `packages`; the list may be extended after the first run."}
+- {key: data_idiom, item: 30, label: Data idiom, unit: repo, route: script, type: single,
+   levels: [base_r, tidyverse, data_table, mixed],
+   rule: "From package use and call counts (dplyr/tidyr/purrr verbs, data.table syntax). mixed = two idioms each above 20% of data-handling calls."}
+- {key: performance, item: 31, label: Performance tooling, unit: repo, route: script, type: multi,
+   levels: [rcpp, parallel, future, foreach, none]}
+- {key: other_languages, item: 32, label: Other languages and formats, unit: repo, route: script, type: multi,
+   levels: [excel_inputs, cpp, stan_or_jags, python, julia, other, none],
+   rule: "From file extensions and calls (readxl, sourceCpp, rstan, reticulate)."}
+- {key: interface, item: 33, label: User interface, unit: repo, route: script, type: multi,
+   levels: [shiny, rmarkdown_or_quarto, none]}
+- {key: declared_versions, item: 34, label: R and package versions declared, unit: repo, route: script, type: single,
+   levels: [r_and_packages, r_only, packages_only, none],
+   rule: "renv.lock, DESCRIPTION version constraints, sessionInfo output, or versions stated in the README."}
+- {key: dependency_health, item: 35, label: Dependencies archived from CRAN or GitHub-only, unit: repo, route: script, type: multi,
+   rule: "Each package in `packages` checked against the current CRAN index and CRAN archive."}
+
+# ------------------------------------------------------------------ Table 5: transparency and reproducibility
+- {key: license, item: 36, label: Licence, unit: repo, route: script, type: single,
+   levels: [permissive, copyleft, creative_commons, none],
+   rule: "LICENSE file, DESCRIPTION License field or GitHub licence detection. SPDX id kept alongside."}
+
+- key: readme_purpose
+  item: 37
+  label: README states what the model is for
+  unit: repo
+  route: ai
+  type: boolean
+  rule: The README (or the equivalent top-level document) says what decision problem or analysis the code addresses. A bare title does not count.
+- key: readme_install
+  item: 37
+  label: README says how to install or set up
+  unit: repo
+  route: ai
+  type: boolean
+  rule: Names required software or packages, or gives installation commands.
+- key: readme_run
+  item: 37
+  label: README says how to run the analysis
+  unit: repo
+  route: ai
+  type: boolean
+  rule: Names the script, function or order of scripts to run.
+- key: readme_inputs
+  item: 37
+  label: README describes the inputs
+  unit: repo
+  route: ai
+  type: boolean
+  rule: Says which data or parameter files or scripts hold the inputs and what they contain. One sentence naming the parameter script and its content is enough.
+- key: readme_outputs
+  item: 37
+  label: README describes the outputs
+  unit: repo
+  route: ai
+  type: boolean
+  rule: Says what results, tables or figures the code produces or where they are written. Naming the analyses that are run (base case, PSA) is not enough.
+- key: readme_citation
+  item: 37
+  label: README says how to cite
+  unit: repo
+  route: ai
+  type: boolean
+  rule: Gives the paper or a citation for the code.
+  note: The rubric score 0 to 6 is the number of true answers, computed by script. No README = all false.
+
+- key: input_data
+  item: 38
+  label: Input data available
+  unit: repo
+  route: ai
+  type: single
+  levels: [all, partial, none]
+  rule: >
+    all = every input the code reads is in the repository or typed into the
+    code. partial = some data or parameter files that the code reads are
+    missing. none = none of the input files the code reads is present.
+    Check each data file the code reads against the files present. Wrong
+    paths to scripts that exist elsewhere in the repository are not missing
+    inputs (mention them in `note`). If data are withheld and a reason is given
+    (confidential, patient-level, licence), quote it in `note`.
+
+- {key: environment, item: 39, label: Environment capture, unit: repo, route: script, type: multi,
+   levels: [renv_lockfile, description, docker, none]}
+- {key: workflow, item: 40, label: Workflow tool, unit: repo, route: script, type: multi,
+   levels: [targets, make, none]}
+- {key: tests_ci, item: 41, label: Tests and continuous integration, unit: repo, route: script, type: multi,
+   levels: [testthat, tinytest, github_actions, other_ci, none]}
+- {key: documentation, item: 42, label: Function documentation, unit: repo, route: script, type: multi,
+   levels: [roxygen, vignette, none]}
+- {key: releases_citation, item: 43, label: Releases and citation metadata, unit: repo, route: script, type: multi,
+   levels: [tags, releases, citation_cff, codemeta, none]}
+- {key: anti_patterns, item: 44, label: Anti-patterns, unit: repo, route: script, type: multi,
+   levels: [setwd, absolute_paths, rm_list_ls, install_packages, none],
+   rule: "Counted in R, Rmd and qmd files outside commented-out lines; counts kept per pattern."}
+
+- key: execution_check
+  item: 45
+  label: Execution check
+  unit: repo
+  route: human
+  type: single
+  levels: [runs_as_is, runs_after_minor_fixes, does_not_run]
+  rule: Time-boxed run by a person in a sandbox; protocol to be written.
+
+- key: reproduction
+  item: 46
+  label: Reproduction of the base-case ICER (Paper 2)
+  unit: record
+  route: human
+  type: single
+  levels: [within_1_percent, within_10_percent, differs]
+
+# ------------------------------------------------------------------ Figure 4: model family tree
+- key: declared_origin
+  item: 47
+  label: Model or tutorial the work says it adapts
+  unit: [paper, repo]
+  route: ai
+  type: text
+  rule: >
+    The source model, tutorial or template the authors say their model is
+    adapted from or built on, with its citation or URL as given ("adapted
+    from the DARTH cohort tutorial, Alarid-Escudero 2023"). Using a package
+    is not an origin. Replicating a published model (e.g. a NICE model) is,
+    and so is reusing or adapting another team's code, also when this is only
+    said in the acknowledgements. A general remark that the structure follows
+    "previous models" without naming one = "none". Give the name and
+    reference only, e.g. "Sick-Sicker model (Enns 2015; Krijkamp 2018)".
+
+- {key: fork_parent, item: 48, label: GitHub fork parent, unit: repo, route: script, type: text}
+- {key: template_origin, item: 49, label: Template origin, unit: repo, route: script+ai, type: single,
+   levels: [darth, heemod_vignette, hesim_vignette, other, none],
+   rule: "About the CODE, not the model concept. darth / heemod_vignette / hesim_vignette = the code visibly follows that template (identifiers, structure, comments). other = the code is visibly derived from another repository, tutorial or team's code (name it). none = no template evident; merely calling a package, or a model that conceptually extends an earlier model, is none. Script: similarity to the DARTH tutorials and package vignettes, and tell-tale identifiers (v_names_states, m_M, a_P)."}
+- {key: code_similarity, item: 50, label: Pairwise code similarity, unit: repo, route: script, type: number,
+   rule: "Similarity of normalised R code between every pair of code units (token shingles); stored as a matrix, not per record."}
+- {key: later_reuse, item: 51, label: Later reuse, unit: record, route: script, type: text,
+   rule: "GitHub forks; papers citing the record's paper whose OpenAlex abstract or full text names the repository."}
+
+# ------------------------------------------------------------------ Table S1: catalogue
+- {key: citation, item: 52, label: Citation, unit: paper, route: script, type: text}
+
+- key: code_location_stated
+  item: 53
+  label: Where the paper says the code is
+  unit: paper
+  route: ai
+  type: text
+  rule: >
+    Only the URL(s), or the short designation if there is no URL ("Online
+    Resource 1", "Supplementary Method 1", "available on request"). Join a
+    URL that is broken across lines. Several URLs: separate with "; ".
+    Only a statement about this study's own code counts; a package cited in
+    the reference list does not. No statement = not_reported.
+
+- key: code_host
+  item: 53
+  label: Host of the code
+  unit: paper
+  route: ai
+  type: single
+  levels: [github, gitlab, osf, zenodo, supplement, other, on_request, none]
+  rule: >
+    Host named in the paper's statement. other = institutional repository,
+    project website, CRAN. on_request = authors offer code on request only.
+    none = the paper says nothing about code availability.
+
+- {key: commit, item: 54, label: Commit analysed and access date, unit: repo, route: script, type: text}
+- {key: archive, item: 55, label: Archived copy, unit: repo, route: script, type: multi,
+   levels: [zenodo_doi, software_heritage, none]}
+- {key: link_integrity, item: 56, label: Link integrity, unit: record, route: script, type: multi,
+   levels: [paper_links_repo, repo_cites_paper, link_resolves],
+   rule: "Paper text contains the repository URL; repository names the paper's DOI or title; URL returns the repository today."}
+
+# ------------------------------------------------------------------ Table S2: code organisation and style
+- {key: size, item: 57, label: Size, unit: repo, route: script, type: text,
+   rule: "Number of R/Rmd/qmd files, lines of code, comment ratio."}
+- {key: structure, item: 58, label: Code structure, unit: repo, route: script+ai, type: single,
+   levels: [single_script, several_scripts, package, quarto_or_rmarkdown, pipeline],
+   rule: "package = an installable R package (DESCRIPTION with a Package field and an R/ directory; a DESCRIPTION that says Type: Project or that the repository is not a package does not count). pipeline = targets or make drives the analysis. quarto_or_rmarkdown = the analysis lives in Rmd/qmd documents. Otherwise by the number of R scripts."}
+- {key: function_use, item: 59, label: Function use, unit: repo, route: script, type: text,
+   rule: "Number of function definitions; share of code lines inside functions."}
+- {key: complexity, item: 60, label: Maximum cyclomatic complexity, unit: repo, route: script, type: integer}
+- {key: paradigm, item: 61, label: Dominant programming paradigm, unit: repo, route: script+ai, type: single,
+   levels: [procedural, functional, object_oriented],
+   rule: "One answer: the paradigm of most of the R code that builds and runs the model. object_oriented = the model is built from R6, S4 or reference classes. functional = most model logic sits in functions that are called by a short driver. procedural = most model logic is top-level statements and loops in scripts. Mention a second paradigm in note."}
+
+- key: parameters
+  item: 62
+  label: How parameters are supplied
+  unit: repo
+  route: ai
+  type: multi
+  levels: [hard_coded, input_file, parameter_object]
+  rule: >
+    hard_coded = values assigned to separate variables in the scripts.
+    input_file = values read from csv, xlsx, rds, rda or similar.
+    parameter_object = values collected in one list or data frame passed to
+    the model functions (l_params_all, params), also when the values in that
+    list are typed in the code (that alone is not hard_coded). List every
+    way that applies; the order does not matter.
+
+- {key: naming, item: 63, label: Naming convention, unit: repo, route: script, type: single,
+   levels: [snake_case, camelCase, dot.case, mixed]}
+- {key: lint_density, item: 64, label: Lint messages per 100 lines, unit: repo, route: script, type: number}
+
+- key: style_framework
+  item: 65
+  label: Coding style framework
+  unit: repo
+  route: ai
+  type: single
+  levels: [darth, tidyverse_style, other, none]
+  rule: >
+    darth = DARTH coding framework: variable prefixes for type (v_, m_, a_,
+    df_, l_, n_, p_, r_, u_, c_) used consistently. tidyverse_style =
+    snake_case names and pipes used consistently (a styler or lintr
+    configuration is not required). other = another stated convention (name
+    it). none = no consistent convention.

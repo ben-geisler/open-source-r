@@ -1,0 +1,292 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-05T21:35:53Z"
+ },
+ "title": "UiO",
+ "namespace": "UiO",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Icons",
+  "App-icons"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "uio-full-logo-en-pos.svg",
+    "uio-full-logo-en-neg.svg",
+    "uio-full-logo-no-pos.svg",
+    "uio-full-logo-no-neg.svg",
+    "uio-name-en-pos.svg",
+    "uio-name-en-neg.svg",
+    "uio-name-no-pos.svg",
+    "uio-name-no-neg.svg",
+    "uio-seal-pos.svg",
+    "uio-seal-neg.svg"
+   ],
+   "files": {
+    "uio-full-logo-en-pos.svg": {
+     "name": "uio-full-logo-en-pos.svg",
+     "blob": "2efcdfc32205406e430c2580de1b6e11",
+     "size": 67012,
+     "type": "image/svg+xml"
+    },
+    "uio-full-logo-en-neg.svg": {
+     "name": "uio-full-logo-en-neg.svg",
+     "blob": "f26729d71c374208146fc1b6be716450",
+     "size": 67012,
+     "type": "image/svg+xml"
+    },
+    "uio-full-logo-no-pos.svg": {
+     "name": "uio-full-logo-no-pos.svg",
+     "blob": "f6cb5ec9fdd72ea9c1376f08f22a91a7",
+     "size": 57267,
+     "type": "image/svg+xml"
+    },
+    "uio-full-logo-no-neg.svg": {
+     "name": "uio-full-logo-no-neg.svg",
+     "blob": "8d8ea4f136dccf35c9e93db3c3c658a7",
+     "size": 57267,
+     "type": "image/svg+xml"
+    },
+    "uio-name-en-pos.svg": {
+     "name": "uio-name-en-pos.svg",
+     "blob": "72e35bcdef39096ac412d5ad3ebe5cf6",
+     "size": 7872,
+     "type": "image/svg+xml"
+    },
+    "uio-name-en-neg.svg": {
+     "name": "uio-name-en-neg.svg",
+     "blob": "94442621292ff0cf98528492b5e39918",
+     "size": 7872,
+     "type": "image/svg+xml"
+    },
+    "uio-name-no-pos.svg": {
+     "name": "uio-name-no-pos.svg",
+     "blob": "bbfd9a68bf729168807e7eabba19083d",
+     "size": 8742,
+     "type": "image/svg+xml"
+    },
+    "uio-name-no-neg.svg": {
+     "name": "uio-name-no-neg.svg",
+     "blob": "f9c713cebefdd0f550926291310532c9",
+     "size": 8742,
+     "type": "image/svg+xml"
+    },
+    "uio-seal-pos.svg": {
+     "name": "uio-seal-pos.svg",
+     "blob": "7dd07dea33cf95f1ac5a918f9313bfd1",
+     "size": 48522,
+     "type": "image/svg+xml"
+    },
+    "uio-seal-neg.svg": {
+     "name": "uio-seal-neg.svg",
+     "blob": "a6e633d038538abfd87db8f67e59285b",
+     "size": 48522,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Icons": {
+   "name": "Icons",
+   "tile": "s",
+   "order": [
+    "arrow-big.svg",
+    "arrow-big-white.svg",
+    "arrow-small.svg",
+    "arrow-small-left.svg",
+    "arrow-thin-down.svg",
+    "chevron-up.svg",
+    "close.svg",
+    "magnifying-glass.svg",
+    "external-link.svg",
+    "info-white.svg",
+    "alert-white.svg",
+    "map-pin.svg",
+    "checkbox-checked.svg",
+    "checkbox-unchecked.svg"
+   ],
+   "files": {
+    "arrow-big.svg": {
+     "name": "arrow-big.svg",
+     "blob": "722e3b821ef546391c8b8ee0f0892688",
+     "size": 477,
+     "type": "image/svg+xml"
+    },
+    "arrow-big-white.svg": {
+     "name": "arrow-big-white.svg",
+     "blob": "fcf1dfb1823791dc78ee7b7ac6ffc5d2",
+     "size": 477,
+     "type": "image/svg+xml"
+    },
+    "arrow-small.svg": {
+     "name": "arrow-small.svg",
+     "blob": "62a6345a9820dc8340f45e3a81db7834",
+     "size": 608,
+     "type": "image/svg+xml"
+    },
+    "arrow-small-left.svg": {
+     "name": "arrow-small-left.svg",
+     "blob": "d7466daa4038d3b1be434e1498b26466",
+     "size": 198,
+     "type": "image/svg+xml"
+    },
+    "arrow-thin-down.svg": {
+     "name": "arrow-thin-down.svg",
+     "blob": "356ca1030e0e0b39e79b8912866c0917",
+     "size": 289,
+     "type": "image/svg+xml"
+    },
+    "chevron-up.svg": {
+     "name": "chevron-up.svg",
+     "blob": "3d312350588de295e54506ed3ec4a90f",
+     "size": 255,
+     "type": "image/svg+xml"
+    },
+    "close.svg": {
+     "name": "close.svg",
+     "blob": "c2e5e1de195293544d069cca654f75cf",
+     "size": 379,
+     "type": "image/svg+xml"
+    },
+    "magnifying-glass.svg": {
+     "name": "magnifying-glass.svg",
+     "blob": "395edc91b7701113bf784ef423e6c7c9",
+     "size": 815,
+     "type": "image/svg+xml"
+    },
+    "external-link.svg": {
+     "name": "external-link.svg",
+     "blob": "d4ee6c78093dd9722fd08b73c4ea153b",
+     "size": 532,
+     "type": "image/svg+xml"
+    },
+    "info-white.svg": {
+     "name": "info-white.svg",
+     "blob": "242ce728b02ef493fbd71f6f6cd90e8f",
+     "size": 971,
+     "type": "image/svg+xml"
+    },
+    "alert-white.svg": {
+     "name": "alert-white.svg",
+     "blob": "bd73a1792581b4b5c681dcee2c2403f4",
+     "size": 1104,
+     "type": "image/svg+xml"
+    },
+    "map-pin.svg": {
+     "name": "map-pin.svg",
+     "blob": "fb9c2ddf36d36bfc031b2dff26a2da67",
+     "size": 293,
+     "type": "image/svg+xml"
+    },
+    "checkbox-checked.svg": {
+     "name": "checkbox-checked.svg",
+     "blob": "6ce6b6f237f391591435bd3b0b4e9d56",
+     "size": 264,
+     "type": "image/svg+xml"
+    },
+    "checkbox-unchecked.svg": {
+     "name": "checkbox-unchecked.svg",
+     "blob": "0474acb78c7fe7aa17fa0368fe4272eb",
+     "size": 197,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "App-icons": {
+   "name": "App-icons",
+   "tile": "s",
+   "order": [
+    "globe.svg",
+    "user.svg",
+    "chevron.svg",
+    "check.svg",
+    "log-out.svg",
+    "settings.svg",
+    "i.svg",
+    "x.svg",
+    "x-light.svg",
+    "x-small-light.svg"
+   ],
+   "files": {
+    "globe.svg": {
+     "name": "globe.svg",
+     "blob": "a382081ad0e422309a58d97bbbe625e3",
+     "size": 711,
+     "type": "image/svg+xml"
+    },
+    "user.svg": {
+     "name": "user.svg",
+     "blob": "663c932d16ba06524f5fad73fd8ba963",
+     "size": 609,
+     "type": "image/svg+xml"
+    },
+    "chevron.svg": {
+     "name": "chevron.svg",
+     "blob": "6ac576d066422250aafa4060acdd137e",
+     "size": 223,
+     "type": "image/svg+xml"
+    },
+    "check.svg": {
+     "name": "check.svg",
+     "blob": "36d08215c02c3e7f1ce4fe8ddbde8bde",
+     "size": 217,
+     "type": "image/svg+xml"
+    },
+    "log-out.svg": {
+     "name": "log-out.svg",
+     "blob": "574434589a4504730d542c6da8301cb0",
+     "size": 584,
+     "type": "image/svg+xml"
+    },
+    "settings.svg": {
+     "name": "settings.svg",
+     "blob": "fea148252bf3efb5e458c0a0813005be",
+     "size": 2745,
+     "type": "image/svg+xml"
+    },
+    "i.svg": {
+     "name": "i.svg",
+     "blob": "1e3564652d94f7016417527f968ce607",
+     "size": 308,
+     "type": "image/svg+xml"
+    },
+    "x.svg": {
+     "name": "x.svg",
+     "blob": "15267856089b91f98b218806eed709ea",
+     "size": 342,
+     "type": "image/svg+xml"
+    },
+    "x-light.svg": {
+     "name": "x-light.svg",
+     "blob": "a609f1d7f95354d8dbc282e726a6d1a4",
+     "size": 342,
+     "type": "image/svg+xml"
+    },
+    "x-small-light.svg": {
+     "name": "x-small-light.svg",
+     "blob": "808f0ca26233c451221881a38fc3792a",
+     "size": 322,
+     "type": "image/svg+xml"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Ben",
+  "at": "2026-11-05T21:39:04Z",
+  "via": "Claude (Cowork)",
+  "note": "Created from the UiO design manual, the live uio.no stylesheet and unioslo/uio-app-profil; logo files re-saved with inline fills."
+ }
+}

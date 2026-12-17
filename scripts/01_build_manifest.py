@@ -1,6 +1,8 @@
 """Build the record manifest from the Covidence export.
 
 Reads  data/raw/review_757586_included_csv_*.csv
+       data/manifest/merges.csv          (curated: duplicate records folded into another)
+       data/manifest/classes.csv         (curated: framework packages; everything else is a model)
        data/raw/covidence_fulltext/covidence_fulltext_index.json
        data/manifest/code_links.csv      (curated: record -> code location)
        data/manifest/paper_links.csv     (curated: record -> paper)
@@ -65,6 +67,8 @@ def main():
     for k, v in merged_into.items():
         absorbed.setdefault(v, []).append(k)
 
+    klass = {c["covidence_id"]: c["record_class"] for c in read_csv(os.path.join(MAN, "classes.csv"))}
+
     out = []
     for x in rows:
         cid = x["Covidence #"].lstrip("#")
@@ -93,6 +97,7 @@ def main():
             "covidence_id": cid,
             "folder": folder,
             "record_type": rtype,
+            "record_class": klass.get(cid, "model"),  # model | framework (general-purpose package)
             "study_label": x["Study"],
             "title": x["Title"],
             "authors": x["Authors"],

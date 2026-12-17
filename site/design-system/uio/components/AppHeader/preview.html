@@ -1,0 +1,36 @@
+<!-- @dsCard group="App profile" height=300 width=1240 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>AppHeader</title>
+<style>body{min-height:300px}</style></head>
+<body>
+<header>
+  <a class="uio-skip-link" href="#main">Skip to main content</a>
+  <div class="uio-app-header__identity"><div class="uio-app-wrapper">
+    <a class="uio-app-header__logo" href="#"><img src="/_blob/94442621292ff0cf98528492b5e39918" alt="uio.no"></a>
+  </div></div>
+  <div class="uio-app-header__core"><div class="uio-app-wrapper">
+    <div class="uio-app-header__name"><a href="#">Course registration</a></div>
+    <button class="uio-app-header__menu-toggle" aria-expanded="false" aria-controls="menu"><span class="uio-sr-only">Menu</span></button>
+    <nav class="uio-app-header__menu" id="menu" aria-label="Application menu">
+      <div class="uio-app-menu">
+        <button class="uio-app-menu__button uio-app-menu__button--language" aria-expanded="false" aria-controls="lang"><span class="uio-app-menu__label">Language</span></button>
+        <ul class="uio-app-menu__list" id="lang" hidden>
+          <li><button class="uio-app-menu__item">Norsk</button></li>
+          <li><button class="uio-app-menu__item" aria-current="true">English</button></li>
+        </ul>
+      </div>
+      <div class="uio-app-menu">
+        <button class="uio-app-menu__button uio-app-menu__button--user" aria-expanded="true" aria-controls="user"><span class="uio-app-menu__label">Kari Nordmann</span></button>
+        <ul class="uio-app-menu__list" id="user">
+          <li><button class="uio-app-menu__item uio-app-menu__item--log-out">Log out</button></li>
+        </ul>
+      </div>
+    </nav>
+  </div></div>
+</header>
+<script>
+  UiO.init(document);
+</script>
+</body>
+</html>

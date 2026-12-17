@@ -1,0 +1,53 @@
+task,unit,unit_id,key,correct,kind,comment
+0048,paper,01_Zhou_2025,code_location_stated,AB,same_meaning,
+0048,paper,01_Zhou_2025,declared_origin,AB,codebook_ambiguity,
+0048,repo,zhoujunwen__HE-DES-Schizophrenia-UK,paradigm,AB,codebook_ambiguity,
+0048,repo,zhoujunwen__HE-DES-Schizophrenia-UK,parameters,AB,codebook_ambiguity,
+0048,repo,zhoujunwen__HE-DES-Schizophrenia-UK,runtime,ABCD,same_meaning,
+0048,repo,zhoujunwen__HE-DES-Schizophrenia-UK,style_framework,A,one_right,snake_case and pipes meet the stated rule
+0149,paper,01_You_2024,code_location_stated,AB,same_meaning,
+0149,paper,01_You_2024,declared_origin,BC,one_right,acknowledged reuse of another team's code is a declared origin
+0149,paper,01_You_2024,model_type,AB,codebook_ambiguity,
+0149,repo,supplement_code,cycle_correction,A,one_right,heemod life-table method is a within-cycle correction that is neither half-cycle nor Simpson
+0149,repo,supplement_code,template_origin,A,one_right,script adapted from another team's code
+0149,repo,supplement_code,time_dependency,B,one_right,state_time_limit and state_time are heemod tunnel states (checked in source)
+0176,paper,01_Shah_2023,cycle_length,AB,same_meaning,
+0176,paper,01_Shah_2023,dsa,B,one_right,univariate sensitivity analysis counts as one-way
+0176,paper,01_Shah_2023,n_strategies,A,one_right,four arms in the base-case table
+0176,repo,EECCnetwork__POETIC_CEA,dsa,A,one_right,one_way scripts vary one parameter over a grid
+0176,repo,EECCnetwork__POETIC_CEA,input_data,A,one_right,no data files are read; path mismatch concerns scripts not inputs
+0176,repo,EECCnetwork__POETIC_CEA,readme_inputs,B,one_right,README names the parameters script and what it holds
+0176,repo,EECCnetwork__POETIC_CEA,scenario_analysis,A,one_right,time-horizon variants are scenarios
+0176,repo,EECCnetwork__POETIC_CEA,survival_inputs,AB,codebook_ambiguity,
+0221,paper,01_Alarid_Escudero_2023,code_location_stated,AB,same_meaning,
+0221,paper,01_Alarid_Escudero_2023,declared_origin,ABCD,same_meaning,
+0221,paper,01_Alarid_Escudero_2023,perspective,AB,codebook_ambiguity,
+0221,paper,01_Alarid_Escudero_2023,time_horizon,AB,codebook_ambiguity,
+0221,repo,DARTH-git__cohort-modeling-tutorial-intro,paradigm,AB,codebook_ambiguity,
+0221,repo,DARTH-git__cohort-modeling-tutorial-intro,readme_outputs,A,one_right,"README names analyses, not outputs"
+0221,repo,DARTH-git__cohort-modeling-tutorial-intro,survival_inputs,AB,codebook_ambiguity,
+2385,paper,01_Fabbri_2021,code_host,A,one_right,reference-list URL of a package is not a code availability statement
+2385,paper,01_Fabbri_2021,code_location_stated,A,one_right,same
+2385,paper,01_Fabbri_2021,disciplines,AB,codebook_ambiguity,
+2385,paper,01_Fabbri_2021,funding,B,one_right,NHS Foundation Trust is not a foundation; funders are public and industry (checked in source)
+2385,paper,01_Fabbri_2021,intervention_type,AB,codebook_ambiguity,
+2385,repo,pierucci__heemod,calibration,ABCD,same_meaning,
+2385,repo,pierucci__heemod,parameters,AB,codebook_ambiguity,
+2385,repo,pierucci__heemod,psa_iterations,AB,codebook_ambiguity,
+2385,repo,pierucci__heemod,style_framework,A,one_right,as #5
+2385,repo,pierucci__heemod,survival_inputs,ABC,codebook_ambiguity,
+2395,paper,01_Karlsson_2021,calibration,ABCD,same_meaning,
+2395,paper,01_Karlsson_2021,code_location_stated,ABC,same_meaning,
+2395,paper,01_Karlsson_2021,cycle_length,A,one_right,continuous-time model: not_applicable by rule
+2395,paper,01_Karlsson_2021,declared_origin,ABCD,same_meaning,
+2395,paper,01_Karlsson_2021,funding,B,one_right,company paid an author's salary only: not industry funding by rule (checked in source)
+2395,paper,01_Karlsson_2021,n_health_states,AB,codebook_ambiguity,
+2395,repo,mclements__prostata,calibration,ABCD,same_meaning,
+2395,repo,mclements__prostata,declared_origin,ABCD,same_meaning,
+2395,repo,mclements__prostata,dsa,AB,codebook_ambiguity,
+2395,repo,mclements__prostata,n_health_states,ABC,codebook_ambiguity,
+2395,repo,mclements__prostata,paradigm,A,one_right,R code is function-based
+2395,repo,mclements__prostata,parameters,AB,codebook_ambiguity,
+2395,repo,mclements__prostata,runtime,ABCD,same_meaning,
+2395,repo,mclements__prostata,survival_inputs,AB,codebook_ambiguity,
+2395,repo,mclements__prostata,template_origin,AB,codebook_ambiguity,
