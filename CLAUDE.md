@@ -129,7 +129,8 @@ number and the proxy sign-in) and which are general. The browser steps are in
   exact model identifiers into the run record when a run starts.
 - Scripts write paths relative to the repository root; no absolute path of
   this machine belongs in a committed file or in instructions for agents.
-- `extraction/codebook.yaml` is the contract. Change a rule there first, bump
+- `extraction/codebook.yaml` is the contract. The owner signed off v0.2 on 17
+  December 2026; the checkers work from it, so do not change a rule without asking. Change a rule there first, bump
   the version, and say in the commit which fields are affected; values
   extracted under an older rule must be re-extracted or flagged.
 - Extractors and adjudicators are subagents that read

@@ -1,5 +1,6 @@
 # Codebook for the 65 extraction items (data/raw/extraction_items.xlsx)
-# DRAFT v0.2, 17 December 2026: for sign-off by the review lead.
+# v0.2, 17 December 2026. Signed off by the review lead on 17 December 2026, when it was
+# distributed to the checkers with the verification workbook. Later changes need a new version.
 # v0.2 tightens the rules that the pilot (extraction/pilot/) showed to be ambiguous; see docs/pilot.md.
 #
 # One entry per FIELD. An item of the sheet can have several fields (item 1 has
