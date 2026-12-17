@@ -109,6 +109,7 @@ rules did not decide; they were settled this way before the full run (v0.1 to v0
 | Pilot: 6 records, 4 runs each | 24 | not recorded |
 | Extraction: 89 tasks, 2 extractors | 178 | about 26.3 million |
 | Adjudication: 89 tasks | 89 | about 5.7 million |
+| Six papers extracted again (see extraction_run.md) | 12 + 6 | about 1.7 million |
 
 Up to six agents ran at a time. No run failed.
 

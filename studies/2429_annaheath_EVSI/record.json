@@ -61,7 +61,7 @@
    "file": "studies/2429_annaheath_EVSI/papers/02_Heath_2018/main.pdf",
    "comment": "Discovered from README and the Shiny app references. The manual's 'Example: A Novel Chemotherapy Treatment' (section 2.3) says its health economic model is 'developed in Heath and Baio (2018)', i.e. this tutorial. The model is an illustrative example, not an applied evaluation.",
    "paper_type": "methods_or_tutorial",
-   "pdf_version": "submittedVersion",
+   "pdf_version": "publishedVersion",
    "paper_names_repo": "no",
    "repo_names_paper": "yes",
    "source_record": ""

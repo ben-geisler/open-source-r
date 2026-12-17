@@ -29,6 +29,9 @@ methods section. How the tool works and how to run it again is in
 
 ## What came out
 
+The figures in this section are those of the run of 17 December 2026. Six papers were
+extracted again afterwards; the totals that hold now are at the end of this note.
+
 | | Fields | Share |
 |---|---|---|
 | Agreed by both extractors | 4133 | 89.9% |
@@ -74,3 +77,54 @@ workbook or on the site's Review page; see "After the run" in
 [extraction.md](extraction.md). Unresolved and adjudicated values are listed
 first within each record. A random sample of agreed values, double-extracted
 by people, is needed before accuracy figures are reported in the manuscript.
+
+## Re-extraction of six papers (17 December 2026)
+
+Started on 17 December 2026, codebook v0.2, same instructions as the run above.
+
+- **Why:** for six papers the text that both extractors and the adjudicator read
+  had been made from a preprint or earlier copy. The published PDFs were filed
+  afterwards with the date of their download, `scripts/10_prepare_text.py`
+  compares file dates, and so the text was not made again. Found on 17 December
+  2026 when the scripts were compared with their port (extractSR).
+- **Units:** the paper values (25 fields each) of 01_Hamilton_2024 (task 2378),
+  01_Fabbri_2021 (2385), 06_Hao_2022 (2395_p3), 03_Mafirakureva_2023 (2416_p2),
+  02_Heath_2018 (2429_p2) and 04_Gabrio_2020 (2430_p2); listed in
+  `extraction/reextraction_units.csv`. The other papers and the code units of
+  these tasks were not extracted again: their sources had not changed.
+- **Method:** the stale text files were removed and made again from the
+  published PDFs. `scripts/16_reextract_units.py` wrote one task per paper;
+  each was answered once by Claude Haiku 5.5 (`claude-haiku-5-5`) and once by
+  Claude Sonnet 5.5 (`claude-sonnet-5-5`) as subagents of Claude Code, each in
+  a fresh context, told not to read the earlier output or `values.csv`. The
+  new answers replaced the old ones for these papers in the extractors' files;
+  `scripts/12` and `14` were run as a whole; the disputed fields of the six
+  papers went to one Claude Sonnet 5.5 adjudicator per task, blind as before;
+  `scripts/15` merged. The run was led by Claude Fable 5.2 (`claude-fable-5-2`),
+  which extracted nothing itself.
+- **Runs:** 12 extractor runs and 6 adjudications, none failed; about 1.29 million and
+  0.41 million tokens.
+- **Check:** of the 300 new answers (150 fields, two extractors) 299 passed; one
+  positive value came without a quote. Every quote is in the published text.
+- **Result for the six papers:** 132 fields agreed, 18 adjudicated, none unresolved
+  (before: 133 agreed, 15 adjudicated, 2 unresolved). 19 of the 150 values differ
+  from those extracted from the earlier copies, 11 of them in 02_Heath_2018.
+  No other row of `values.csv` changed.
+- **Not done:** the 150 values of the earlier extraction are not kept in the
+  repository after this commit; the extractors' superseded files are in
+  `data/cache/reextraction/superseded/` on the machine that ran it.
+
+Totals after the re-extraction:
+
+| | Fields | Share |
+|---|---|---|
+| Agreed by both extractors | 4132 | 89.9% |
+| Decided by the adjudicator | 458 | 10.0% |
+| Unresolved (left for a person) | 8 | 0.2% |
+| Total | 4598 | |
+
+Of the adjudicated fields, the adjudicator chose one extractor's answer in 351
+(Haiku's in 153, Sonnet's in 198), judged the two answers to mean the same in
+98, and rejected both in 9. Most often disputed: declared_origin (98),
+parameters (25), disciplines (25), survival_inputs (25), runtime (25),
+calibration (23), scenario_analysis (20), model_type (18).

@@ -88,7 +88,7 @@
    "file": "studies/2416_petedodd_HEdtree/papers/03_Mafirakureva_2023/main.pdf",
    "comment": "Note gave only the title (no year or journal). Resolved by Crossref on a close title match (note title is the prefix of the full title). PDF is a White Rose eprint, so pdf_version is submittedVersion (preprint); the version of record is at the DOI.",
    "paper_type": "economic_evaluation",
-   "pdf_version": "submittedVersion",
+   "pdf_version": "publishedVersion",
    "paper_names_repo": "yes",
    "repo_names_paper": "no",
    "source_record": ""

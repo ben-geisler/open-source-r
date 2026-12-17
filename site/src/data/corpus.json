@@ -6,15 +6,14 @@
 "n_papers": 114,
 "n_papers_with_text": 104,
 "n_code_units": 74,
-"n_queries": 30,
+"n_queries": 24,
 "queries_by_kind": {
 "eligibility": 8,
 "link": 7,
 "unit_of_analysis": 1,
 "missing_file": 4,
 "code_form": 3,
-"merge_candidate": 1,
-"re_extraction": 6
+"merge_candidate": 1
 },
 "merges": [
 {
@@ -74,9 +73,9 @@
 }
 ],
 "value_status": {
-"agreed": 4133,
-"adjudicated": 455,
-"unresolved": 10
+"agreed": 4132,
+"adjudicated": 458,
+"unresolved": 8
 },
 "n_values": 4598,
 "similarity": [

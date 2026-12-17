@@ -2760,7 +2760,7 @@ task,covidence_id,unit,unit_id,key,status,h_value,s_value,h_check,s_check
 2378,2378,paper,01_Hamilton_2024,disciplines,agreed,epidemiology_public_health,epidemiology_public_health,ok,ok
 2378,2378,paper,01_Hamilton_2024,disease_area,disputed,v_mental_behavioural,not_applicable,ok,ok
 2378,2378,paper,01_Hamilton_2024,intervention_type,agreed,not_applicable,not_applicable,ok,ok
-2378,2378,paper,01_Hamilton_2024,setting_country,agreed,australia,australia,ok,ok
+2378,2378,paper,01_Hamilton_2024,setting_country,disputed,australia,not_applicable,ok,ok
 2378,2378,paper,01_Hamilton_2024,analysis_type,agreed,not_applicable,not_applicable,ok,ok
 2378,2378,paper,01_Hamilton_2024,perspective,disputed,not_applicable,not_reported,ok,ok
 2378,2378,paper,01_Hamilton_2024,outcome_measure,agreed,not_applicable,not_applicable,ok,ok
@@ -2768,15 +2768,15 @@ task,covidence_id,unit,unit_id,key,status,h_value,s_value,h_check,s_check
 2378,2378,paper,01_Hamilton_2024,time_horizon,agreed,not_applicable,not_applicable,ok,ok
 2378,2378,paper,01_Hamilton_2024,n_strategies,agreed,not_applicable,not_applicable,ok,ok
 2378,2378,paper,01_Hamilton_2024,cheers_cited,agreed,no,no,ok,ok
-2378,2378,paper,01_Hamilton_2024,model_type,disputed,other,not_applicable,ok,ok
+2378,2378,paper,01_Hamilton_2024,model_type,agreed,other,other,ok,ok
 2378,2378,paper,01_Hamilton_2024,n_health_states,agreed,not_applicable,not_applicable,ok,ok
 2378,2378,paper,01_Hamilton_2024,cycle_length,agreed,not_applicable,not_applicable,ok,ok
 2378,2378,paper,01_Hamilton_2024,calibration,agreed,none,none,ok,ok
 2378,2378,paper,01_Hamilton_2024,dsa,agreed,no,no,ok,ok
 2378,2378,paper,01_Hamilton_2024,scenario_analysis,agreed,no,no,ok,ok
 2378,2378,paper,01_Hamilton_2024,runtime,agreed,not_reported,not_reported,ok,ok
-2378,2378,paper,01_Hamilton_2024,declared_origin,agreed,none,none,ok,ok
-2378,2378,paper,01_Hamilton_2024,code_location_stated,agreed,https://github.com/ready4-dev/; https://zenodo.org/communities/ready4,https://github.com/ready4-dev/; https://zenodo.org/communities/ready4,ok,ok
+2378,2378,paper,01_Hamilton_2024,declared_origin,disputed,hamilton et al. 2022 (ref. 46),none,ok,ok
+2378,2378,paper,01_Hamilton_2024,code_location_stated,agreed,https://www.ready4-dev.com; https://github.com/ready4-dev/; https://zenodo.org/communities/ready4,https://github.com/ready4-dev/; https://zenodo.org/communities/ready4,ok,ok
 2378,2378,paper,01_Hamilton_2024,code_host,agreed,github,github,ok,ok
 2378,2378,repo,ready4-dev__mimic,model_type,agreed,des,des,ok,ok
 2378,2378,repo,ready4-dev__mimic,time_dependency,agreed,not_applicable,not_applicable,ok,ok
@@ -3012,16 +3012,16 @@ task,covidence_id,unit,unit_id,key,status,h_value,s_value,h_check,s_check
 2385,2385,paper,01_Fabbri_2021,corr_country,agreed,united kingdom,united kingdom,ok,ok
 2385,2385,paper,01_Fabbri_2021,sector,agreed,academia,academia,ok,ok
 2385,2385,paper,01_Fabbri_2021,sectors_all,agreed,academia,academia,ok,ok
-2385,2385,paper,01_Fabbri_2021,funding,agreed,foundation; industry; public,foundation; industry; public,ok,ok
+2385,2385,paper,01_Fabbri_2021,funding,agreed,industry; public,industry; public,ok,ok
 2385,2385,paper,01_Fabbri_2021,disciplines,disputed,clinical_medicine; other,clinical_medicine,ok,ok
 2385,2385,paper,01_Fabbri_2021,disease_area,agreed,v_mental_behavioural,v_mental_behavioural,ok,ok
 2385,2385,paper,01_Fabbri_2021,intervention_type,agreed,diagnostic,diagnostic,ok,ok
 2385,2385,paper,01_Fabbri_2021,setting_country,agreed,united kingdom,united kingdom,ok,ok
 2385,2385,paper,01_Fabbri_2021,analysis_type,agreed,cost_utility,cost_utility,ok,ok
-2385,2385,paper,01_Fabbri_2021,perspective,agreed,health_care_payer,health_care_payer,ok,ok
+2385,2385,paper,01_Fabbri_2021,perspective,agreed,health_care_payer,health_care_payer,ok,quote_missing
 2385,2385,paper,01_Fabbri_2021,outcome_measure,agreed,qaly,qaly,ok,ok
 2385,2385,paper,01_Fabbri_2021,time_horizon_type,agreed,fixed,fixed,ok,ok
-2385,2385,paper,01_Fabbri_2021,time_horizon,disputed,three years,3 years,ok,ok
+2385,2385,paper,01_Fabbri_2021,time_horizon,agreed,3 years,3 years,ok,ok
 2385,2385,paper,01_Fabbri_2021,n_strategies,agreed,3,3,ok,ok
 2385,2385,paper,01_Fabbri_2021,cheers_cited,agreed,no,no,ok,ok
 2385,2385,paper,01_Fabbri_2021,model_type,agreed,cohort_stm,cohort_stm,ok,ok
@@ -3571,11 +3571,11 @@ task,covidence_id,unit,unit_id,key,status,h_value,s_value,h_check,s_check
 2395_p3,2395,paper,05_Karlsson_2019,code_host,agreed,github,github,ok,ok
 2395_p3,2395,paper,06_Hao_2022,corr_country,agreed,sweden,sweden,ok,ok
 2395_p3,2395,paper,06_Hao_2022,sector,agreed,academia,academia,ok,ok
-2395_p3,2395,paper,06_Hao_2022,sectors_all,disputed,academia; government_or_hta,academia,ok,ok
+2395_p3,2395,paper,06_Hao_2022,sectors_all,agreed,academia,academia,ok,ok
 2395_p3,2395,paper,06_Hao_2022,funding,agreed,foundation; public,foundation; public,ok,ok
 2395_p3,2395,paper,06_Hao_2022,disciplines,agreed,clinical_medicine; epidemiology_public_health; other; statistics,clinical_medicine; epidemiology_public_health; other; statistics,ok,ok
 2395_p3,2395,paper,06_Hao_2022,disease_area,agreed,ii_neoplasms,ii_neoplasms,ok,ok
-2395_p3,2395,paper,06_Hao_2022,intervention_type,disputed,diagnostic; screening,screening,ok,ok
+2395_p3,2395,paper,06_Hao_2022,intervention_type,agreed,screening,screening,ok,ok
 2395_p3,2395,paper,06_Hao_2022,setting_country,agreed,sweden,sweden,ok,ok
 2395_p3,2395,paper,06_Hao_2022,analysis_type,agreed,cost_utility,cost_utility,ok,ok
 2395_p3,2395,paper,06_Hao_2022,perspective,agreed,both,both,ok,ok
@@ -3587,13 +3587,13 @@ task,covidence_id,unit,unit_id,key,status,h_value,s_value,h_check,s_check
 2395_p3,2395,paper,06_Hao_2022,model_type,agreed,individual_stm,individual_stm,ok,ok
 2395_p3,2395,paper,06_Hao_2022,n_health_states,agreed,not_reported,not_reported,ok,ok
 2395_p3,2395,paper,06_Hao_2022,cycle_length,agreed,not_reported,not_reported,ok,ok
-2395_p3,2395,paper,06_Hao_2022,calibration,disputed,calibrated to swedish incidence and erspc effect (method not described),natural history model calibrated to swedish incidence and erspc screening effect and biopsy compliance,ok,ok
+2395_p3,2395,paper,06_Hao_2022,calibration,agreed,calibrated to swedish pca incidence and erspc incidence rate ratio,natural history model calibrated to swedish pca incidence and erspc incidence rate ratio (method not stated),ok,ok
 2395_p3,2395,paper,06_Hao_2022,dsa,agreed,yes,yes,ok,ok
 2395_p3,2395,paper,06_Hao_2022,scenario_analysis,disputed,no,yes,ok,ok
 2395_p3,2395,paper,06_Hao_2022,runtime,agreed,not_reported,not_reported,ok,ok
-2395_p3,2395,paper,06_Hao_2022,declared_origin,agreed,none,none,ok,ok
+2395_p3,2395,paper,06_Hao_2022,declared_origin,disputed,karlsson et al. 2019 natural history model (ref. 14),"natural history model (karlsson 2019, plos one)",ok,ok
 2395_p3,2395,paper,06_Hao_2022,code_location_stated,agreed,not_reported,not_reported,ok,ok
-2395_p3,2395,paper,06_Hao_2022,code_host,agreed,none,none,ok,ok
+2395_p3,2395,paper,06_Hao_2022,code_host,disputed,unclear,none,ok,ok
 2398,2398,paper,01_Meier_2026,corr_country,agreed,switzerland,switzerland,ok,ok
 2398,2398,paper,01_Meier_2026,sector,agreed,academia,academia,ok,ok
 2398,2398,paper,01_Meier_2026,sectors_all,agreed,academia; industry,academia; industry,ok,ok
@@ -4051,7 +4051,7 @@ task,covidence_id,unit,unit_id,key,status,h_value,s_value,h_check,s_check
 2416_p2,2416,paper,03_Mafirakureva_2023,cycle_length,agreed,not_applicable,not_applicable,ok,ok
 2416_p2,2416,paper,03_Mafirakureva_2023,calibration,agreed,none,none,ok,ok
 2416_p2,2416,paper,03_Mafirakureva_2023,dsa,agreed,yes,yes,ok,ok
-2416_p2,2416,paper,03_Mafirakureva_2023,scenario_analysis,agreed,yes,yes,ok,ok
+2416_p2,2416,paper,03_Mafirakureva_2023,scenario_analysis,disputed,no,yes,ok,ok
 2416_p2,2416,paper,03_Mafirakureva_2023,runtime,agreed,not_reported,not_reported,ok,ok
 2416_p2,2416,paper,03_Mafirakureva_2023,declared_origin,agreed,none,none,ok,ok
 2416_p2,2416,paper,03_Mafirakureva_2023,code_location_stated,agreed,https://github.com/petedodd/contact,https://github.com/petedodd/contact,ok,ok
@@ -4108,29 +4108,29 @@ task,covidence_id,unit,unit_id,key,status,h_value,s_value,h_check,s_check
 2429,2429,repo,annaheath__EVSI,paradigm,agreed,functional,functional,note_only,note_only
 2429,2429,repo,annaheath__EVSI,parameters,disputed,input_file; parameter_object,input_file,ok,note_only
 2429,2429,repo,annaheath__EVSI,style_framework,agreed,none,none,ok,ok
-2429_p2,2429,paper,02_Heath_2018,corr_country,agreed,not_reported,not_reported,ok,ok
-2429_p2,2429,paper,02_Heath_2018,sector,agreed,not_reported,not_reported,ok,ok
-2429_p2,2429,paper,02_Heath_2018,sectors_all,agreed,not_reported,not_reported,ok,ok
-2429_p2,2429,paper,02_Heath_2018,funding,agreed,industry; public,industry; public,ok,ok
-2429_p2,2429,paper,02_Heath_2018,disciplines,agreed,not_reported,not_reported,ok,ok
-2429_p2,2429,paper,02_Heath_2018,disease_area,disputed,not_applicable,ii_neoplasms,ok,ok
-2429_p2,2429,paper,02_Heath_2018,intervention_type,disputed,not_applicable,drug,ok,ok
-2429_p2,2429,paper,02_Heath_2018,setting_country,disputed,not_applicable,not_reported,ok,ok
+2429_p2,2429,paper,02_Heath_2018,corr_country,agreed,united kingdom,united kingdom,ok,ok
+2429_p2,2429,paper,02_Heath_2018,sector,agreed,academia,academia,ok,ok
+2429_p2,2429,paper,02_Heath_2018,sectors_all,agreed,academia,academia,ok,ok
+2429_p2,2429,paper,02_Heath_2018,funding,disputed,unclear,industry; public,ok,ok
+2429_p2,2429,paper,02_Heath_2018,disciplines,agreed,statistics,statistics,ok,ok
+2429_p2,2429,paper,02_Heath_2018,disease_area,disputed,unclear,not_applicable,ok,ok
+2429_p2,2429,paper,02_Heath_2018,intervention_type,agreed,drug,drug,ok,ok
+2429_p2,2429,paper,02_Heath_2018,setting_country,disputed,not_reported,not_applicable,ok,ok
 2429_p2,2429,paper,02_Heath_2018,analysis_type,disputed,cost_utility; other,other,ok,ok
 2429_p2,2429,paper,02_Heath_2018,perspective,agreed,not_reported,not_reported,ok,ok
-2429_p2,2429,paper,02_Heath_2018,outcome_measure,agreed,qaly,qaly,ok,ok
+2429_p2,2429,paper,02_Heath_2018,outcome_measure,disputed,natural_units; qaly,qaly,ok,ok
 2429_p2,2429,paper,02_Heath_2018,time_horizon_type,agreed,not_reported,not_reported,ok,ok
 2429_p2,2429,paper,02_Heath_2018,time_horizon,agreed,not_reported,not_reported,ok,ok
 2429_p2,2429,paper,02_Heath_2018,n_strategies,agreed,2,2,ok,ok
 2429_p2,2429,paper,02_Heath_2018,cheers_cited,agreed,no,no,ok,ok
-2429_p2,2429,paper,02_Heath_2018,model_type,agreed,cohort_stm,cohort_stm,ok,ok
+2429_p2,2429,paper,02_Heath_2018,model_type,disputed,unclear,cohort_stm,ok,ok
 2429_p2,2429,paper,02_Heath_2018,n_health_states,agreed,4,4,ok,ok
 2429_p2,2429,paper,02_Heath_2018,cycle_length,agreed,not_reported,not_reported,ok,ok
 2429_p2,2429,paper,02_Heath_2018,calibration,agreed,none,none,ok,ok
 2429_p2,2429,paper,02_Heath_2018,dsa,agreed,no,no,ok,ok
 2429_p2,2429,paper,02_Heath_2018,scenario_analysis,agreed,no,no,ok,ok
-2429_p2,2429,paper,02_Heath_2018,runtime,disputed,"108-129 s (500 000 nested simulations) and 9-17 s (5 000), for one evsi estimate",108-129 seconds per evsi estimate (500 000 simulations); 9-17 seconds (5 000),ok,ok
-2429_p2,2429,paper,02_Heath_2018,declared_origin,disputed,baio 2012 chemotherapy model (ref 21),"chemotherapy model (baio 2012, bayesian methods in health economics)",ok,ok
+2429_p2,2429,paper,02_Heath_2018,runtime,disputed,"108-129 s for 500,000 simulations; 9-17 s for 5000 simulations (one evsi estimate)","108-129 seconds per evsi estimate (500,000 simulations); 9-17 seconds (5000)",ok,ok
+2429_p2,2429,paper,02_Heath_2018,declared_origin,disputed,"baio 2012, bayesian methods in health economics (ref. 21)","model of new chemotherapy vs standard of care (baio 2012, bayesian methods in health economics)",ok,ok
 2429_p2,2429,paper,02_Heath_2018,code_location_stated,agreed,supplementary material,supplementary material,ok,ok
 2429_p2,2429,paper,02_Heath_2018,code_host,agreed,supplement,supplement,ok,ok
 2429_p2,2429,paper,03_Heath_2019,corr_country,agreed,not_reported,not_reported,ok,ok
@@ -4213,7 +4213,7 @@ task,covidence_id,unit,unit_id,key,status,h_value,s_value,h_check,s_check
 2430_p2,2430,paper,04_Gabrio_2020,corr_country,agreed,united kingdom,united kingdom,ok,ok
 2430_p2,2430,paper,04_Gabrio_2020,sector,agreed,academia,academia,ok,ok
 2430_p2,2430,paper,04_Gabrio_2020,sectors_all,agreed,academia,academia,ok,ok
-2430_p2,2430,paper,04_Gabrio_2020,funding,disputed,foundation; public; unclear,foundation; industry; public,ok,ok
+2430_p2,2430,paper,04_Gabrio_2020,funding,agreed,foundation; industry; public,foundation; industry; public,ok,ok
 2430_p2,2430,paper,04_Gabrio_2020,disciplines,agreed,statistics,statistics,ok,ok
 2430_p2,2430,paper,04_Gabrio_2020,disease_area,agreed,v_mental_behavioural,v_mental_behavioural,ok,ok
 2430_p2,2430,paper,04_Gabrio_2020,intervention_type,agreed,service,service,ok,ok

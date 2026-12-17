@@ -44,7 +44,7 @@
    "file": "studies/2378_ready4_dev_mimic/papers/01_Hamilton_2024/main.pdf",
    "comment": "Discovered, not in the note. Chosen as the closest peer-reviewed methods paper: mimic's DESCRIPTION says it is 'Designed for use with the ready4 framework', and this paper describes that framework. The PDF saved by fetch_paper.py is the arXiv preprint (arxiv.org/pdf/2310.14138, submittedVersion), no",
    "paper_type": "software",
-   "pdf_version": "submittedVersion",
+   "pdf_version": "publishedVersion",
    "paper_names_repo": "no",
    "repo_names_paper": "no",
    "source_record": ""

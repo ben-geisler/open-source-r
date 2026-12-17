@@ -88,7 +88,7 @@
    "file": "studies/2383_hesim_dev_hesim/papers/03_Zafari_2026/main.pdf",
    "comment": "The PDF fetched is the medRxiv preprint (2025), not the JAMA Network Open version. Type judged from title and PDF.",
    "paper_type": "economic_evaluation",
-   "pdf_version": "submittedVersion",
+   "pdf_version": "publishedVersion",
    "paper_names_repo": "yes",
    "repo_names_paper": "no",
    "source_record": "2405"

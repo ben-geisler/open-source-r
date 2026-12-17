@@ -61,7 +61,7 @@
    "file": "studies/2430_AnGabrio_missingHE/papers/04_Gabrio_2020/main.pdf",
    "comment": "Discovered from inst/REFERENCES.bib. Year 2020 is the bib's (journal volume 183, 2020); Crossref gives 2019 for online publication. Methods paper; its abstract says the case is a cost-effectiveness study of a treatment for intellectual disability and challenging behaviour (the PBS trial data).",
    "paper_type": "methods_or_tutorial",
-   "pdf_version": "submittedVersion",
+   "pdf_version": "publishedVersion",
    "paper_names_repo": "no",
    "repo_names_paper": "yes",
    "source_record": ""
