@@ -40,7 +40,7 @@ code, .mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; f
 }
 
 /* ---- Page band: the one large colour field of a page ----------------------- */
-.band { background: var(--blue); color: var(--on-dark); padding: 30px 0 30px; }
+.band { background: var(--blue); color: var(--on-dark); padding: 26px 0 26px; }
 .band h1.wide { max-width: none; }
 .band a { color: inherit; }
 .band :focus-visible { outline-color: var(--on-dark); }
@@ -49,7 +49,7 @@ code, .mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; f
 .band--tone :focus-visible { outline-color: var(--ink); }
 .band--green { background: var(--green-tone); color: var(--ink); }
 .crumb { font-size: 14px; margin: 0 0 20px; }
-.section { padding-top: 25px; padding-bottom: 50px; }
+.section { padding-top: 20px; padding-bottom: 50px; }
 .section > .cols > div > section:first-child > h2, .section > section:first-child > h2 { margin-top: 35px; }
 
 /* ---- Filters ---------------------------------------------------------------- */
@@ -78,8 +78,8 @@ select.field { padding-right: 40px; background-image: linear-gradient(45deg, tra
 .table-wrap { border: 1px solid var(--line); }
 @media (min-width: 769px) and (max-width: 1100px) { .table-wrap { overflow-x: auto; } }
 .cat { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.4; }
-.cat th, .cat td { padding: 9px 15px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
-.cat thead th { position: sticky; top: 0; background: var(--surface); font-weight: 700; white-space: nowrap; border-bottom: 2px solid var(--dark); z-index: 1; }
+.cat th, .cat td { padding: 8px 15px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.cat thead th { position: sticky; top: 0; background: var(--surface); font-weight: 700; white-space: nowrap; border-bottom: 0; box-shadow: inset 0 -2px 0 var(--dark); z-index: 1; }
 .cat tbody tr:nth-child(2n+1) td { background: var(--zebra); }
 .cat tbody tr:hover td { background: var(--tile-hover); }
 .cat td.num, .cat th.num { text-align: right; }
@@ -204,8 +204,9 @@ th[aria-sort="descending"] .sort::after { border-top-color: var(--ink); }
 }
 
 /* Catalogue cells link to the evidence for that value; the underline appears on hover, as on UiO read-more links */
-.cat a.cell { text-decoration-color: transparent; }
-.cat a.cell:hover, .cat a.cell:focus-visible { text-decoration-color: currentColor; }
+.cat a.cell { text-decoration-color: var(--rule); }
+.cat a.cell:hover, .cat a.cell:focus-visible { text-decoration-color: transparent; }
+.cat td { white-space: nowrap; } .cat td.model, .cat td[data-l="Disease area"], .cat td[data-l="Type"], .cat td[data-l="Licence"] { white-space: normal; }
 .sortby { display: none; }
 input[type="checkbox"] { accent-color: var(--dark); width: 18px; height: 18px; vertical-align: -3px; margin-right: 6px; }
 [aria-invalid="true"] { outline: 2px solid var(--red); outline-offset: 2px; }
@@ -227,8 +228,6 @@ details[open] > summary::before { transform: translateY(-4px) rotate(45deg); }
   .cat td { padding: 0; border: 0; text-align: left !important; }
   .cat td.model { width: auto; min-width: 0; margin-bottom: 8px; }
   .cat .model .t { -webkit-line-clamp: 3; line-clamp: 3; }
-  .cat td:not(.model) { display: inline; font-size: 15px; }
+  .cat td:not(.model) { display: inline-block; white-space: nowrap !important; margin: 0 16px 2px 0; font-size: 15px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; vertical-align: top; }
   .cat td:not(.model)::before { content: attr(data-l) ": "; color: var(--ink-secondary); }
-  .cat td:not(.model)::after { content: "  ·  "; color: var(--rule); white-space: pre; }
-  .cat td:last-child::after { content: ""; }
 }

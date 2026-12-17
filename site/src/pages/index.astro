@@ -50,13 +50,12 @@ const hasValues = models.some((m) => m.has_values);
 
   <div class="uio-app-wrapper section">
     <div class="result-line">
-      <p id="count" aria-live="polite" style="margin:0"><strong>{models.length}</strong> of {models.length} records: {corpus.n_models} models and {corpus.n_frameworks} framework packages</p>
-      <p style="margin:0">
+      <p style="margin:0"><span id="count" aria-live="polite"><strong>{models.length}</strong> of {models.length} records: {corpus.n_models} models and {corpus.n_frameworks} framework packages</span>. Extracted by two AI models and scripts; <strong>no value has been checked by a person yet</strong>.{!hasValues && ' Model type, disease area and setting are still being extracted.'}</p>
+      <p style="margin:0;white-space:nowrap">
         <label><input type="checkbox" id="f-fw" checked /> Include framework packages</label>
         <button type="button" class="linkbutton" id="reset" hidden style="margin-left:25px">Clear filters</button>
       </p>
     </div>
-    <p class="small" style="margin:0 0 15px;max-width:1000px">Values were extracted by two AI models and by scripts. <strong>No value has been checked by a person yet.</strong> Select a value to see the sentence or line of code it comes from.{!hasValues && ' Model type, disease area and setting are still being extracted.'}</p>
     <p class="sortby"><label for="sortby">Sort by</label>
       <select class="field" id="sortby">
         <option value="year:descending">Newest first</option><option value="label:ascending">Model name</option>
@@ -95,7 +94,7 @@ const hasValues = models.some((m) => m.has_values);
               <td class="num" data-l="Year">{m.year}</td>
               <td data-l="Type">{m.model_type ? <a class="cell" href={`${base}/models/${m.id}/#v-model_type-${m.has_code ? 'repo' : 'paper'}`}>{parts(m.model_type).map(short).join(', ')}</a> : <span class="pending" title="Not extracted">–</span>}</td>
               <td data-l="Disease area">{m.disease ? <a class="cell" href={`${base}/models/${m.id}/#v-disease_area-paper`}>{word(m.disease)}</a> : <span class="pending" title="Not extracted">–</span>}</td>
-              <td data-l="Setting">{m.setting && !['not_applicable', 'not_reported'].includes(m.setting) ? <a class="cell" href={`${base}/models/${m.id}/#v-setting_country-paper`}>{m.setting}</a> : <span class="pending">–</span>}</td>
+              <td data-l="Setting">{m.setting && !['not_applicable', 'not_reported'].includes(m.setting) ? <a class="cell" href={`${base}/models/${m.id}/#v-setting_country-paper`} title={m.setting}>{parts(m.setting)[0]}{parts(m.setting).length > 1 ? ` +${parts(m.setting).length - 1}` : ''}</a> : <span class="pending">–</span>}</td>
               <td data-l="Code">{m.code_url ? <a href={m.code_url} rel="noopener">{word(m.host)}</a> : (m.host ? word(m.host) : <span class="pending">None found</span>)}</td>
               <td data-l="Licence">{m.license ? <a class="cell" href={`${base}/models/${m.id}/#v-license-repo`}>{m.license === 'none' ? 'No licence' : word(m.license)}</a> : <span class="pending">–</span>}</td>
               <td class="num" data-l="Lines of R">{m.loc !== '' ? <a class="cell" href={`${base}/models/${m.id}/#v-size-repo`}>{num(m.loc)}</a> : <span class="pending">–</span>}</td>

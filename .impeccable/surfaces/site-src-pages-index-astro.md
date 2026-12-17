@@ -12,6 +12,13 @@ primary_target: "site/src/pages/index.astro"
 related_targets: []
 ---
 
+---
+version: 1
+slug: "site-src-pages-index-astro"
+primary_target: "site/src/pages/index.astro"
+related_targets: []
+---
+
 # Catalogue site (all routes under site/src/pages)
 
 Scope: the whole static site. Visitor mode: Operate for the catalogue, model pages and review; Read for methods.
@@ -28,7 +35,7 @@ OWN-WORLD: UiO application frame: dark identity bar, app name row, black footer.
 
 STORY: The visitor sees how many models exist, narrows to theirs by type, disease or package, opens one, and reads the evidence under any value. They leave knowing whether the code is usable and how far to trust each cell.
 
-FIRST VIEWPORT: Desktop 1440 by 900: header (about 150px); blue field about 250px tall with a one-sentence h1 at 50px on the left spanning 1000px, and one row of filters beneath it (search field, model type, disease area, class); directly below, the table header and about six rows. On a phone each record is a short block with its values folded under the title and a Sort by select. The primary action is the search field.
+FIRST VIEWPORT: Desktop 1440 by 900: header (about 150px); blue field about 220px tall with a one-sentence h1 at 50px on the left spanning 1000px, and one row of filters beneath it (search field, model type, disease area, class); directly below, the table header and at least six rows. On a phone each record is a short block with its values folded under the title and a Sort by select. The primary action is the search field.
 
 FORM: Filter-first index. Pinned by the request, not rolled: "displaying the studies with their meta data (make them sortable etc.) and the extraction items" and "we will use the UiO designsystem". The filters are search, model type, disease area, health-economics package and licence; the model/framework class is a checkbox on the count line. seed: none (pinned)
 

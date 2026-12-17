@@ -51,7 +51,7 @@ const diseaseBars = count(models.filter((m) => m.cls === 'model').map((m) => m.d
 const pairs = corpus.similarity.filter((s) => s.c >= 0.1).sort((a, b) => b.c - a.c);
 const order = [];
 for (const s of pairs) for (const k of [s.a, s.b]) if (!order.includes(k)) order.push(k);
-const A = { label: 250, row: 26, pad: 20 };
+const A = { label: 320, row: 26, pad: 20 };
 const ay = (k) => A.pad + order.indexOf(k) * A.row;
 const maxSpan = Math.max(1, ...pairs.map((s) => Math.abs(ay(s.a) - ay(s.b))));
 const arcW = A.label + 40 + maxSpan / 2 + 90, arcH = A.pad * 2 + order.length * A.row;

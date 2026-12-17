@@ -22,7 +22,7 @@ const WORDS = {
 const ICD = { I: 'Infectious diseases', II: 'Neoplasms', III: 'Blood and immune', IV: 'Endocrine and metabolic', V: 'Mental and behavioural',
   VI: 'Nervous system', VII: 'Eye', VIII: 'Ear', IX: 'Circulatory', X: 'Respiratory', XI: 'Digestive', XII: 'Skin',
   XIII: 'Musculoskeletal', XIV: 'Genitourinary', XV: 'Pregnancy and childbirth', XVI: 'Perinatal', XVII: 'Congenital',
-  XVIII: 'Symptoms and signs', XIX: 'Injury and poisoning', XX: 'External causes', XXI: 'Health services', XXII: 'Special purposes (incl. COVID-19)' };
+  XVIII: 'Symptoms and signs', XIX: 'Injury and poisoning', XX: 'External causes', XXI: 'Health services', XXII: 'COVID-19 (special codes)' };
 
 export function word(v) {
   const s = String(v);
