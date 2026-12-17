@@ -6,14 +6,15 @@
 "n_papers": 114,
 "n_papers_with_text": 104,
 "n_code_units": 74,
-"n_queries": 24,
+"n_queries": 30,
 "queries_by_kind": {
 "eligibility": 8,
 "link": 7,
 "unit_of_analysis": 1,
 "missing_file": 4,
 "code_form": 3,
-"merge_candidate": 1
+"merge_candidate": 1,
+"re_extraction": 6
 },
 "merges": [
 {

@@ -3103,7 +3103,7 @@
 "group": "G03",
 "paper_links_repo": "False",
 "repo_cites_paper": "False",
-"n_queries": 1,
+"n_queries": 2,
 "has_values": true
 },
 {
@@ -3290,7 +3290,7 @@
 "group": "",
 "paper_links_repo": "True",
 "repo_cites_paper": "False",
-"n_queries": 1,
+"n_queries": 2,
 "has_values": true
 },
 {
@@ -3520,7 +3520,7 @@
 "group": "G07",
 "paper_links_repo": "True",
 "repo_cites_paper": "False",
-"n_queries": 1,
+"n_queries": 2,
 "has_values": true
 },
 {
@@ -3885,7 +3885,7 @@
 "group": "",
 "paper_links_repo": "True",
 "repo_cites_paper": "False",
-"n_queries": 1,
+"n_queries": 2,
 "has_values": true
 },
 {
@@ -3945,7 +3945,7 @@
 "group": "G02",
 "paper_links_repo": "False",
 "repo_cites_paper": "False",
-"n_queries": 1,
+"n_queries": 2,
 "has_values": true
 },
 {
@@ -4009,7 +4009,7 @@
 "group": "",
 "paper_links_repo": "False",
 "repo_cites_paper": "False",
-"n_queries": 0,
+"n_queries": 1,
 "has_values": true
 },
 {

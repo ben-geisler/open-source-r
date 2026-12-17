@@ -38,7 +38,8 @@ ORDER = {"unresolved": 0, "single": 1, "adjudicated": 2, "agreed": 3}
 HOW = {"agreed": "Agreed", "adjudicated": "Adjudicated", "unresolved": "Unresolved", "single": "One extractor only"}
 KIND = {"eligibility": "Does the record meet the inclusion rule?", "link": "Is this the right code for the paper?",
         "unit_of_analysis": "Is this a model at all?", "missing_file": "A file is missing (see also 'Papers to find')",
-        "code_form": "The code is in an unusual form", "merge_candidate": "Should two records be merged?"}
+        "code_form": "The code is in an unusual form", "merge_candidate": "Should two records be merged?",
+        "re_extraction": "The paper values will be extracted again"}
 DARK, BLUE, TINT = "18191C", "3E31D6", "ECEBFB"
 STORED = {".zip", ".gz", ".rdata", ".rda", ".rds", ".png", ".jpg", ".jpeg", ".xlsx", ".docx", ".pptx", ".7z", ".mp4"}
 
