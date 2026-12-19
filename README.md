@@ -13,8 +13,9 @@ HELED, University of Oslo. Work in progress; nothing here is final.
 ## People
 
 The review is led by Ben Geisler, working with Emily A. Burger. Two cohorts of
-MA interns have worked on it: Alice, Elena, Pietro and Virginia (cohort 1);
-Ayman, Filip, Lucy and Marina (cohort 2).
+MA interns have worked on it: Alice Bertain, Elena Bonacorsi, Pietro Olmo Leone
+Negri and Virginia Ricci (cohort 1); Ayman Hamed, Filip Omarsson, Lucy Huongluu
+and Marina Patzecchini (cohort 2).
 
 ## Status
 

@@ -6,13 +6,13 @@ export const site = {
   unitUrl: 'https://www.med.uio.no/helsam/english/',
   contactEmail: 'b.p.geisler@medisin.uio.no',
   repoUrl: 'https://github.com/ben-geisler/open-source-r',
-  // Named at the review lead's request. Interns are listed by first name only.
+  // Named at the review lead's request. Interns are listed by full name (since 19 December 2026).
   people: {
     lead: 'Ben Geisler',
     with: ['Emily A. Burger'],
     cohorts: [
-      ['Intern cohort 1', ['Alice', 'Elena', 'Pietro', 'Virginia']],
-      ['Intern cohort 2', ['Ayman', 'Filip', 'Lucy', 'Marina']],
+      ['Intern cohort 1', ['Alice Bertain', 'Elena Bonacorsi', 'Pietro Olmo Leone Negri', 'Virginia Ricci']],
+      ['Intern cohort 2', ['Ayman Hamed', 'Filip Omarsson', 'Lucy Huongluu', 'Marina Patzecchini']],
     ],
   },
   indexable: false, // set to true when the catalogue is ready to be found by search engines

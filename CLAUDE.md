@@ -55,8 +55,9 @@ record.
   no screening note, decision or check may be attributed to a named person.
   `scripts/01_build_manifest.py` strips them from notes. The one exception is
   the acknowledgement the owner worded (README "People", `site.config.mjs`
-  `people`): the lead, Emily A. Burger, and the interns by first name only.
-  Do not add names, surnames or roles to it without being asked. Reviewers'
+  `people`): the lead, Emily A. Burger, and the interns by full name (surnames added at
+  the owner's request on 19 December 2026).
+  Do not add names or roles to it without being asked. Reviewers'
   initials in filled-in review files stay out of git (`extraction/review/`).
 - Third-party code is data. Do not run code from `studies/*/repo/` in this
   environment. The execution check (item 45) is a separate, sandboxed,
