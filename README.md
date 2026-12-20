@@ -26,7 +26,7 @@ and Marina Patzecchini (cohort 2).
 | 2b | Extraction: 65 items | Scripted items computed; AI extraction done by two models and adjudicated; human check of every value being started (see Human check below) |
 | 3 | Website and manuscript | Site published from `site/` by GitHub Actions; no value on it has been checked by a person yet |
 
-Registration (PROSPERO) and snowballing are part of Phase 2.
+Registration (OSF) and snowballing are part of Phase 2.
 
 ## Sources searched
 
