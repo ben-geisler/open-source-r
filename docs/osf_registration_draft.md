@@ -3,10 +3,6 @@
 Template: Generalized Systematic Review Registration (OSF Registries). All
 fields of the template are mandatory; the headings below follow its order.
 
-Two markers must be gone before submission:
-
-- **TO FILL** - not recorded in the repository; only the review team knows it.
-- **PROPOSED** - wording that shapes the study, drafted for the review lead to accept or change.
 
 **Title.** Open-source R models for health economic evaluation: a scoping review
 
@@ -27,11 +23,11 @@ open-source R models exist and what characterises them. The units are
 decision-analytic models (their papers and their code), not patients or
 treatment effects. No meta-analysis is planned.
 
-**PROPOSED:** The review is reported according to PRISMA-ScR, the PRISMA extension
-for scoping reviews (Tricco et al. 2018, https://doi.org/10.7326/M18-0850).
+The review is reported according to PRISMA-ScR, the PRISMA extension for scoping
+reviews (Tricco et al. 2018, https://doi.org/10.7326/M18-0850).
 
-**TO FILL:** whether a written protocol exists, its date, and any guideline used
-to prepare it (for example PRISMA-P). If there is none, say so here.
+There is no separate written protocol. This registration is the protocol, written
+after the searches, screening and AI extraction.
 
 ### Review stages
 
@@ -59,38 +55,43 @@ descriptive results had been seen. No person had extracted or checked any value.
 | Pilot extraction | Done, 17 December 2026, six records |
 | Extraction by scripts and AI models | Done once for all available sources, 17 December 2026 |
 | Extraction and checking by people | Not started |
-| Snowballing | Not recorded as started. **TO FILL:** confirm |
+| Snowballing | Not started |
 | Execution check | Not started |
-| Synthesis | Preliminary: descriptive summaries of the unchecked values have been public on the project website since 17 December 2026. No manuscript analysis has been recorded. **TO FILL:** confirm |
+| Synthesis | Preliminary: descriptive summaries of the unchecked values have been public on the project website since 17 December 2026. No analysis for the manuscript has been done |
 
 What this registration can still fix in advance: the human check, the handling
 of eligibility doubts, snowballing, the execution check and the final synthesis.
 
 ### Start date
 
-**TO FILL:** actual start of the review. The earliest date on record is the
-first Zenodo search, 1 March 2026.
+1 March 2026
 
 ### End date
 
-**TO FILL**
+1 March 2027
 
 ### Background
 
-**PROPOSED:** Decision-analytic models inform decisions on the funding and use of
-health technologies. R is used to build such models, and some authors publish
-their code. Open code lets others check, reuse and adapt a model, but only if it
-can be found, is complete, is documented and may legally be reused. This review
+Decision-analytic models inform decisions on the funding and use of health
+technologies. R is used to build such models, and some authors publish their
+code. Open code lets others check, reuse and adapt a model, but only if it can be
+found, is complete, is documented and may legally be reused. This review
 identifies openly available R models that belong to at least one peer-reviewed
 paper, and describes who made them, what decisions they address, how they are
 built, and how transparent and reusable the code is.
 
-**TO FILL:** existing reviews on this or related topics, with citations, and what
-this one adds.
+An ISPOR Special Interest Group report (Henderson et al. 2025,
+https://doi.org/10.1016/j.jval.2025.01.019) searched eleven databases and
+repositories and found 182 open-source health economic models, most hosted on
+GitHub and most written in R. It reported where the models are hosted, their
+software, disease areas, model types, licences and sponsors. This review builds
+on it: it is limited to R, requires each model to be linked to a peer-reviewed
+paper, and examines the code itself (structure, dependencies, documentation and
+reproducibility). Its GitHub search repeats the report's search terms for the
+period after it, with a filter for R.
 
 ### Primary research questions
 
-**PROPOSED:**
 
 1. Which decision-analytic models for health economic evaluation, written in R
    and used in at least one peer-reviewed paper, have openly available code?
@@ -102,7 +103,6 @@ this one adds.
 
 ### Secondary research questions
 
-**PROPOSED:**
 
 1. Who develops these models, in which countries and sectors, and with what funding?
 2. Which R packages and other software do they depend on?
@@ -147,19 +147,18 @@ country income group, sector and funding source, used to describe the sample.
 
 ### Funding
 
-**TO FILL**
+No specific funding. The review is done as part of the team members' work at the
+University of Oslo.
 
 ### Conflicts of interest
 
-**TO FILL.** Consider declaring any role in validateHE.org, which may be used in a
-possible second paper on the same models.
+Ben Geisler develops validateHE.org, a tool for validating health economic
+models, which may be used in a separate paper on the models identified here. No
+other conflicts of interest.
 
 ### Overlapping authorships
 
-**TO FILL.** A search of the author names held in the project's manifests found no
-team member, but those lists do not name every co-author of every paper. Please
-confirm. If there is an overlap, that person does not check the values of the
-record concerned.
+No team member is an author of an included paper or repository.
 
 ---
 
@@ -167,11 +166,11 @@ record concerned.
 
 ### Databases
 
-| Source | Date searched |
-|---|---|
-| MEDLINE | 27 April 2026 |
-| Embase | 27 April 2026 |
-| Web of Science, all databases except MEDLINE | 20 April 2026 |
+| Source | Date searched | Records |
+|---|---|---|
+| MEDLINE | 27 April 2026 | 630 |
+| Embase | 27 April 2026 | 992 |
+| Web of Science | 20 April 2026 | 549 |
 
 ### Interfaces
 
@@ -181,61 +180,90 @@ MEDLINE and Embase: Ovid. Web of Science: its own interface.
 
 Code repositories and research archives were searched directly:
 
-| Source | Date searched |
-|---|---|
-| GitHub, by a script using its API | 20 April 2026 |
-| Zenodo | 1 March 2026, repeated 17 May 2026 |
-| OpenAIRE | 14 April 2026 |
-| OSF | 5 May 2026, no relevant hits |
+| Source | Date searched | Records |
+|---|---|---|
+| GitHub, by a script using its API | 20 April 2026 | 611 retrieved, 79 screened (see Screening) |
+| Zenodo | 1 March 2026, repeated 17 May 2026 | 40 |
+| OpenAIRE | 14 April 2026 | 152 |
+| OSF | 5 May 2026 | 5, none relevant, not exported |
 
 ### Inclusion and exclusion criteria
 
 Included if all of the following hold:
 
-- it is a decision-analytic model for health economic evaluation;
-- the model is written in R;
-- the code is openly available;
-- at least one peer-reviewed paper used that code.
+- It is a decision-analytic model used for a full economic evaluation of health
+  interventions: a cost-effectiveness, cost-utility or cost-benefit analysis. A
+  value-of-information analysis counts, as it rests on such a model.
+  Cost-consequence and cost-minimisation analyses alone do not.
+- It is a complete model. Tools for single steps of an evaluation (utility
+  mapping, Kaplan-Meier digitisers, survival extrapolation, expert elicitation)
+  are excluded.
+- The model is implemented in R (.R, .Rmd or .qmd files; data files such as
+  .RData or .rds alone are not enough).
+- The code is publicly accessible and downloadable. A licence is not required.
+- It is linked to a paper in a peer-reviewed journal or to a health technology
+  assessment report. Tutorials are eligible only if they contain the full model
+  code and are published in a peer-reviewed journal. Conference abstracts,
+  teaching materials and unpublished templates are excluded.
+- General-purpose R packages for building models (frameworks) are included when
+  at least one linked paper reports a model-based cost-effectiveness,
+  cost-utility or cost-benefit analysis.
+- Published 2010 to 2026 (search limit) and in English (applied at screening).
 
-The same rule applies from both directions: a paper must point to its code, and
-code must belong to a paper. General-purpose R packages for building such models
-are kept as a separate class, "framework".
-
-**TO FILL:** any limits on language, date or publication type, and the framework
-used to derive the criteria, if any.
+The criteria were set by the review team. The definition of a decision-analytic
+model follows the ISPOR-SMDM Modeling Good Research Practices Task Force (Roberts
+et al. 2012).
 
 ### Query strings
 
-**TO FILL:** the full strategy for each source, as run, including the GitHub
-script. Attach as a file.
+Literature databases: three concept blocks combined with AND: (1) health economic
+evaluation terms (health economic, cost-effectiveness, cost-utility,
+cost-benefit, ICER, ICUR); (2) model-type terms (Markov model or chain,
+partitioned survival model, microsimulation, decision tree, discrete-event
+simulation, decision support technique); (3) R and open-source terms (open
+source, repository, R code, R package, R markdown, Quarto, file extensions, and
+the names of R packages such as heemod, hesim, BCEA, dampack, rdecision, survHE
+and DARTH). Limited to 2010-2026. Adapted to each database's syntax and subject
+headings.
+
+GitHub: API queries in two buckets (economic terms, modelling terms), each by
+topic tag and by keyword in the README, all with language:R. In addition, the
+GitHub search of Henderson et al. 2025 (health economics, economic evaluation and
+the analysis types, in name and description) was repeated for 9 September 2024 to
+8 May 2026 with language:R, plus "health economics" in README files.
+
+Zenodo, OpenAIRE and OSF: the same concept blocks, adapted to each platform.
+
+The full strategies as run will be published with the manuscript.
 
 ### Search validation procedure
 
-**TO FILL:** for example, known papers the search had to find. If none, say so.
+None. The database strategies were refined over six versions to balance
+sensitivity and precision, but were not tested against a set of known papers.
 
 ### Other search strategies
 
-Snowballing is planned. **TO FILL:** backward, forward or both; from which records;
-which source; and who screens the results.
+Backward citation searching: the reference lists of the included papers will be
+screened in the same way as the database results.
 
 ### Procedures to contact authors
 
-**TO FILL:** whether authors will be contacted about missing code or papers. No
-author contact is recorded so far.
+No authors will be contacted. Only publicly available material is used; code
+available only on request counts as not openly available.
 
 ### Results of contacting authors
 
-**TO FILL:** depends on the answer above.
+Not applicable; no authors are contacted.
 
 ### Search expiration and repetition
 
-The Zenodo search was repeated once. **TO FILL:** whether the searches will be
-updated before submission of the manuscript.
+The searches will not be rerun. The last searches were made in April and May 2026
+(Zenodo repeated on 17 May 2026; the GitHub replication covers up to 8 May 2026).
 
 ### Search strategy justification
 
-**PROPOSED:** Papers do not always make shared code easy to find, and repositories
-do not always name their paper. Literature databases and code repositories were
+Papers do not always make shared code easy to find, and repositories do not
+always name their paper. Literature databases and code repositories were
 therefore both searched, and the matching was done in both directions.
 
 ### Miscellaneous search strategy details
@@ -249,32 +277,51 @@ repositories and 2 are Zenodo archives.
 
 ### Screening stages
 
-Screening was done in Covidence. **TO FILL:** stages (title and abstract, full
-text), how repositories were screened, how duplicates were removed, the numbers
-at each stage, and whether any automated or AI screening was used.
+1. Deduplication in Covidence: 695 duplicates found automatically and 64 by hand.
+2. Title and abstract screening by two people independently.
+3. Full-text screening by two people independently.
+
+GitHub repositories retrieved through the API (611) were first triaged by a
+script that flagged clear signs of ineligibility: no R code, another programming
+language, no README or documentation, fewer than three commits, or less than
+10 KB. The script only flagged; the team excluded 532 repositories with a clear
+signal before upload. The other 79 were screened in Covidence like all other
+records. No other automation or AI was used in screening.
+
+Numbers: 2,442 records identified (Embase 992, MEDLINE 630, Web of Science 549,
+OpenAIRE 152, GitHub 79, Zenodo 40); 759 duplicates removed; 1,683 screened on
+title and abstract, 611 excluded; 1,072 assessed in full text, 984 excluded; 88
+included. OpenAIRE yielded no eligible record.
 
 ### Screened fields / blinding
 
-**TO FILL:** Covidence shows title, authors, journal and abstract unless this was
-changed; confirm that nothing was hidden.
+No blinding. Screeners saw the full Covidence record (title, authors, journal and
+abstract).
 
 ### Used exclusion criteria
 
-A record was excluded if it failed any inclusion criterion above. **TO FILL:** the
-list of exclusion reasons as set up in Covidence.
+Exclusion reasons at full text (number of records): no R code (674), not a
+full-length manuscript (125), not open source (99), not a full economic
+evaluation (68), not in English (11), no DOI (7).
 
 ### Screener instructions
 
-**TO FILL**
+A written criteria document, "Inclusion and exclusion criteria - final version",
+defined: what counts as a health economic model and a full economic evaluation;
+complete models versus adjunct tools; peer-reviewed publication or HTA report as
+the required source; open source as publicly accessible code, regardless of
+licence; which files count as R code; and a table of operational criteria for
+each screening decision. Its content is summarised under "Inclusion and exclusion
+criteria".
 
 ### Screening reliability
 
-**TO FILL:** number of independent screeners per record at each stage, and the
-agreement statistic, if one will be reported.
+Two people screened every record independently at title and abstract and at full
+text. No agreement statistic is reported.
 
 ### Screening reconciliation procedure
 
-**TO FILL**
+Disagreements were resolved in a discussion of the whole team.
 
 ### Sampling and sample size
 
@@ -284,7 +331,10 @@ model or package that another record already covered and were merged, leaving 77
 
 ### Screening procedure justification
 
-**TO FILL**
+Two independent screeners at both stages is the standard for systematic reviews.
+The GitHub triage kept clearly ineligible repositories (no R code, no
+documentation, placeholders) out of screening; the script only flagged, and
+people decided.
 
 ### Data management and sharing
 
@@ -299,9 +349,9 @@ Eight included records carry a doubt about eligibility that arose while papers
 and code were collected, for example code available on request only. All eight
 were kept and extracted.
 
-**PROPOSED:** For each, a team member examines the source and proposes to keep or
-exclude it; the review lead decides. Exclusions at this stage are reported in the
-flow diagram with their reasons, as made after extraction.
+For each, a team member examines the source and proposes to keep or exclude it;
+the review lead decides. Exclusions at this stage are reported in the flow
+diagram with their reasons, as made after extraction.
 
 ---
 
@@ -338,8 +388,9 @@ separate paper.
 6. **Human check** (person): every AI-extracted value is compared with its source
    and marked right, wrong or unsure. Not started when this was drafted.
 7. **Execution check** (person): a time-boxed attempt to run the code in a sandbox,
-   recorded as runs as is, runs after minor fixes, or does not run. **TO FILL:**
-   time limit and what counts as a minor fix; this protocol is not written yet.
+   recorded as runs as is, runs after minor fixes, or does not run. The protocol
+   (time limit, what counts as a minor fix) will be added to this registration as
+   an update before the check starts.
 
 Stages 1 to 5 were done on 17 December 2026. Six papers were extracted again that
 day because their text had come from an earlier version than the published one.
@@ -359,11 +410,13 @@ check the values see the extracted value and its quote, so they are not masked.
 
 Two independent AI extractors per source. Of 4,598 values, 4,132 (89.9%) were
 agreed, 458 (10.0%) were adjudicated and 8 (0.2%) were left unresolved. The
-adjudicator is the same model as one of the two extractors and may share its errors.
+adjudicator is the same model as one of the two extractors and may share its
+errors.
 
-**PROPOSED:** People will extract a random sample of agreed values without seeing
-the AI answer, and the error rate of the AI extraction is reported from that
-sample. **TO FILL:** sample size and how it is drawn.
+A random sample of agreed values will also be extracted by people who cannot see
+the AI answer, to estimate the error rate of the AI extraction. The sample size
+is not yet decided and will be added as an update to this registration before
+that extraction starts.
 
 ### Extraction reconciliation procedure
 
@@ -386,8 +439,8 @@ Values, quotes, locations, codebook and scripts are public in the project
 repository as CSV, YAML, Python and R files, and the values can be browsed on the
 project website. The state after extraction is tagged `extraction-run-2026-12-17`.
 Author e-mail addresses in quotes are masked. Papers and third-party code are not
-redistributed; repositories are identified by commit hash. **TO FILL:** licence for
-the data, which is not decided yet.
+redistributed; repositories are identified by commit hash. The extracted data will be released
+under CC BY 4.0.
 
 ### Miscellaneous extraction details
 
@@ -415,19 +468,19 @@ and two had no paper PDF; they contribute only the items that could be extracted
 By the quote check, the human check of every AI-extracted value, and the sample
 described under "Extraction reliability".
 
-**PROPOSED:** Manuscript results are calculated only from values that have passed
+Manuscript results are calculated only from values that have passed
 the human check. Corrections to the values of 17 December 2026 are counted and reported.
 
 ### Quality assessment
 
-**PROPOSED:** No risk-of-bias tool is applied. This is usual for a scoping review,
+No risk-of-bias tool is applied. This is usual for a scoping review,
 and the review does not combine study results. Transparency and reusability of the code are outcomes of the
 review. Whether a paper cites the CHEERS reporting standard is recorded, but
 adherence to it is not assessed.
 
 ### Synthesis plan
 
-**PROPOSED:** Descriptive. Categorical items are reported as counts and
+Descriptive. Categorical items are reported as counts and
 percentages, numerical items as medians with interquartile ranges. Models are the
 main unit; items about papers are reported per paper, with the denominator stated.
 Framework packages are reported separately. Relations between models are shown as
@@ -444,12 +497,12 @@ None.
 
 ### Synthesis reliability
 
-**TO FILL:** who does the synthesis and whether a second person repeats it. Tables
-and figures are to be produced by scripts from the checked values.
+All tables and figures are produced by scripts from the human-checked values. A
+second team member reruns the scripts and checks the output.
 
 ### Synthesis reconciliation procedure
 
-**TO FILL:** depends on the answer above.
+Discrepancies found by the second team member are resolved with the review lead.
 
 ### Publication bias analyses
 
@@ -459,17 +512,17 @@ openly shared models, not all R models.
 
 ### Sensitivity analyses / robustness checks
 
-**PROPOSED:** The main results are repeated without any remaining records of
+The main results are repeated without any remaining records of
 doubtful eligibility.
 
 ### Synthesis procedure justification
 
-**PROPOSED:** The questions are descriptive and the models address different
+The questions are descriptive and the models address different
 decision problems, so combining their results would have no meaning.
 
 ### Synthesis data management and sharing
 
-**PROPOSED:** Analysis scripts and the tables behind each figure are added to the
+Analysis scripts and the tables behind each figure are added to the
 project repository, and an archived copy with a DOI is deposited when the
 manuscript is submitted.
 

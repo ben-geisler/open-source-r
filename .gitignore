@@ -52,3 +52,6 @@ internship/
 
 # Lessons learned: kept on this machine at the owner's request
 docs/lessons.md
+
+# Search strategies, GitHub triage and PRISMA draft from the review team: name team members, and one script holds an access token
+data/raw/search/
